@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58208481768,
-    "shop_id": 1766948313,
-    "title": "324 Pçs/Caixa Cartas de Pokémon Booster Box 36 Pacotes Brilhantes Pokemon Caixa de Exibição Booster Para Jogo de Batalha",
-    "normalized_title": "324 pcs caixa cartas de pokemon booster box 36 pacotes brilhantes pokemon caixa de exibicao booster para jogo de batalha",
-    "published_at": "2026-11-25T19:16:08.653180+00:00",
-    "price": 150.0,
-    "discount_rate": 70,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/Lp4EdD9LU"
-  },
-  {
-    "item_id": 45055621702,
-    "shop_id": 223145265,
-    "title": "Kit de Cartas Pokémon TCG Originais com BRILHANTES COPAG Foil, Reverse Foil, Holografica, Brilhante",
-    "normalized_title": "kit de cartas pokemon tcg originais com brilhantes copag foil reverse foil holografica brilhante",
-    "published_at": "2026-11-25T21:46:04.417660+00:00",
-    "price": 17.9,
-    "discount_rate": 50,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/AAIzxiYGaZ"
-  },
-  {
     "item_id": 45719187196,
     "shop_id": 1856293711,
     "title": "Álbum Fichário Para Cartas Pokémon Com Zíper, Capacidade Para 400 Cartas, Porta Cartas TCG Com Alça",
@@ -273,5 +251,16 @@
     "discount_rate": 47,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/9AQWUcE1x1"
+  },
+  {
+    "item_id": 45055621702,
+    "shop_id": 223145265,
+    "title": "Kit de Cartas Pokémon TCG Originais com BRILHANTES COPAG Foil, Reverse Foil, Holografica, Brilhante",
+    "normalized_title": "kit de cartas pokemon tcg originais com brilhantes copag foil reverse foil holografica brilhante",
+    "published_at": "2026-11-28T22:46:02.865978+00:00",
+    "price": 17.9,
+    "discount_rate": 50,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/8KrPV5HCdm"
   }
 ]
