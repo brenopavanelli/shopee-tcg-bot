@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58271296832,
-    "shop_id": 1061459383,
-    "title": "Box Coleção Mega Greninja EX - 10  Boosters Pokémon TCG ORIGINAL COPAG",
-    "normalized_title": "box colecao mega greninja ex 10 boosters pokemon tcg original copag",
-    "published_at": "2026-11-29T01:15:56.535088+00:00",
-    "price": 199.0,
-    "discount_rate": 0,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/9zzbJENcDx"
-  },
-  {
     "item_id": 47321208377,
     "shop_id": 464326997,
     "title": "BOOSTER BOX PORTUGUÊS REINADO DELTA MEGA EVOLUÇÃO ME06 COPAG POKÉMON TCG CARTA DISPLAY MEGA RAYQUAZA",
@@ -262,5 +251,16 @@
     "discount_rate": 28,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/6VPnvTyC1G"
+  },
+  {
+    "item_id": 58267843336,
+    "shop_id": 217963078,
+    "title": "Arte Expandida Para Binder 3x3 Extended Art Decoração para Fichário Pokémon TCG",
+    "normalized_title": "arte expandida para binder 3x3 extended art decoracao para fichario pokemon tcg",
+    "published_at": "2026-12-02T01:31:19.667277+00:00",
+    "price": 17.99,
+    "discount_rate": 0,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/9pgFtblVFy"
   }
 ]
