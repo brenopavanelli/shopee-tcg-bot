@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "offer": {
+      "item_id": 58260598751,
+      "shop_id": 450761307,
+      "title": "Pokémon Box 36 Boosters Caos Ascendente - Greninja- Copag",
+      "price": 429.9,
+      "rating": 4.9,
+      "sales": 11,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-822wi-mo720bqmi1vpc4",
+      "product_link": "https://shopee.com.br/product/450761307/58260598751",
+      "offer_link": "https://s.shopee.com.br/5AuYrR8R1F",
+      "discount_rate": 0
+    },
+    "keyword": "Pokemon booster box",
+    "queued_at": "2026-12-04T20:15:55.810739+00:00"
+  }
+]
