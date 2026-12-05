@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58205276525,
-    "shop_id": 1720086046,
-    "title": "Álbum Porta Cartas TCG 240 ou 400 Cartas para Cartas Pokémon Yu-Gi-Oh MTG Não Inclui Cartas",
-    "normalized_title": "album porta cartas tcg 240 ou 400 cartas para cartas pokemon yu gi oh mtg nao inclui cartas",
-    "published_at": "2026-12-02T00:45:55.927514+00:00",
-    "price": 39.9,
-    "discount_rate": 56,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/60TXKZ0629"
-  },
-  {
     "item_id": 58267082891,
     "shop_id": 1209756667,
     "title": "Porta Cartas Pokemon Magic TCG Caixa Organizadora MDF 8 Divisórias para Cards e Colecionáveis",
@@ -273,5 +262,16 @@
     "discount_rate": 50,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/4B1zXkIzGD"
+  },
+  {
+    "item_id": 45719187196,
+    "shop_id": 1856293711,
+    "title": "Álbum Fichário Para Cartas Pokémon Com Zíper, Capacidade Para 400 Cartas, Porta Cartas TCG Com Alça",
+    "normalized_title": "album fichario para cartas pokemon com ziper capacidade para 400 cartas porta cartas tcg com alca",
+    "published_at": "2026-12-05T00:45:59.954268+00:00",
+    "price": 49.0,
+    "discount_rate": 51,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/4VepwMHiaJ"
   }
 ]
