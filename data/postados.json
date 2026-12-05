@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58267082891,
-    "shop_id": 1209756667,
-    "title": "Porta Cartas Pokemon Magic TCG Caixa Organizadora MDF 8 Divisórias para Cards e Colecionáveis",
-    "normalized_title": "porta cartas pokemon magic tcg caixa organizadora mdf 8 divisorias para cards e colecionaveis",
-    "published_at": "2026-12-02T01:01:29.350333+00:00",
-    "price": 28.9,
-    "discount_rate": 28,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/6VPnvTyC1G"
-  },
-  {
-    "item_id": 58267843336,
-    "shop_id": 217963078,
-    "title": "Arte Expandida Para Binder 3x3 Extended Art Decoração para Fichário Pokémon TCG",
-    "normalized_title": "arte expandida para binder 3x3 extended art decoracao para fichario pokemon tcg",
-    "published_at": "2026-12-02T01:31:19.667277+00:00",
-    "price": 17.99,
-    "discount_rate": 0,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/9pgFtblVFy"
-  },
-  {
     "item_id": 47321208377,
     "shop_id": 464326997,
     "title": "BOOSTER BOX PORTUGUÊS REINADO DELTA MEGA EVOLUÇÃO ME06 COPAG POKÉMON TCG CARTA DISPLAY MEGA RAYQUAZA",
@@ -273,5 +251,16 @@
     "discount_rate": 51,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/4VepwMHiaJ"
+  },
+  {
+    "item_id": 21999649494,
+    "shop_id": 1209802845,
+    "title": "Fichário Álbum Pokémon Para Cartas TCG 400 Cartas 50 Folhas Com Zíper",
+    "normalized_title": "fichario album pokemon para cartas tcg 400 cartas 50 folhas com ziper",
+    "published_at": "2026-12-05T01:46:06.474645+00:00",
+    "price": 67.89,
+    "discount_rate": 50,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/5AuWjaFBEV"
   }
 ]
