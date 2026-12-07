@@ -1,38 +1,5 @@
 [
   {
-    "item_id": 44034252263,
-    "shop_id": 1651121464,
-    "title": "Álbum Porta Cards TCG 240 Cartas Pasta Porta Cartas Pokémon Magic Yu-Gi-Oh One Piece com Elástico",
-    "normalized_title": "album porta cards tcg 240 cartas pasta porta cartas pokemon magic yu gi oh one piece com elastico",
-    "published_at": "2026-12-04T12:15:59.798985+00:00",
-    "price": 35.89,
-    "discount_rate": 40,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/3B9UXt0UiP"
-  },
-  {
-    "item_id": 45563969587,
-    "shop_id": 464326997,
-    "title": "BOOSTER BOX MEGAEVOLUÇÃO ESCURIDÃO ABSOLUTA ME05 COPAG POKÉMON TCG CARTAS DISPLAY MEGA DARKRAI EX",
-    "normalized_title": "booster box megaevolucao escuridao absoluta me05 copag pokemon tcg cartas display mega darkrai ex",
-    "published_at": "2026-12-04T20:15:59.769463+00:00",
-    "price": 429.99,
-    "discount_rate": 58,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/5AuXGYPWcC"
-  },
-  {
-    "item_id": 58260598751,
-    "shop_id": 450761307,
-    "title": "Pokémon Box 36 Boosters Caos Ascendente - Greninja- Copag",
-    "normalized_title": "pokemon box 36 boosters caos ascendente greninja copag",
-    "published_at": "2026-12-04T20:31:12.543373+00:00",
-    "price": 429.9,
-    "discount_rate": 0,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/5AuYrR8R1F"
-  },
-  {
     "item_id": 45055621702,
     "shop_id": 223145265,
     "title": "Kit de Cartas Pokémon TCG Originais com BRILHANTES COPAG Foil, Reverse Foil, Holografica, Brilhante",
@@ -284,5 +251,16 @@
     "discount_rate": 47,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/907K6LbJMW"
+  },
+  {
+    "item_id": 45563969587,
+    "shop_id": 464326997,
+    "title": "BOOSTER BOX MEGAEVOLUÇÃO ESCURIDÃO ABSOLUTA ME05 COPAG POKÉMON TCG CARTAS DISPLAY MEGA DARKRAI EX",
+    "normalized_title": "booster box megaevolucao escuridao absoluta me05 copag pokemon tcg cartas display mega darkrai ex",
+    "published_at": "2026-12-07T20:45:55.790510+00:00",
+    "price": 429.99,
+    "discount_rate": 58,
+    "keyword": "Pokemon booster box",
+    "offer_link": "https://s.shopee.com.br/9KkATvMITq"
   }
 ]
