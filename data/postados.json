@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 21999649494,
-    "shop_id": 1209802845,
-    "title": "Fichário Álbum Pokémon Para Cartas TCG 400 Cartas 50 Folhas Com Zíper",
-    "normalized_title": "fichario album pokemon para cartas tcg 400 cartas 50 folhas com ziper",
-    "published_at": "2026-12-05T01:46:06.474645+00:00",
-    "price": 67.89,
-    "discount_rate": 50,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/5AuWjaFBEV"
-  },
-  {
-    "item_id": 58205276525,
-    "shop_id": 1720086046,
-    "title": "Álbum Porta Cartas TCG 240 ou 400 Cartas para Cartas Pokémon Yu-Gi-Oh MTG Não Inclui Cartas",
-    "normalized_title": "album porta cartas tcg 240 ou 400 cartas para cartas pokemon yu gi oh mtg nao inclui cartas",
-    "published_at": "2026-12-05T02:01:23.800726+00:00",
-    "price": 39.9,
-    "discount_rate": 56,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/2qWbxIO3y5"
-  },
-  {
     "item_id": 58267843336,
     "shop_id": 217963078,
     "title": "Arte Expandida Para Binder 3x3 Extended Art Decoração para Fichário Pokémon TCG",
@@ -273,5 +251,16 @@
     "discount_rate": 20,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/9pgR5sY8fd"
+  },
+  {
+    "item_id": 21999649494,
+    "shop_id": 1209802845,
+    "title": "Fichário Álbum Pokémon Para Cartas TCG 400 Cartas 50 Folhas Com Zíper",
+    "normalized_title": "fichario album pokemon para cartas tcg 400 cartas 50 folhas com ziper",
+    "published_at": "2026-12-08T02:01:27.068935+00:00",
+    "price": 108.99,
+    "discount_rate": 20,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/9AQkIeag1Z"
   }
 ]
