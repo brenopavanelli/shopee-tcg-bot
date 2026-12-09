@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58254431532,
-    "shop_id": 1549181086,
-    "title": "Sleeve Central Shields Básico 63mm x 88mm 100 Protetor de Carta Transparente Tamanho Padrão Pokemon Magic TCG",
-    "normalized_title": "sleeve central shields basico 63mm x 88mm 100 protetor de carta transparente tamanho padrao pokemon magic tcg",
-    "published_at": "2026-12-06T10:31:18.496092+00:00",
-    "price": 16.99,
-    "discount_rate": 26,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/9fN0tZYm0a"
-  },
-  {
     "item_id": 58271296832,
     "shop_id": 1061459383,
     "title": "Box Coleção Mega Greninja EX - 10  Boosters Pokémon TCG ORIGINAL COPAG",
@@ -284,5 +273,16 @@
     "discount_rate": 0,
     "keyword": "Pokemon booster box",
     "offer_link": "https://s.shopee.com.br/AKchflIUS4"
+  },
+  {
+    "item_id": 58254431532,
+    "shop_id": 1549181086,
+    "title": "Sleeve Central Shields Básico 63mm x 88mm 100 Protetor de Carta Transparente Tamanho Padrão Pokemon Magic TCG",
+    "normalized_title": "sleeve central shields basico 63mm x 88mm 100 protetor de carta transparente tamanho padrao pokemon magic tcg",
+    "published_at": "2026-12-09T10:45:59.937228+00:00",
+    "price": 16.99,
+    "discount_rate": 26,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/50bG8hRBdH"
   }
 ]
