@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58271296832,
-    "shop_id": 1061459383,
-    "title": "Box Coleção Mega Greninja EX - 10  Boosters Pokémon TCG ORIGINAL COPAG",
-    "normalized_title": "box colecao mega greninja ex 10 boosters pokemon tcg original copag",
-    "published_at": "2026-12-06T12:01:38.604728+00:00",
-    "price": 199.0,
-    "discount_rate": 0,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/80EmtTRNBi"
-  },
-  {
     "item_id": 22298099588,
     "shop_id": 263468055,
     "title": "Cartas Pokemon TCG Originais - Lotes com até 100 cartas sem repetidas - Cartas Brilhantes Garantidas",
@@ -295,5 +284,16 @@
     "discount_rate": 0,
     "keyword": "Pokemon booster box",
     "offer_link": "https://s.shopee.com.br/1LhyHuBDii"
+  },
+  {
+    "item_id": 58271296832,
+    "shop_id": 1061459383,
+    "title": "Box Coleção Mega Greninja EX - 10  Boosters Pokémon TCG ORIGINAL COPAG",
+    "normalized_title": "box colecao mega greninja ex 10 boosters pokemon tcg original copag",
+    "published_at": "2026-12-09T12:31:17.769212+00:00",
+    "price": 199.0,
+    "discount_rate": 0,
+    "keyword": "Pokemon booster box",
+    "offer_link": "https://s.shopee.com.br/9V3g0ug89Z"
   }
 ]
