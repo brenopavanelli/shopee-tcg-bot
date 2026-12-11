@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58258990463,
-    "shop_id": 479251059,
-    "title": "Protetor de Cartas Sleeve Central Shield 63 x 88mm Padrão Básico Transparente Pokémon Magic TCG",
-    "normalized_title": "protetor de cartas sleeve central shield 63 x 88mm padrao basico transparente pokemon magic tcg",
-    "published_at": "2026-12-08T03:46:00.140739+00:00",
-    "price": 16.43,
-    "discount_rate": 34,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/AUw7t6VbJh"
-  },
-  {
     "item_id": 58254862841,
     "shop_id": 1720086046,
     "title": "Álbum para Cards Pokémon TCG 240 Cartas Coleção Segura com Capas Sortidas",
@@ -284,5 +273,16 @@
     "discount_rate": 56,
     "keyword": "Pokemon booster box",
     "offer_link": "https://s.shopee.com.br/3qPKJNDNRe"
+  },
+  {
+    "item_id": 58258990463,
+    "shop_id": 479251059,
+    "title": "Protetor de Cartas Sleeve Central Shield 63 x 88mm Padrão Básico Transparente Pokémon Magic TCG",
+    "normalized_title": "protetor de cartas sleeve central shield 63 x 88mm padrao basico transparente pokemon magic tcg",
+    "published_at": "2026-12-11T04:01:37.694402+00:00",
+    "price": 24.9,
+    "discount_rate": 0,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/2BH6JJeqm3"
   }
 ]
