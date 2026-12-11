@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58254862841,
-    "shop_id": 1720086046,
-    "title": "Álbum para Cards Pokémon TCG 240 Cartas Coleção Segura com Capas Sortidas",
-    "normalized_title": "album para cards pokemon tcg 240 cartas colecao segura com capas sortidas",
-    "published_at": "2026-12-08T04:31:28.264097+00:00",
-    "price": 39.9,
-    "discount_rate": 56,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/8fUThjca2U"
-  },
-  {
     "item_id": 58256232047,
     "shop_id": 1679540190,
     "title": "Álbum Fichário Pokémon Capa Dura Zíper 400 Cartas + 50 Folhas Porta Cards TCG Pronta Entrega",
@@ -284,5 +273,16 @@
     "discount_rate": 0,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/2BH6JJeqm3"
+  },
+  {
+    "item_id": 58254862841,
+    "shop_id": 1720086046,
+    "title": "Álbum para Cards Pokémon TCG 240 Cartas Coleção Segura com Capas Sortidas",
+    "normalized_title": "album para cards pokemon tcg 240 cartas colecao segura com capas sortidas",
+    "published_at": "2026-12-11T04:45:58.285294+00:00",
+    "price": 39.9,
+    "discount_rate": 56,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/LpS7wlpUq"
   }
 ]
