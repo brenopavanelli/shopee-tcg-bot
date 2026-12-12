@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58271296832,
-    "shop_id": 1061459383,
-    "title": "Box Coleção Mega Greninja EX - 10  Boosters Pokémon TCG ORIGINAL COPAG",
-    "normalized_title": "box colecao mega greninja ex 10 boosters pokemon tcg original copag",
-    "published_at": "2026-12-09T12:31:17.769212+00:00",
-    "price": 199.0,
-    "discount_rate": 0,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/9V3g0ug89Z"
-  },
-  {
-    "item_id": 22298099588,
-    "shop_id": 263468055,
-    "title": "Cartas Pokemon TCG Originais - Lotes com até 100 cartas sem repetidas - Cartas Brilhantes Garantidas",
-    "normalized_title": "cartas pokemon tcg originais lotes com ate 100 cartas sem repetidas cartas brilhantes garantidas",
-    "published_at": "2026-12-09T13:16:03.668482+00:00",
-    "price": 12.0,
-    "discount_rate": 40,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/3B9bxKYALy"
-  },
-  {
     "item_id": 22094058133,
     "shop_id": 1455674925,
     "title": "Porta Cartas Caixa Deck Box para Pokémon TCG - Vários personagens (200 cartas)",
@@ -273,5 +251,16 @@
     "discount_rate": 0,
     "keyword": "Pokemon booster box",
     "offer_link": "https://s.shopee.com.br/3VmTulEe7Y"
+  },
+  {
+    "item_id": 22298099588,
+    "shop_id": 263468055,
+    "title": "Cartas Pokemon TCG Originais - Lotes com até 100 cartas sem repetidas - Cartas Brilhantes Garantidas",
+    "normalized_title": "cartas pokemon tcg originais lotes com ate 100 cartas sem repetidas cartas brilhantes garantidas",
+    "published_at": "2026-12-12T14:01:30.334572+00:00",
+    "price": 12.0,
+    "discount_rate": 40,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/4Vf3JcxTyj"
   }
 ]
