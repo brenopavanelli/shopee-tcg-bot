@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 47321208377,
-    "shop_id": 464326997,
-    "title": "BOOSTER BOX PORTUGUÊS REINADO DELTA MEGA EVOLUÇÃO ME06 COPAG POKÉMON TCG CARTA DISPLAY MEGA RAYQUAZA",
-    "normalized_title": "booster box portugues reinado delta mega evolucao me06 copag pokemon tcg carta display mega rayquaza",
-    "published_at": "2026-12-11T03:31:32.121130+00:00",
-    "price": 448.99,
-    "discount_rate": 56,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/3qPKJNDNRe"
-  },
-  {
     "item_id": 58258990463,
     "shop_id": 479251059,
     "title": "Protetor de Cartas Sleeve Central Shield 63 x 88mm Padrão Básico Transparente Pokémon Magic TCG",
@@ -251,5 +240,16 @@
     "discount_rate": 20,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/3LT8V7PoGU"
+  },
+  {
+    "item_id": 58205276525,
+    "shop_id": 1720086046,
+    "title": "Álbum Porta Cartas TCG 240 ou 400 Cartas para Cartas Pokémon Yu-Gi-Oh MTG Não Inclui Cartas",
+    "normalized_title": "album porta cartas tcg 240 ou 400 cartas para cartas pokemon yu gi oh mtg nao inclui cartas",
+    "published_at": "2026-12-14T03:45:54.430639+00:00",
+    "price": 39.9,
+    "discount_rate": 54,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/1gKuW3W9eC"
   }
 ]
