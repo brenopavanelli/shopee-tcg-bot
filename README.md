@@ -6,9 +6,9 @@ Um bot de automação para busca e monetização de ofertas de Pokémon TCG, One
 
 ## 🎯 Por que este projeto existe? (A Necessidade)
 
-A proposta principal deste projeto é **estritamente financeira e de negócios**: gerar receita passiva através do **marketing de afiliados**. 
+A proposta principal deste projeto é gerar receita passiva através do **marketing de afiliados**. 
 
-Como criador de conteúdo voltado ao cenário de card games, construí autoridade e público potencial engajado com o nicho de TCGs. Fazer a curadoria e a divulgação manual de produtos lucrativos demora tempo e esforço operacional. 
+Como criador de conteúdo voltado ao cenário de card games, construí autoridade e público potencial engajado com o nicho de TCGs. Fazer a curadoria e a divulgação manual de produtos demora tempo e esforço operacional. 
 
 ### O objetivo de negócio:
 - **Monetização de audiência:** Automatizar a captura e o envio de links de afiliado com alta conversão diretamente para a comunidade.
