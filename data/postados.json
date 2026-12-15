@@ -460,5 +460,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/1qeP1DeBD5"
+  },
+  {
+    "item_id": 58254087534,
+    "shop_id": 1633742554,
+    "title": "ORIGINAL - Lote de 50 cartas ALEATÓRIAS Magic the Gathering",
+    "normalized_title": "original lote de 50 cartas aleatorias magic the gathering",
+    "published_at": "2026-12-15T20:15:59.216641+00:00",
+    "price": 16.91,
+    "discount_rate": 15,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/gSRd4icZs"
   }
 ]
