@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58271296832,
-    "shop_id": 1061459383,
-    "title": "Box Coleção Mega Greninja EX - 10  Boosters Pokémon TCG ORIGINAL COPAG",
-    "normalized_title": "box colecao mega greninja ex 10 boosters pokemon tcg original copag",
-    "published_at": "2026-12-12T14:16:03.813015+00:00",
-    "price": 199.0,
-    "discount_rate": 0,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/4fyV4lj0NH"
-  },
-  {
     "item_id": 22094058133,
     "shop_id": 1455674925,
     "title": "Porta Cartas Caixa Deck Box para Pokémon TCG - Vários personagens (200 cartas)",
@@ -295,5 +284,16 @@
     "discount_rate": 0,
     "keyword": "Lorcana TCG",
     "offer_link": "https://s.shopee.com.br/A006IN79V2"
+  },
+  {
+    "item_id": 46214645126,
+    "shop_id": 332601056,
+    "title": "Deck Box Pokémon One Piece Lorcana TCG Estilo Game Boy para até 100 Cartas",
+    "normalized_title": "deck box pokemon one piece lorcana tcg estilo game boy para ate 100 cartas",
+    "published_at": "2026-12-15T14:31:27.001296+00:00",
+    "price": 24.73,
+    "discount_rate": 38,
+    "keyword": "Lorcana TCG",
+    "offer_link": "https://s.shopee.com.br/AAJWUg6WA5"
   }
 ]
