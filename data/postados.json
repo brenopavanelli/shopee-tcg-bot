@@ -515,5 +515,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/1Ckpql9vo"
+  },
+  {
+    "item_id": 58266776166,
+    "shop_id": 754924235,
+    "title": "Lote de 100 Cartas Comuns e Incomuns Magic The Gathering",
+    "normalized_title": "lote de 100 cartas comuns e incomuns magic the gathering",
+    "published_at": "2026-12-15T21:31:33.743102+00:00",
+    "price": 25.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/LpbESjtFu"
   }
 ]
