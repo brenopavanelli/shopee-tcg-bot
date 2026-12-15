@@ -31,7 +31,9 @@ class Config:
     max_search_attempts: int = field(default_factory=lambda: _get_int("MAX_SEARCH_ATTEMPTS", 3))
     keywords: list[str] = field(default_factory=lambda: _get_list(
         "KEYWORDS",
-        ["Pokemon TCG", "Pokemon booster box", "Pokemon Elite Trainer Box"],
+        [
+        "Pokemon TCG", "Pokemon Booster Box", "Pokemon Elite Trainer Box", "One Piece TCG", "One Piece Booster Box", "One Piece Card Game", "Magic The Gathering", "MTG Booster Box", "MTG Bundle", "MTG Commander", "YuGiOh TCG", "YuGiOh Booster Box", "YuGiOh Deck", "Dragon Ball Super TCG", "Digimon Card Game", "Lorcana TCG", "Star Wars Unlimited TCG"
+    ],
     ))
 
 
