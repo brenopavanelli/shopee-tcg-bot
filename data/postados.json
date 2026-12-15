@@ -548,5 +548,16 @@
     "discount_rate": 28,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/4qI0ajSl7p"
+  },
+  {
+    "item_id": 58202589108,
+    "shop_id": 1708303830,
+    "title": "9-36 Cartas Proxy Magic: The Gathering (sem Foil) a sua escolha.",
+    "normalized_title": "9 36 cartas proxy magic the gathering sem foil a sua escolha",
+    "published_at": "2026-12-15T22:31:28.148515+00:00",
+    "price": 19.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/50bQn2S7ms"
   }
 ]
