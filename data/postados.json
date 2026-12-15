@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 22094058133,
-    "shop_id": 1455674925,
-    "title": "Porta Cartas Caixa Deck Box para Pokémon TCG - Vários personagens (200 cartas)",
-    "normalized_title": "porta cartas caixa deck box para pokemon tcg varios personagens 200 cartas",
-    "published_at": "2026-12-12T14:46:10.903585+00:00",
-    "price": 35.49,
-    "discount_rate": 23,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/4qHtiEwDIt"
-  },
-  {
     "item_id": 28635139159,
     "shop_id": 1495203153,
     "title": "[Pokémon] Cartão \" Super Electric Breaker \" sv8 Booster Box (30 Pacotes) Caixa Selada Versão Coreana",
@@ -306,5 +295,16 @@
     "discount_rate": 0,
     "keyword": "Lorcana TCG",
     "offer_link": "https://s.shopee.com.br/AKcwgz5sp8"
+  },
+  {
+    "item_id": 23899029971,
+    "shop_id": 698608602,
+    "title": "Deck Box TCG para até 150 Cartas Pokémon Magic Yu-Gi-Oh! One Piece Lorcana com Trava FIRME",
+    "normalized_title": "deck box tcg para ate 150 cartas pokemon magic yu gi oh one piece lorcana com trava firme",
+    "published_at": "2026-12-15T15:15:55.711496+00:00",
+    "price": 34.73,
+    "discount_rate": 4,
+    "keyword": "Lorcana TCG",
+    "offer_link": "https://s.shopee.com.br/AUwMtI5FUB"
   }
 ]
