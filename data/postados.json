@@ -570,5 +570,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/5AuqzLRURv"
+  },
+  {
+    "item_id": 23994382496,
+    "shop_id": 337375054,
+    "title": "Deck Pauper - Magic The Gathering - Completo pronto para jogar (Inglês)",
+    "normalized_title": "deck pauper magic the gathering completo pronto para jogar ingles",
+    "published_at": "2026-12-15T23:01:31.940417+00:00",
+    "price": 28.49,
+    "discount_rate": 5,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/40itbCVvoi"
   }
 ]
