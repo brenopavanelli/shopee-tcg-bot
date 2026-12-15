@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58272062897,
-    "shop_id": 454657733,
-    "title": "Booster Box Reinado Delta ME06 - Pokémon TCG",
-    "normalized_title": "booster box reinado delta me06 pokemon tcg",
-    "published_at": "2026-12-12T12:01:26.869294+00:00",
-    "price": 419.9,
-    "discount_rate": 0,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/3VmTulEe7Y"
-  },
-  {
     "item_id": 22298099588,
     "shop_id": 263468055,
     "title": "Cartas Pokemon TCG Originais - Lotes com até 100 cartas sem repetidas - Cartas Brilhantes Garantidas",
@@ -262,5 +251,16 @@
     "discount_rate": 26,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/3B9iIoQRbN"
+  },
+  {
+    "item_id": 58270522030,
+    "shop_id": 1625435036,
+    "title": "TAKARA TOMY Disney Lorcana TCG Japanese Edition Booster Pack “Hyperia City” Box",
+    "normalized_title": "takara tomy disney lorcana tcg japanese edition booster pack hyperia city box",
+    "published_at": "2026-12-15T13:16:11.807023+00:00",
+    "price": 211.0,
+    "discount_rate": 0,
+    "keyword": "Lorcana TCG",
+    "offer_link": "https://s.shopee.com.br/1CkNzjDn2"
   }
 ]
