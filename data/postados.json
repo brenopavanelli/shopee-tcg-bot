@@ -493,5 +493,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/115I1ghLty"
+  },
+  {
+    "item_id": 22898954168,
+    "shop_id": 406861258,
+    "title": "Booster ORIGINAL Magic: The Gathering (varias edições)",
+    "normalized_title": "booster original magic the gathering varias edicoes",
+    "published_at": "2026-12-15T21:01:24.115019+00:00",
+    "price": 40.9,
+    "discount_rate": 1,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/1BOiDzgiZ1"
   }
 ]
