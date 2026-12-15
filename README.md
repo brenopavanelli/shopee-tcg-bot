@@ -2,6 +2,28 @@
 
 Um bot de automação para busca de ofertas de Pokémon TCG, One Piece TCG, Magic The Gathering e outros jogos de cartas colecionáveis na Shopee Affiliate.
 
+---
+
+## 🎯 Por que este projeto existe? (A Necessidade)
+
+O mercado de Card Games (TCG) como **Pokémon, One Piece, Magic, Yu-Gi-Oh!** e **Lorcana** cresce a cada dia, mas garimpar produtos de qualidade — com ótimas avaliações, vendedores confiáveis e preços justos em boosters, boxes e decks — manualmente em marketplaces consome muito tempo. 
+
+### Como ele resolve o problema?
+Este bot automatiza todo o processo de curadoria:
+1. **Varredura inteligente:** Roda buscas programadas utilizando a API da Shopee Affiliate para diferentes TCGs.
+2. **Filtros rigorosos:** Elimina produtos ruins aplicando filtros automáticos de nota mínima, volume de vendas e relevância.
+3. **Curadoria humana em formato de código:** Monta mensagens naturais, como se um colecionador experiente estivesse indicando o achado para a comunidade, enviando diretamente para o canal do Telegram com links de afiliado limpos.
+
+---
+
+## 📺 Conheça o Canal Zayo TCG
+
+Este projeto apoia diretamente o ecossistema de criadores e colecionadores! Se você curte unboxings, aberturas de boosters, análises de decks e o mundo dos card games, conheça e se inscreva no canal:
+
+👉 **[YouTube: @zayo_tcg](https://youtube.com/@zayo_tcg?si=9zp33MqMicx0YfNC)**
+
+---
+
 ## 📋 Visão Geral
 
 O bot coleta ofertas de cards de jogos de cartas populares, aplica filtros de qualidade (rating, vendas, preço) e publica mensagens personalizadas no Telegram com ganchos naturais e formatados.
