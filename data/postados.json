@@ -449,5 +449,16 @@
     "discount_rate": 24,
     "keyword": "One Piece TCG",
     "offer_link": "https://s.shopee.com.br/2qWvycJbCy"
+  },
+  {
+    "item_id": 58207828724,
+    "shop_id": 1690282321,
+    "title": "DECK BOX PREMIUM PARA TCG – MAGIC THE GATHERING – SUPORTA MAIS DE 170 CARTAS SEM SLEEVES",
+    "normalized_title": "deck box premium para tcg magic the gathering suporta mais de 170 cartas sem sleeves",
+    "published_at": "2026-12-15T20:01:48.348699+00:00",
+    "price": 19.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/1qeP1DeBD5"
   }
 ]
