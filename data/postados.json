@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 28635139159,
-    "shop_id": 1495203153,
-    "title": "[Pokémon] Cartão \" Super Electric Breaker \" sv8 Booster Box (30 Pacotes) Caixa Selada Versão Coreana",
-    "normalized_title": "pokemon cartao super electric breaker sv8 booster box 30 pacotes caixa selada versao coreana",
-    "published_at": "2026-12-12T22:01:24.463287+00:00",
-    "price": 285.0,
-    "discount_rate": 33,
-    "keyword": "Pokemon booster box",
-    "offer_link": "https://s.shopee.com.br/50bLTNhjhJ"
-  },
-  {
     "item_id": 58267542317,
     "shop_id": 1927383025,
     "title": "Sleeve Transparente Shield Básico 63x88mm – 100 Unidades | Central Acessórios | Pokemon Magic Yu-Gi-Ho! One Piece TCG",
@@ -537,5 +526,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/W91QljFux"
+  },
+  {
+    "item_id": 58202589146,
+    "shop_id": 1708303830,
+    "title": "9-36 Cartas Foil Proxy Magic: The Gathering a sua escolha.",
+    "normalized_title": "9 36 cartas foil proxy magic the gathering a sua escolha",
+    "published_at": "2026-12-15T22:01:32.466082+00:00",
+    "price": 24.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/4fyaOQTOSm"
   }
 ]
