@@ -179,5 +179,4 @@ MIT License – veja [LICENSE](LICENSE) para detalhes.
 ## ✉️ Contato
 
 **Desenvolvedor:** Breno Pavanelli dos Santos  
-**Email:** brenopavanelli3@gmail.com  
 **GitHub:** [@brenopavanelli](https://github.com/brenopavanelli)
