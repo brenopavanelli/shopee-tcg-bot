@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58254431532,
-    "shop_id": 1549181086,
-    "title": "Sleeve Central Shields Básico 63mm x 88mm 100 Protetor de Carta Transparente Tamanho Padrão Pokemon Magic TCG",
-    "normalized_title": "sleeve central shields basico 63mm x 88mm 100 protetor de carta transparente tamanho padrao pokemon magic tcg",
-    "published_at": "2026-12-12T11:01:31.159834+00:00",
-    "price": 16.99,
-    "discount_rate": 26,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/gSKkaC4kw"
-  },
-  {
     "item_id": 58272062897,
     "shop_id": 454657733,
     "title": "Booster Box Reinado Delta ME06 - Pokémon TCG",
@@ -262,5 +251,16 @@
     "discount_rate": 43,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/4qHwHsK6Df"
+  },
+  {
+    "item_id": 58254431532,
+    "shop_id": 1549181086,
+    "title": "Sleeve Central Shields Básico 63mm x 88mm 100 Protetor de Carta Transparente Tamanho Padrão Pokemon Magic TCG",
+    "normalized_title": "sleeve central shields basico 63mm x 88mm 100 protetor de carta transparente tamanho padrao pokemon magic tcg",
+    "published_at": "2026-12-15T11:46:04.419770+00:00",
+    "price": 16.99,
+    "discount_rate": 26,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/3B9iIoQRbN"
   }
 ]
