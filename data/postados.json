@@ -581,5 +581,16 @@
     "discount_rate": 5,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/40itbCVvoi"
+  },
+  {
+    "item_id": 58219027723,
+    "shop_id": 1088599588,
+    "title": "Lote de 50 cartas originais de Magic: the Gathering - Sem repetição - Cartas mistas ou de cor específica",
+    "normalized_title": "lote de 50 cartas originais de magic the gathering sem repeticao cartas mistas ou de cor especifica",
+    "published_at": "2026-12-15T23:15:56.186111+00:00",
+    "price": 13.99,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/4B2JnVVITl"
   }
 ]
