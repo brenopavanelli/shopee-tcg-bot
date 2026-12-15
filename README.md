@@ -1,24 +1,25 @@
 # Shopee TCG Bot 🤖
 
-Um bot de automação para busca de ofertas de Pokémon TCG, One Piece TCG, Magic The Gathering e outros jogos de cartas colecionáveis na Shopee Affiliate.
+Um bot de automação para busca e monetização de ofertas de Pokémon TCG, One Piece TCG, Magic The Gathering e outros jogos de cartas colecionáveis na Shopee Affiliate.
 
 ---
 
 ## 🎯 Por que este projeto existe? (A Necessidade)
 
-O mercado de Card Games (TCG) como **Pokémon, One Piece, Magic, Yu-Gi-Oh!** e **Lorcana** cresce a cada dia, mas garimpar produtos de qualidade — com ótimas avaliações, vendedores confiáveis e preços justos em boosters, boxes e decks — manualmente em marketplaces consome muito tempo. 
+A proposta principal deste projeto é **estritamente financeira e de negócios**: gerar receita passiva através do **marketing de afiliados**. 
 
-### Como ele resolve o problema?
-Este bot automatiza todo o processo de curadoria:
-1. **Varredura inteligente:** Roda buscas programadas utilizando a API da Shopee Affiliate para diferentes TCGs.
-2. **Filtros rigorosos:** Elimina produtos ruins aplicando filtros automáticos de nota mínima, volume de vendas e relevância.
-3. **Curadoria humana em formato de código:** Monta mensagens naturais, como se um colecionador experiente estivesse indicando o achado para a comunidade, enviando diretamente para o canal do Telegram com links de afiliado limpos.
+Como criador de conteúdo voltado ao cenário de card games, construí autoridade e público potencial engajado com o nicho de TCGs. Fazer a curadoria e a divulgação manual de produtos lucrativos demora tempo e esforço operacional. 
+
+### O objetivo de negócio:
+- **Monetização de audiência:** Automatizar a captura e o envio de links de afiliado com alta conversão diretamente para a comunidade.
+- **Eficiência total:** O bot trabalha 24 horas por dia garimpando as melhores oportunidades de comissão sem intervenção manual.
+- **Qualidade como pilar de conversão:** A curadoria automatizada com filtros rígidos de avaliação e vendas não é apenas um detalhe técnico, mas uma **consequência lógica do negócio** — afinal, garantir produtos confiáveis protege a credibilidade perante o público e maximiza as taxas de conversão de vendas.
 
 ---
 
-## 📺 Conheça o Canal Zayo TCG
+## 📺 Canal Zayo TCG
 
-Este projeto apoia diretamente o ecossistema de criadores e colecionadores! Se você curte unboxings, aberturas de boosters, análises de decks e o mundo dos card games, conheça e se inscreva no canal:
+Conheça o canal de conteúdo:
 
 👉 **[YouTube: @zayo_tcg](https://youtube.com/@zayo_tcg?si=9zp33MqMicx0YfNC)**
 
