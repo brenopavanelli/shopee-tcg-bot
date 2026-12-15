@@ -87,14 +87,14 @@ CTAS = [
 def _price_block(offer) -> str:
     if offer.discount_rate > 0:
         original = offer.price / (1 - offer.discount_rate / 100)
-        return f"💵 R$ {{offer.price:.2f}} (de R$ {{original:.2f}}, -{{offer.discount_rate}}%)"
-    return f"💵 R$ {{offer.price:.2f}}"
+        return f"💵 R$ {offer.price:.2f} (de R$ {original:.2f}, -{offer.discount_rate}%)"
+    return f"💵 R$ {offer.price:.2f}"
 
 
 def _security_block(offer) -> str:
-    parts = [f"⭐ {{offer.rating:.1f}}"]
+    parts = [f"⭐ {offer.rating:.1f}"]
     if offer.sales:
-        parts.append(f"🛍️ {{offer.sales}} vendidos")
+        parts.append(f"🛍️ {offer.sales} vendidos")
     if offer.is_official_or_preferred:
         parts.append("✅ Loja oficial/preferencial")
     return " | ".join(parts)
