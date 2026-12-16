@@ -1,91 +1,231 @@
 [
   {
     "offer": {
-      "item_id": 22399037736,
-      "shop_id": 1578077104,
-      "title": "Deckbox/Caixa Magic Avatar Showcase 100+ Commander MTG/TCG AVATAR",
-      "price": 59.92,
+      "item_id": 54359930220,
+      "shop_id": 1651121464,
+      "title": "Álbum para Cartas – 240 Cartas para Pokémon, TCG, Magic e YuGiOh! Ideal para Colecionadores!",
+      "price": 35.9,
+      "rating": 4.7,
+      "sales": 37,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lg-mnvhjxbm8vltc6",
+      "product_link": "https://shopee.com.br/product/1651121464/54359930220",
+      "offer_link": "https://s.shopee.com.br/3LTDDftGnU",
+      "discount_rate": 28
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.720504+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 22394149743,
+      "shop_id": 698608602,
+      "title": "Deck Box para 60 TCGS Pokémon YuGiOh Magic OnePiece VÁRIAS CORES versão REFORÇADA Protege e Organiza",
+      "price": 24.9,
+      "rating": 4.8,
+      "sales": 28,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820m0-mojzcqv1ryf733",
+      "product_link": "https://shopee.com.br/product/698608602/22394149743",
+      "offer_link": "https://s.shopee.com.br/3VmdPysdSX",
+      "discount_rate": 11
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.720578+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 20999848284,
+      "shop_id": 404716638,
+      "title": "Playmat YuGiOh TCG Compatível Português Duplo | 49x57 cm  | Banner Lona Vinil",
+      "price": 42.9,
+      "rating": 5.0,
+      "sales": 39,
+      "shop_type": [
+        2
+      ],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lk-mvgc56ibcjcy1c",
+      "product_link": "https://shopee.com.br/product/404716638/20999848284",
+      "offer_link": "https://s.shopee.com.br/3g63cHs07a",
+      "discount_rate": 0
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.720643+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 23798002813,
+      "shop_id": 493169478,
+      "title": "Lote de 100, 50 ou 25 cartas de Yu-Gi-Oh! Originais Yugioh Konami  Yu Gi Oh",
+      "price": 25.49,
       "rating": 4.9,
+      "sales": 46,
+      "shop_type": [
+        2
+      ],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m26ti1td57ieb2",
+      "product_link": "https://shopee.com.br/product/493169478/23798002813",
+      "offer_link": "https://s.shopee.com.br/3qPToarMmd",
+      "discount_rate": 15
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.720703+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58208330160,
+      "shop_id": 1787227042,
+      "title": "Yugioh Lote de 200 Cartas YU-GI-OH TCG Originais 14 Raras + 186  Comuns Poucas Repetições  Yu Gi Oh",
+      "price": 99.99,
+      "rating": 4.9,
+      "sales": 15,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lh-mmqu9n2ljfus03",
+      "product_link": "https://shopee.com.br/product/1787227042/58208330160",
+      "offer_link": "https://s.shopee.com.br/4B2KDCq66j",
+      "discount_rate": 17
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.720808+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 15463335232,
+      "shop_id": 445721324,
+      "title": "Yugioh Lote de Cartas Originais TCG 50 Cartas Jogo Mago Negro Dragão Branco Deuses Egípicios",
+      "price": 69.9,
+      "rating": 4.8,
+      "sales": 39,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134201-23030-a3o8t01jfqove5",
+      "product_link": "https://shopee.com.br/product/445721324/15463335232",
+      "offer_link": "https://s.shopee.com.br/4LLkPVpSlm",
+      "discount_rate": 0
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.720866+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58221517238,
+      "shop_id": 1653118640,
+      "title": "Álbum de Armazenamento de Cartas, 240 Cartas, Para Pokémon, TCG, Magic e YuGiOh!",
+      "price": 35.89,
+      "rating": 4.7,
+      "sales": 28,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-8257w-muszhvjn5wqyed",
+      "product_link": "https://shopee.com.br/product/1653118640/58221517238",
+      "offer_link": "https://s.shopee.com.br/4VfAboopQp",
+      "discount_rate": 28
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.720946+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58266497092,
+      "shop_id": 404716638,
+      "title": "Playmat para YuGiOh Português 49x57cm  | TCG Duplo Compatível | Banner Lona",
+      "price": 42.9,
+      "rating": 5.0,
+      "sales": 14,
+      "shop_type": [
+        2
+      ],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820li-mvgc56ib2pdub9",
+      "product_link": "https://shopee.com.br/product/404716638/58266497092",
+      "offer_link": "https://s.shopee.com.br/4fyao7oC5s",
+      "discount_rate": 0
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.721005+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58215339816,
+      "shop_id": 404716638,
+      "title": "Playmat Yugioh TCG Neoprene | Compatível | Mousepad Grande",
+      "price": 34.9,
+      "rating": 5.0,
       "sales": 20,
       "shop_type": [
         2
       ],
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfwhs57vf28566",
-      "product_link": "https://shopee.com.br/product/1578077104/22399037736",
-      "offer_link": "https://s.shopee.com.br/9KkPx0OPmT",
-      "discount_rate": 20
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820m0-mvyxy1icacxve0",
+      "product_link": "https://shopee.com.br/product/404716638/58215339816",
+      "offer_link": "https://s.shopee.com.br/50bRCjmvPy",
+      "discount_rate": 0
     },
-    "keyword": "MTG Commander",
-    "queued_at": "2026-12-15T20:01:47.687250+00:00"
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.721066+00:00"
   },
   {
     "offer": {
-      "item_id": 58204392578,
-      "shop_id": 326033363,
-      "title": "Deck box mtg caixa para 100 cartas de Magic the gathering comander jogo de jogo de RPG",
-      "price": 35.51,
+      "item_id": 23498156545,
+      "shop_id": 1384135510,
+      "title": "Deck Box Magnética Porta Cartas TCG 100+ MTG Pokémon YuGiOh Premium Showcase Case",
+      "price": 62.91,
       "rating": 4.9,
-      "sales": 27,
-      "shop_type": [
-        2
-      ],
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk46giotpo8y27",
-      "product_link": "https://shopee.com.br/product/326033363/58204392578",
-      "offer_link": "https://s.shopee.com.br/9pggXvMVla",
-      "discount_rate": 11
-    },
-    "keyword": "MTG Commander",
-    "queued_at": "2026-12-15T20:01:47.687272+00:00"
-  },
-  {
-    "offer": {
-      "item_id": 23994951354,
-      "shop_id": 1802289630,
-      "title": "Deck Commander Precon Proxy Senhor Dos Aneis LOTR 100 Cards MTG Mordor Rohan Fellowship Council",
-      "price": 68.4,
-      "rating": 4.8,
-      "sales": 32,
+      "sales": 14,
       "shop_type": [],
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-820mb-mp2afovj1cedaa",
-      "product_link": "https://shopee.com.br/product/1802289630/23994951354",
-      "offer_link": "https://s.shopee.com.br/9fNGLcN96Z",
-      "discount_rate": 28
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820l5-mnumqzusu77ka8",
+      "product_link": "https://shopee.com.br/product/1384135510/23498156545",
+      "offer_link": "https://s.shopee.com.br/5AurP2mI51",
+      "discount_rate": 23
     },
-    "keyword": "MTG Commander",
-    "queued_at": "2026-12-15T20:01:47.687293+00:00"
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.721107+00:00"
   },
   {
     "offer": {
-      "item_id": 58215471358,
-      "shop_id": 1802289630,
-      "title": "Deck Commander Precon Proxy Commander Masters Eldrazi Sliver MTG 100 Cartas",
-      "price": 68.4,
-      "rating": 5.0,
-      "sales": 12,
-      "shop_type": [],
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lz-mrem9p90ka2v2c",
-      "product_link": "https://shopee.com.br/product/1802289630/58215471358",
-      "offer_link": "https://s.shopee.com.br/A006kELsQf",
-      "discount_rate": 28
-    },
-    "keyword": "MTG Commander",
-    "queued_at": "2026-12-15T20:01:47.687326+00:00"
-  },
-  {
-    "offer": {
-      "item_id": 58270728497,
-      "shop_id": 1802289630,
-      "title": "Deck Commander Proxy Bloomburrow Squirreled Family MTG Precon 100 Cards",
-      "price": 68.4,
-      "rating": 4.8,
+      "item_id": 22199455206,
+      "shop_id": 908420120,
+      "title": "Display Expositor de 9 Cartas TCG | Organize e Destaque Sua Coleção | Pokemon Magic Yugioh",
+      "price": 29.9,
+      "rating": 4.9,
       "sales": 16,
       "shop_type": [],
-      "image_url": "https://cf.shopee.com.br/file/br-11134207-820li-muf403phct8had",
-      "product_link": "https://shopee.com.br/product/1802289630/58270728497",
-      "offer_link": "https://s.shopee.com.br/AUwNL9JyPm",
-      "discount_rate": 28
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lf-mmndljwer2me56",
+      "product_link": "https://shopee.com.br/product/908420120/22199455206",
+      "offer_link": "https://s.shopee.com.br/5VXhnel1P6",
+      "discount_rate": 0
     },
-    "keyword": "MTG Commander",
-    "queued_at": "2026-12-15T20:01:47.687345+00:00"
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.721141+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 9126705937,
+      "shop_id": 340250818,
+      "title": "Yu-gi-oh Tcg Originais Lote Sem Repetição C/50 + Lata Metalizada Yugioh - Yugi e Kaiba",
+      "price": 59.89,
+      "rating": 4.9,
+      "sales": 16,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lm-mmw9hp5xmtj455",
+      "product_link": "https://shopee.com.br/product/340250818/9126705937",
+      "offer_link": "https://s.shopee.com.br/5qAYCGjkjC",
+      "discount_rate": 0
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.721198+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 23091587990,
+      "shop_id": 445721324,
+      "title": "Yugioh Lote 50 Cartas Foil Brilhantes Clássicas Originais TCG cards",
+      "price": 49.9,
+      "rating": 4.7,
+      "sales": 21,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-7qukw-lianou0li5j330",
+      "product_link": "https://shopee.com.br/product/445721324/23091587990",
+      "offer_link": "https://s.shopee.com.br/6AnOasiU3I",
+      "discount_rate": 0
+    },
+    "keyword": "YuGiOh TCG",
+    "queued_at": "2026-12-16T02:15:57.721246+00:00"
   }
 ]

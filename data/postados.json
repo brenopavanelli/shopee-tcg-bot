@@ -713,5 +713,16 @@
     "discount_rate": 0,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/9V3q9JNmRU"
+  },
+  {
+    "item_id": 58271153937,
+    "shop_id": 1593084782,
+    "title": "Kit Expositor de Carta TCG Pokémon Magic Yugioh Acrílico Suporte Top Loader Cavalete Card",
+    "normalized_title": "kit expositor de carta tcg pokemon magic yugioh acrilico suporte top loader cavalete card",
+    "published_at": "2026-12-16T02:16:01.410357+00:00",
+    "price": 24.9,
+    "discount_rate": 29,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/3B9n1Mtu8R"
   }
 ]
