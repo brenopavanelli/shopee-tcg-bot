@@ -625,5 +625,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/3Vmd0HXpph"
+  },
+  {
+    "item_id": 6481830115,
+    "shop_id": 328330653,
+    "title": "Deck Inicial Magic the Gathering (MTG)",
+    "normalized_title": "deck inicial magic the gathering mtg",
+    "published_at": "2026-12-16T00:15:52.526365+00:00",
+    "price": 27.0,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/3g63CaXCUk"
   }
 ]
