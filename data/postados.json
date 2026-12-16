@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58267542317,
-    "shop_id": 1927383025,
-    "title": "Sleeve Transparente Shield Básico 63x88mm – 100 Unidades | Central Acessórios | Pokemon Magic Yu-Gi-Ho! One Piece TCG",
-    "normalized_title": "sleeve transparente shield basico 63x88mm 100 unidades central acessorios pokemon magic yu gi ho one piece tcg",
-    "published_at": "2026-12-13T06:46:07.185333+00:00",
-    "price": 13.5,
-    "discount_rate": 11,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/2qWruCRiHL"
-  },
-  {
     "item_id": 22095225243,
     "shop_id": 1907548914,
     "title": "Deck Box TCG - POKEMON MODELO POKEBOLA 400 CARTAS COM SLEEVES booster setup gamer",
@@ -911,5 +900,16 @@
     "discount_rate": 22,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/2BHG3xADME"
+  },
+  {
+    "item_id": 22899555527,
+    "shop_id": 1784511219,
+    "title": "Kit Yugioh 50 Cartas Deck Sem Repetir Originais Konami",
+    "normalized_title": "kit yugioh 50 cartas deck sem repetir originais konami",
+    "published_at": "2026-12-16T07:16:06.133218+00:00",
+    "price": 25.9,
+    "discount_rate": 30,
+    "keyword": "YuGiOh Deck",
+    "offer_link": "https://s.shopee.com.br/4qI1L2Z1Ht"
   }
 ]
