@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "offer": {
+      "item_id": 23394922085,
+      "shop_id": 432783486,
+      "title": "Lote 100 cartas Magic The Gathering Universe Beyond",
+      "price": 35.25,
+      "rating": 4.9,
+      "sales": 17,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-8262h-mmac3dllaxanf9",
+      "product_link": "https://shopee.com.br/product/432783486/23394922085",
+      "offer_link": "https://s.shopee.com.br/5LEHpllIug",
+      "discount_rate": 0
+    },
+    "keyword": "Magic The Gathering",
+    "queued_at": "2026-12-16T05:45:55.758228+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 22298099588,
+      "shop_id": 263468055,
+      "title": "Cartas Pokemon TCG Originais - Lotes com até 100 cartas sem repetidas - Cartas Brilhantes Garantidas",
+      "price": 12.0,
+      "rating": 4.9,
+      "sales": 207,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7blt6jl48cs48",
+      "product_link": "https://shopee.com.br/product/263468055/22298099588",
+      "offer_link": "https://s.shopee.com.br/1qePfLBU24",
+      "discount_rate": 40
+    },
+    "keyword": "Pokemon TCG",
+    "queued_at": "2026-12-16T05:45:58.963481+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 22094058133,
+      "shop_id": 1455674925,
+      "title": "Porta Cartas Caixa Deck Box para Pokémon TCG - Vários personagens (200 cartas)",
+      "price": 35.49,
+      "rating": 5.0,
+      "sales": 290,
+      "shop_type": [
+        2
+      ],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgtyjycmoqv4e7",
+      "product_link": "https://shopee.com.br/product/1455674925/22094058133",
+      "offer_link": "https://s.shopee.com.br/2BHG3xADME",
+      "discount_rate": 22
+    },
+    "keyword": "Pokemon TCG",
+    "queued_at": "2026-12-16T05:45:58.963670+00:00"
+  }
+]
