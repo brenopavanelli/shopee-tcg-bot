@@ -790,5 +790,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/4LLkPVpSlm"
+  },
+  {
+    "item_id": 58221517238,
+    "shop_id": 1653118640,
+    "title": "Álbum de Armazenamento de Cartas, 240 Cartas, Para Pokémon, TCG, Magic e YuGiOh!",
+    "normalized_title": "album de armazenamento de cartas 240 cartas para pokemon tcg magic e yugioh",
+    "published_at": "2026-12-16T04:01:44.811428+00:00",
+    "price": 35.89,
+    "discount_rate": 28,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/4VfAboopQp"
   }
 ]
