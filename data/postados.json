@@ -878,5 +878,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/5qAYQgjOtl"
+  },
+  {
+    "item_id": 23394922085,
+    "shop_id": 432783486,
+    "title": "Lote 100 cartas Magic The Gathering Universe Beyond",
+    "normalized_title": "lote 100 cartas magic the gathering universe beyond",
+    "published_at": "2026-12-16T06:01:30.255613+00:00",
+    "price": 35.25,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/5LEHpllIug"
   }
 ]
