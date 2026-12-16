@@ -757,5 +757,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/3g63cHs07a"
+  },
+  {
+    "item_id": 23798002813,
+    "shop_id": 493169478,
+    "title": "Lote de 100, 50 ou 25 cartas de Yu-Gi-Oh! Originais Yugioh Konami  Yu Gi Oh",
+    "normalized_title": "lote de 100 50 ou 25 cartas de yu gi oh originais yugioh konami yu gi oh",
+    "published_at": "2026-12-16T03:16:01.985291+00:00",
+    "price": 25.49,
+    "discount_rate": 15,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/3qPToarMmd"
   }
 ]
