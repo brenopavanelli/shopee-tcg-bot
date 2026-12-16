@@ -636,5 +636,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/3g63CaXCUk"
+  },
+  {
+    "item_id": 27144664025,
+    "shop_id": 1633742554,
+    "title": "Contador de Vida para Magic | Life Counter MTG | Commander e Casual",
+    "normalized_title": "contador de vida para magic life counter mtg commander e casual",
+    "published_at": "2026-12-16T00:31:17.994350+00:00",
+    "price": 12.59,
+    "discount_rate": 45,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/1CkpqxwiW"
   }
 ]
