@@ -1208,5 +1208,16 @@
     "discount_rate": 0,
     "keyword": "One Piece Card Game",
     "offer_link": "https://s.shopee.com.br/5fr8oTvHMs"
+  },
+  {
+    "item_id": 23099033025,
+    "shop_id": 379184848,
+    "title": "Protetor Magnético para cartas Pokémon, Magic, ONE PIECE",
+    "normalized_title": "protetor magnetico para cartas pokemon magic one piece",
+    "published_at": "2026-12-16T17:31:17.489052+00:00",
+    "price": 19.0,
+    "discount_rate": 5,
+    "keyword": "One Piece Card Game",
+    "offer_link": "https://s.shopee.com.br/5qAZ0mue1v"
   }
 ]
