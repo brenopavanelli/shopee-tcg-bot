@@ -1,22 +1,22 @@
 {
   "order": [
-    "Lorcana TCG",
-    "Pokemon TCG",
-    "One Piece Card Game",
-    "Star Wars Unlimited TCG",
     "YuGiOh Booster Box",
+    "MTG Bundle",
+    "Pokemon TCG",
+    "Pokemon Booster Box",
+    "Star Wars Unlimited TCG",
     "MTG Booster Box",
-    "Pokemon Elite Trainer Box",
-    "One Piece TCG",
     "Magic The Gathering",
     "Dragon Ball Super TCG",
     "One Piece Booster Box",
+    "One Piece TCG",
+    "One Piece Card Game",
     "Digimon Card Game",
-    "MTG Bundle",
-    "YuGiOh Deck",
-    "MTG Commander",
     "YuGiOh TCG",
-    "Pokemon Booster Box"
+    "Lorcana TCG",
+    "MTG Commander",
+    "YuGiOh Deck",
+    "Pokemon Elite Trainer Box"
   ],
-  "index": 16
+  "index": 2
 }
