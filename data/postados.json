@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 53666400287,
-    "shop_id": 464326997,
-    "title": "BOX POKÉMON COLEÇÃO MEGA FORÇAS ZERAORA DRAGONITE DARKRAI EX COPAG EVOLUÇÃO CARTAS BOOSTERS TCG CARD",
-    "normalized_title": "box pokemon colecao mega forcas zeraora dragonite darkrai ex copag evolucao cartas boosters tcg card",
-    "published_at": "2026-12-14T09:16:02.787140+00:00",
-    "price": 137.99,
-    "discount_rate": 54,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/1W1UJkWmzD"
-  },
-  {
     "item_id": 58267082891,
     "shop_id": 1209756667,
     "title": "Porta Cartas Pokemon Magic TCG Caixa Organizadora MDF 8 Divisórias para Cards e Colecionáveis",
@@ -1296,5 +1285,16 @@
     "discount_rate": 38,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/3g65NTlAch"
+  },
+  {
+    "item_id": 53666400287,
+    "shop_id": 464326997,
+    "title": "BOX POKÉMON COLEÇÃO MEGA FORÇAS ZERAORA DRAGONITE DARKRAI EX COPAG EVOLUÇÃO CARTAS BOOSTERS TCG CARD",
+    "normalized_title": "box pokemon colecao mega forcas zeraora dragonite darkrai ex copag evolucao cartas boosters tcg card",
+    "published_at": "2026-12-17T10:01:33.065401+00:00",
+    "price": 137.99,
+    "discount_rate": 54,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/30qOaFnhyV"
   }
 ]
