@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58215951285,
-    "shop_id": 1704759227,
-    "title": "Álbum Pokémon Pikachu 240 Cartas Porta Cards TCG Pasta Colecionador Presente para Fãs Vários Modelos",
-    "normalized_title": "album pokemon pikachu 240 cartas porta cards tcg pasta colecionador presente para fas varios modelos",
-    "published_at": "2026-12-14T20:01:43.713447+00:00",
-    "price": 39.9,
-    "discount_rate": 43,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/4qHwHsK6Df"
-  },
-  {
     "item_id": 58254431532,
     "shop_id": 1549181086,
     "title": "Sleeve Central Shields Básico 63mm x 88mm 100 Protetor de Carta Transparente Tamanho Padrão Pokemon Magic TCG",
@@ -1296,5 +1285,16 @@
     "discount_rate": 50,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/3qPVZmkXHi"
+  },
+  {
+    "item_id": 58207683636,
+    "shop_id": 1781192712,
+    "title": "Deck Box MTG Caixa Magic com Toploader Commander 100 cards c/ shield  Pokemon Yu-Gi-Oh! TCG Showcase",
+    "normalized_title": "deck box mtg caixa magic com toploader commander 100 cards c shield pokemon yu gi oh tcg showcase",
+    "published_at": "2026-12-17T22:16:06.928632+00:00",
+    "price": 28.9,
+    "discount_rate": 0,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/2BHHWbSIPx"
   }
 ]
