@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 45719187196,
-    "shop_id": 1856293711,
-    "title": "Álbum Fichário Para Cartas Pokémon Com Zíper, Capacidade Para 400 Cartas, Porta Cartas TCG Com Alça",
-    "normalized_title": "album fichario para cartas pokemon com ziper capacidade para 400 cartas porta cartas tcg com alca",
-    "published_at": "2026-12-14T02:16:09.249047+00:00",
-    "price": 108.99,
-    "discount_rate": 20,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/2gDRhtSLcI"
-  },
-  {
     "item_id": 21999649494,
     "shop_id": 1209802845,
     "title": "Fichário Álbum Pokémon Para Cartas TCG 400 Cartas 50 Folhas Com Zíper",
@@ -1252,5 +1241,16 @@
     "discount_rate": 0,
     "keyword": "One Piece Card Game",
     "offer_link": "https://s.shopee.com.br/1W1acDgvdZ"
+  },
+  {
+    "item_id": 58267314384,
+    "shop_id": 1643050727,
+    "title": "Protetor de Cartas Sleeve Shield Central - Pokémon Magic Photocard TCG - Transparente 63mm x 88mm",
+    "normalized_title": "protetor de cartas sleeve shield central pokemon magic photocard tcg transparente 63mm x 88mm",
+    "published_at": "2026-12-17T02:45:58.668387+00:00",
+    "price": 14.99,
+    "discount_rate": 64,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/30qN3U72fB"
   }
 ]
