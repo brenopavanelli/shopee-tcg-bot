@@ -1,93 +1,5 @@
 [
   {
-    "item_id": 58216739870,
-    "shop_id": 1039837243,
-    "title": "Deckbox Para Cartas TCG Capacidade 60 Cartas (Pokémon, Magic, Yu-Gi-Oh!, Lorcana, e outros TCG'S)",
-    "normalized_title": "deckbox para cartas tcg capacidade 60 cartas pokemon magic yu gi oh lorcana e outros tcg s",
-    "published_at": "2026-12-15T14:01:36.011671+00:00",
-    "price": 21.99,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/W90yuhJmB"
-  },
-  {
-    "item_id": 58220406547,
-    "shop_id": 1560754320,
-    "title": "TAKARA TOMY Disney Lorcana TCG Japanese Version Booster Pack Hyperia City Box",
-    "normalized_title": "takara tomy disney lorcana tcg japanese version booster pack hyperia city box",
-    "published_at": "2026-12-15T14:15:56.932580+00:00",
-    "price": 249.0,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/A006IN79V2"
-  },
-  {
-    "item_id": 46214645126,
-    "shop_id": 332601056,
-    "title": "Deck Box Pokémon One Piece Lorcana TCG Estilo Game Boy para até 100 Cartas",
-    "normalized_title": "deck box pokemon one piece lorcana tcg estilo game boy para ate 100 cartas",
-    "published_at": "2026-12-15T14:31:27.001296+00:00",
-    "price": 24.73,
-    "discount_rate": 38,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/AAJWUg6WA5"
-  },
-  {
-    "item_id": 58202624866,
-    "shop_id": 323746643,
-    "title": "PROXY TCG AVULSO - CARDS POKÉMON LORCANA YU GI OH DIGIMON FLESH AND BLOOD MAGIC DECK COMPLETO DECK PERSONALIZADO",
-    "normalized_title": "proxy tcg avulso cards pokemon lorcana yu gi oh digimon flesh and blood magic deck completo deck personalizado",
-    "published_at": "2026-12-15T14:46:03.969162+00:00",
-    "price": 24.9,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/AKcwgz5sp8"
-  },
-  {
-    "item_id": 23899029971,
-    "shop_id": 698608602,
-    "title": "Deck Box TCG para até 150 Cartas Pokémon Magic Yu-Gi-Oh! One Piece Lorcana com Trava FIRME",
-    "normalized_title": "deck box tcg para ate 150 cartas pokemon magic yu gi oh one piece lorcana com trava firme",
-    "published_at": "2026-12-15T15:15:55.711496+00:00",
-    "price": 34.73,
-    "discount_rate": 4,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/AUwMtI5FUB"
-  },
-  {
-    "item_id": 58263475049,
-    "shop_id": 296397701,
-    "title": "Prensa de Cards TCG Premium - Pokémon / One Piece / Yu-Gi-Oh / Lorcana / Magic The Gathering",
-    "normalized_title": "prensa de cards tcg premium pokemon one piece yu gi oh lorcana magic the gathering",
-    "published_at": "2026-12-15T15:31:24.749170+00:00",
-    "price": 49.99,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/9pgg647mq7"
-  },
-  {
-    "item_id": 58209247471,
-    "shop_id": 422763992,
-    "title": "Shield Matte Viper  para TCGs - Pokémon, MTG, One Piece, Lorcana, Magic - 100 unidades",
-    "normalized_title": "shield matte viper para tcgs pokemon mtg one piece lorcana magic 100 unidades",
-    "published_at": "2026-12-15T15:45:57.956475+00:00",
-    "price": 69.9,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/9AQzIqAKC3"
-  },
-  {
-    "item_id": 58272071189,
-    "shop_id": 1616629147,
-    "title": "Kit 30, 40 ou 50 Cartas Disney Lorcana TCG 100% Originais Lote em Inglês + 3 Foil + Rara + Super Rara",
-    "normalized_title": "kit 30 40 ou 50 cartas disney lorcana tcg 100 originais lote em ingles 3 foil rara super rara",
-    "published_at": "2026-12-15T16:01:33.755128+00:00",
-    "price": 29.9,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/8KrsJJDUsw"
-  },
-  {
     "item_id": 44034252263,
     "shop_id": 1651121464,
     "title": "Álbum Porta Cards TCG 240 Cartas Pasta Porta Cartas Pokémon Magic Yu-Gi-Oh One Piece com Elástico",
@@ -1285,5 +1197,16 @@
     "discount_rate": 0,
     "keyword": "One Piece Card Game",
     "offer_link": "https://s.shopee.com.br/4fycYJOLKm"
+  },
+  {
+    "item_id": 46214645126,
+    "shop_id": 332601056,
+    "title": "Deck Box Pokémon One Piece Lorcana TCG Estilo Game Boy para até 100 Cartas",
+    "normalized_title": "deck box pokemon one piece lorcana tcg estilo game boy para ate 100 cartas",
+    "published_at": "2026-12-18T16:16:08.805660+00:00",
+    "price": 24.73,
+    "discount_rate": 38,
+    "keyword": "One Piece TCG",
+    "offer_link": "https://s.shopee.com.br/qltzGcw7B"
   }
 ]
