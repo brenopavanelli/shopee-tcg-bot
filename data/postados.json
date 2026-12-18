@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58202589146,
-    "shop_id": 1708303830,
-    "title": "9-36 Cartas Foil Proxy Magic: The Gathering a sua escolha.",
-    "normalized_title": "9 36 cartas foil proxy magic the gathering a sua escolha",
-    "published_at": "2026-12-15T22:01:32.466082+00:00",
-    "price": 24.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/4fyaOQTOSm"
-  },
-  {
     "item_id": 58209302988,
     "shop_id": 1802289630,
     "title": "100 Cartas Commander Magic The Gathering Proxys Custom Personalizada - Sua Lista Mtg",
@@ -1131,5 +1120,16 @@
     "discount_rate": 0,
     "keyword": "Lorcana TCG",
     "offer_link": "https://s.shopee.com.br/BWD8vHtoZ"
+  },
+  {
+    "item_id": 58220406547,
+    "shop_id": 1560754320,
+    "title": "TAKARA TOMY Disney Lorcana TCG Japanese Version Booster Pack Hyperia City Box",
+    "normalized_title": "takara tomy disney lorcana tcg japanese version booster pack hyperia city box",
+    "published_at": "2026-12-18T22:01:39.409751+00:00",
+    "price": 243.0,
+    "discount_rate": 0,
+    "keyword": "Lorcana TCG",
+    "offer_link": "https://s.shopee.com.br/115K8SEj7k"
   }
 ]
