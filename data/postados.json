@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58266776166,
-    "shop_id": 754924235,
-    "title": "Lote de 100 Cartas Comuns e Incomuns Magic The Gathering",
-    "normalized_title": "lote de 100 cartas comuns e incomuns magic the gathering",
-    "published_at": "2026-12-15T21:31:33.743102+00:00",
-    "price": 25.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/LpbESjtFu"
-  },
-  {
-    "item_id": 58261717779,
-    "shop_id": 638564072,
-    "title": "PROXY PREMIUM PERSONALIZADO A SUA ESCOLHA! (MAGIC THE GATHERING)",
-    "normalized_title": "proxy premium personalizado a sua escolha magic the gathering",
-    "published_at": "2026-12-15T21:45:58.677452+00:00",
-    "price": 28.99,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/W91QljFux"
-  },
-  {
     "item_id": 58202589146,
     "shop_id": 1708303830,
     "title": "9-36 Cartas Foil Proxy Magic: The Gathering a sua escolha.",
@@ -1142,5 +1120,16 @@
     "discount_rate": 0,
     "keyword": "Lorcana TCG",
     "offer_link": "https://s.shopee.com.br/1CmwcIX9W"
+  },
+  {
+    "item_id": 58216739870,
+    "shop_id": 1039837243,
+    "title": "Deckbox Para Cartas TCG Capacidade 60 Cartas (Pokémon, Magic, Yu-Gi-Oh!, Lorcana, e outros TCG'S)",
+    "normalized_title": "deckbox para cartas tcg capacidade 60 cartas pokemon magic yu gi oh lorcana e outros tcg s",
+    "published_at": "2026-12-18T21:46:17.950053+00:00",
+    "price": 21.99,
+    "discount_rate": 0,
+    "keyword": "Lorcana TCG",
+    "offer_link": "https://s.shopee.com.br/BWD8vHtoZ"
   }
 ]
