@@ -1,38 +1,5 @@
 [
   {
-    "item_id": 58270522030,
-    "shop_id": 1625435036,
-    "title": "TAKARA TOMY Disney Lorcana TCG Japanese Edition Booster Pack “Hyperia City” Box",
-    "normalized_title": "takara tomy disney lorcana tcg japanese edition booster pack hyperia city box",
-    "published_at": "2026-12-15T13:16:11.807023+00:00",
-    "price": 211.0,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/1CkNzjDn2"
-  },
-  {
-    "item_id": 58209998778,
-    "shop_id": 1815599524,
-    "title": "SHIELD VIPER MATTE 100 UN. / PROTETOR DE CARTAS - POKEMON, MAGIC, TCG, MTG, ONE PIECE, Yu-Gi-Oh, LORCANA",
-    "normalized_title": "shield viper matte 100 un protetor de cartas pokemon magic tcg mtg one piece yu gi oh lorcana",
-    "published_at": "2026-12-15T13:31:24.115589+00:00",
-    "price": 69.8,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/BWAaIiaS5"
-  },
-  {
-    "item_id": 58271026291,
-    "shop_id": 1815599524,
-    "title": "Shield Matte Pro Player Protetor de Cartas TCG, MAGIC, POKÉMON, LORCANA.",
-    "normalized_title": "shield matte pro player protetor de cartas tcg magic pokemon lorcana",
-    "published_at": "2026-12-15T13:45:58.439217+00:00",
-    "price": 29.9,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/Lpambhx78"
-  },
-  {
     "item_id": 58216739870,
     "shop_id": 1039837243,
     "title": "Deckbox Para Cartas TCG Capacidade 60 Cartas (Pokémon, Magic, Yu-Gi-Oh!, Lorcana, e outros TCG'S)",
@@ -1307,5 +1274,16 @@
     "discount_rate": 15,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/40ivm5jtwX"
+  },
+  {
+    "item_id": 58209998778,
+    "shop_id": 1815599524,
+    "title": "SHIELD VIPER MATTE 100 UN. / PROTETOR DE CARTAS - POKEMON, MAGIC, TCG, MTG, ONE PIECE, Yu-Gi-Oh, LORCANA",
+    "normalized_title": "shield viper matte 100 un protetor de cartas pokemon magic tcg mtg one piece yu gi oh lorcana",
+    "published_at": "2026-12-18T13:46:12.063549+00:00",
+    "price": 69.8,
+    "discount_rate": 0,
+    "keyword": "One Piece Card Game",
+    "offer_link": "https://s.shopee.com.br/4fycYJOLKm"
   }
 ]
