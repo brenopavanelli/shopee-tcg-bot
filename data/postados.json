@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58206195414,
-    "shop_id": 982624884,
-    "title": "8 Cartas Proxy Avulsas Magic The Gathering MTG - Escolha Suas Cartas e Artes",
-    "normalized_title": "8 cartas proxy avulsas magic the gathering mtg escolha suas cartas e artes",
-    "published_at": "2026-12-15T23:31:16.774341+00:00",
-    "price": 19.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/4VfAC7U1nr"
-  },
-  {
     "item_id": 58202527192,
     "shop_id": 1621932046,
     "title": "Cartas Proxy Premium MTG - Monte sua Lista - Magic The Gathering",
@@ -1109,5 +1098,16 @@
     "discount_rate": 46,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/6q37DRA5CA"
+  },
+  {
+    "item_id": 58209302988,
+    "shop_id": 1802289630,
+    "title": "100 Cartas Commander Magic The Gathering Proxys Custom Personalizada - Sua Lista Mtg",
+    "normalized_title": "100 cartas commander magic the gathering proxys custom personalizada sua lista mtg",
+    "published_at": "2026-12-18T23:31:31.824807+00:00",
+    "price": 73.29,
+    "discount_rate": 28,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/6AnQQDCcY6"
   }
 ]
