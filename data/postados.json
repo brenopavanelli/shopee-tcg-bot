@@ -1,38 +1,5 @@
 [
   {
-    "item_id": 58202589108,
-    "shop_id": 1708303830,
-    "title": "9-36 Cartas Proxy Magic: The Gathering (sem Foil) a sua escolha.",
-    "normalized_title": "9 36 cartas proxy magic the gathering sem foil a sua escolha",
-    "published_at": "2026-12-15T22:31:28.148515+00:00",
-    "price": 19.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/50bQn2S7ms"
-  },
-  {
-    "item_id": 23695909667,
-    "shop_id": 696312438,
-    "title": "Deck Intermediário Magic the Gathering, MTG, completo 60 cartas. Pronto Para Jogar Escolha a Cor",
-    "normalized_title": "deck intermediario magic the gathering mtg completo 60 cartas pronto para jogar escolha a cor",
-    "published_at": "2026-12-15T22:45:57.137672+00:00",
-    "price": 34.99,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/5AuqzLRURv"
-  },
-  {
-    "item_id": 23994382496,
-    "shop_id": 337375054,
-    "title": "Deck Pauper - Magic The Gathering - Completo pronto para jogar (Inglês)",
-    "normalized_title": "deck pauper magic the gathering completo pronto para jogar ingles",
-    "published_at": "2026-12-15T23:01:31.940417+00:00",
-    "price": 28.49,
-    "discount_rate": 5,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/40itbCVvoi"
-  },
-  {
     "item_id": 58219027723,
     "shop_id": 1088599588,
     "title": "Lote de 50 cartas originais de Magic: the Gathering - Sem repetição - Cartas mistas ou de cor específica",
@@ -1131,5 +1098,16 @@
     "discount_rate": 0,
     "keyword": "Lorcana TCG",
     "offer_link": "https://s.shopee.com.br/2gDY7W8NkI"
+  },
+  {
+    "item_id": 58211176553,
+    "shop_id": 982624884,
+    "title": "Deck Commander Proxy 100 Cartas 6 Tintas - Lista 100% MTG Sua Magic The Gathering  + Tokens",
+    "normalized_title": "deck commander proxy 100 cartas 6 tintas lista 100 mtg sua magic the gathering tokens",
+    "published_at": "2026-12-18T23:01:39.625736+00:00",
+    "price": 159.9,
+    "discount_rate": 0,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/7KzNoM8BBD"
   }
 ]
