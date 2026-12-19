@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 18999716923,
-    "shop_id": 443174001,
-    "title": "JOGO YUGIOH - DECK PERSONALIZADO - 55 CARTAS! - CARTAS PROXY YUGIOH",
-    "normalized_title": "jogo yugioh deck personalizado 55 cartas cartas proxy yugioh",
-    "published_at": "2026-12-16T09:15:59.384410+00:00",
-    "price": 24.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/3g63wtdSeo"
-  },
-  {
-    "item_id": 21299494382,
-    "shop_id": 342398636,
-    "title": "Deck Yami Yugi, Mago Negro - Cartas Avulsas Originais - YuGiOh / Yu-Gi-Oh #Lote1",
-    "normalized_title": "deck yami yugi mago negro cartas avulsas originais yugioh yu gi oh lote1",
-    "published_at": "2026-12-16T09:31:19.496219+00:00",
-    "price": 12.5,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/3qPU9CcpJr"
-  },
-  {
     "item_id": 58270100723,
     "shop_id": 291579752,
     "title": "Deck Yugioh Seto Kaiba Proxy 42 Cartas Dragão Branco de Olhos Azuis Português ou Inglês Deck Pronto Clássico Anime",
@@ -1054,5 +1032,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/8VBLCV3jqw"
+  },
+  {
+    "item_id": 23798002813,
+    "shop_id": 493169478,
+    "title": "Lote de 100, 50 ou 25 cartas de Yu-Gi-Oh! Originais Yugioh Konami  Yu Gi Oh",
+    "normalized_title": "lote de 100 50 ou 25 cartas de yu gi oh originais yugioh konami yu gi oh",
+    "published_at": "2026-12-19T09:31:28.545484+00:00",
+    "price": 25.49,
+    "discount_rate": 15,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/8Krv0C4NBv"
   }
 ]
