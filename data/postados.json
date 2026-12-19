@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58270100939,
-    "shop_id": 291579752,
-    "title": "Deck Yugioh Joey Wheeler Proxy 44 Cartas Dragão Negro de Olhos Vermelhos Português ou Inglês Deck Pronto Anime",
-    "normalized_title": "deck yugioh joey wheeler proxy 44 cartas dragao negro de olhos vermelhos portugues ou ingles deck pronto anime",
-    "published_at": "2026-12-16T10:45:59.183903+00:00",
-    "price": 49.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/2Vu6Ykhu1j"
-  },
-  {
     "item_id": 22399037736,
     "shop_id": 1578077104,
     "title": "Deckbox/Caixa Magic Avatar Showcase 100+ Commander MTG/TCG AVATAR",
@@ -1054,5 +1043,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/1qeRGFT7Nm"
+  },
+  {
+    "item_id": 23498156545,
+    "shop_id": 1384135510,
+    "title": "Deck Box Magnética Porta Cartas TCG 100+ MTG Pokémon YuGiOh Premium Showcase Case",
+    "normalized_title": "deck box magnetica porta cartas tcg 100 mtg pokemon yugioh premium showcase case",
+    "published_at": "2026-12-19T11:01:29.358920+00:00",
+    "price": 62.91,
+    "discount_rate": 23,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/1gL13wTkil"
   }
 ]
