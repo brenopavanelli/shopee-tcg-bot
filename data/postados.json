@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 22094058133,
-    "shop_id": 1455674925,
-    "title": "Porta Cartas Caixa Deck Box para Pokémon TCG - Vários personagens (200 cartas)",
-    "normalized_title": "porta cartas caixa deck box para pokemon tcg varios personagens 200 cartas",
-    "published_at": "2026-12-16T06:31:18.256330+00:00",
-    "price": 35.49,
-    "discount_rate": 22,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/2BHG3xADME"
-  },
-  {
     "item_id": 22899555527,
     "shop_id": 1784511219,
     "title": "Kit Yugioh 50 Cartas Deck Sem Repetir Originais Konami",
@@ -1054,5 +1043,16 @@
     "discount_rate": 20,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/8VBL4F4BZ8"
+  },
+  {
+    "item_id": 58213386187,
+    "shop_id": 1802289630,
+    "title": "Deck Commander Precon Proxy Traduzido PT-BR Senhor dos Anéis LOTR MTG 100 Cartas Rohan Mordor Sociedade Conselho",
+    "normalized_title": "deck commander precon proxy traduzido pt br senhor dos aneis lotr mtg 100 cartas rohan mordor sociedade conselho",
+    "published_at": "2026-12-19T06:45:58.637929+00:00",
+    "price": 71.28,
+    "discount_rate": 28,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/8Krurw4ou7"
   }
 ]
