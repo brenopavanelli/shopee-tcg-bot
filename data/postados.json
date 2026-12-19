@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 22298099588,
-    "shop_id": 263468055,
-    "title": "Cartas Pokemon TCG Originais - Lotes com até 100 cartas sem repetidas - Cartas Brilhantes Garantidas",
-    "normalized_title": "cartas pokemon tcg originais lotes com ate 100 cartas sem repetidas cartas brilhantes garantidas",
-    "published_at": "2026-12-16T06:16:05.360029+00:00",
-    "price": 12.0,
-    "discount_rate": 40,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/1qePfLBU24"
-  },
-  {
     "item_id": 22094058133,
     "shop_id": 1455674925,
     "title": "Porta Cartas Caixa Deck Box para Pokémon TCG - Vários personagens (200 cartas)",
@@ -1043,5 +1032,16 @@
     "discount_rate": 40,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/907bfA2HYB"
+  },
+  {
+    "item_id": 58269704433,
+    "shop_id": 291579752,
+    "title": "MONTE SEU Deck Commander Proxy 100 Cartas Lista 100% Sua MTG Magic Personalizado EDH PT-BR ou Inglês + Tokens",
+    "normalized_title": "monte seu deck commander proxy 100 cartas lista 100 sua mtg magic personalizado edh pt br ou ingles tokens",
+    "published_at": "2026-12-19T06:16:11.069367+00:00",
+    "price": 79.9,
+    "discount_rate": 0,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/80F4TK65a1"
   }
 ]
