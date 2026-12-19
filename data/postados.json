@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 22899555527,
-    "shop_id": 1784511219,
-    "title": "Kit Yugioh 50 Cartas Deck Sem Repetir Originais Konami",
-    "normalized_title": "kit yugioh 50 cartas deck sem repetir originais konami",
-    "published_at": "2026-12-16T07:16:06.133218+00:00",
-    "price": 25.9,
-    "discount_rate": 30,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/4qI1L2Z1Ht"
-  },
-  {
     "item_id": 20299649908,
     "shop_id": 443174001,
     "title": "CARTAS - PROXY DECK YUGIOH! PT/BR - Deck de Personagem - Escolha o Seu!",
@@ -1065,5 +1054,16 @@
     "discount_rate": 1,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/20xrKISvku"
+  },
+  {
+    "item_id": 58213408095,
+    "shop_id": 982624884,
+    "title": "Deck Commander Proxy Goblin Storm Secret Lair 100 Cartas 6 Tintas - MTG Magic The Gathering + Tokens",
+    "normalized_title": "deck commander proxy goblin storm secret lair 100 cartas 6 tintas mtg magic the gathering tokens",
+    "published_at": "2026-12-19T07:16:16.615691+00:00",
+    "price": 159.9,
+    "discount_rate": 0,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/2LahiuRf50"
   }
 ]
