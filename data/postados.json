@@ -1,60 +1,5 @@
 [
   {
-    "item_id": 58265542834,
-    "shop_id": 1902505521,
-    "title": "Cartas One Piece Lote de 20 a 100 Cartas Originais Sem Repetição Bandai",
-    "normalized_title": "cartas one piece lote de 20 a 100 cartas originais sem repeticao bandai",
-    "published_at": "2026-12-16T16:46:01.934972+00:00",
-    "price": 15.9,
-    "discount_rate": 50,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/6AnPPOtNLt"
-  },
-  {
-    "item_id": 18098755465,
-    "shop_id": 479251059,
-    "title": "Kit com 10 à 50 Folhas para Cards e Cartas para fichário pasta Álbum argola 11 Furos 9 Bolsos Pokémon Magic Yugioh RPG Cardgame Figurinhas Coleção Colecionável Kpop Futebol copa do mundo bts black pink dragon ball naruto DIGIMON ONE PIECE",
-    "normalized_title": "kit com 10 a 50 folhas para cards e cartas para fichario pasta album argola 11 furos 9 bolsos pokemon magic yugioh rpg cardgame figurinhas colecao colecionavel kpop futebol copa do mundo bts black pink dragon ball naruto digimon one piece",
-    "published_at": "2026-12-16T17:02:00.421755+00:00",
-    "price": 21.78,
-    "discount_rate": 32,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/6L6pbhsk0w"
-  },
-  {
-    "item_id": 58204615166,
-    "shop_id": 996725741,
-    "title": "One Piece Lote de 15 a 100 cartas , Originais Bandai !",
-    "normalized_title": "one piece lote de 15 a 100 cartas originais bandai",
-    "published_at": "2026-12-16T17:15:57.267362+00:00",
-    "price": 17.9,
-    "discount_rate": 0,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/5fr8oTvHMs"
-  },
-  {
-    "item_id": 23099033025,
-    "shop_id": 379184848,
-    "title": "Protetor Magnético para cartas Pokémon, Magic, ONE PIECE",
-    "normalized_title": "protetor magnetico para cartas pokemon magic one piece",
-    "published_at": "2026-12-16T17:31:17.489052+00:00",
-    "price": 19.0,
-    "discount_rate": 5,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/5qAZ0mue1v"
-  },
-  {
-    "item_id": 58256767394,
-    "shop_id": 900571061,
-    "title": "Dragon Shield Perfect Fit - 100 Sleeves Internos Standard (Transparente) - Pokémon/Magic/One Piece",
-    "normalized_title": "dragon shield perfect fit 100 sleeves internos standard transparente pokemon magic one piece",
-    "published_at": "2026-12-16T17:45:55.548938+00:00",
-    "price": 44.99,
-    "discount_rate": 0,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/7KzMnXovzE"
-  },
-  {
     "item_id": 20497410266,
     "shop_id": 371742515,
     "title": "Digimon Lote de Cartas Originais TCG 100 cards",
@@ -1120,5 +1065,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh Deck",
     "offer_link": "https://s.shopee.com.br/6L6qWKHr7h"
+  },
+  {
+    "item_id": 22399037736,
+    "shop_id": 1578077104,
+    "title": "Deckbox/Caixa Magic Avatar Showcase 100+ Commander MTG/TCG AVATAR",
+    "normalized_title": "deckbox caixa magic avatar showcase 100 commander mtg tcg avatar",
+    "published_at": "2026-12-19T17:46:05.569961+00:00",
+    "price": 59.92,
+    "discount_rate": 20,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/2Vu7vDR1k3"
   }
 ]
