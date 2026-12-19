@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 23798002813,
-    "shop_id": 493169478,
-    "title": "Lote de 100, 50 ou 25 cartas de Yu-Gi-Oh! Originais Yugioh Konami  Yu Gi Oh",
-    "normalized_title": "lote de 100 50 ou 25 cartas de yu gi oh originais yugioh konami yu gi oh",
-    "published_at": "2026-12-16T03:16:01.985291+00:00",
-    "price": 25.49,
-    "discount_rate": 15,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/3qPToarMmd"
-  },
-  {
     "item_id": 58208330160,
     "shop_id": 1787227042,
     "title": "Yugioh Lote de 200 Cartas YU-GI-OH TCG Originais 14 Raras + 186  Comuns Poucas Repetições  Yu Gi Oh",
@@ -1054,5 +1043,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/6fjh18AiX9"
+  },
+  {
+    "item_id": 58261717779,
+    "shop_id": 638564072,
+    "title": "PROXY PREMIUM PERSONALIZADO A SUA ESCOLHA! (MAGIC THE GATHERING)",
+    "normalized_title": "proxy premium personalizado a sua escolha magic the gathering",
+    "published_at": "2026-12-19T03:31:13.192329+00:00",
+    "price": 28.99,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/6VQGopBLs8"
   }
 ]
