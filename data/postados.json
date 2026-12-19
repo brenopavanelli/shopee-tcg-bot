@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 22199455206,
-    "shop_id": 908420120,
-    "title": "Display Expositor de 9 Cartas TCG | Organize e Destaque Sua Coleção | Pokemon Magic Yugioh",
-    "normalized_title": "display expositor de 9 cartas tcg organize e destaque sua colecao pokemon magic yugioh",
-    "published_at": "2026-12-16T05:01:38.056362+00:00",
-    "price": 29.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/5VXhnel1P6"
-  },
-  {
     "item_id": 9126705937,
     "shop_id": 340250818,
     "title": "Yu-gi-oh Tcg Originais Lote Sem Repetição C/50 + Lata Metalizada Yugioh - Yugi e Kaiba",
@@ -1043,5 +1032,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/8AYVLubuIh"
+  },
+  {
+    "item_id": 58202527192,
+    "shop_id": 1621932046,
+    "title": "Cartas Proxy Premium MTG - Monte sua Lista - Magic The Gathering",
+    "normalized_title": "cartas proxy premium mtg monte sua lista magic the gathering",
+    "published_at": "2026-12-19T05:01:50.908545+00:00",
+    "price": 24.95,
+    "discount_rate": 10,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/2LaiPBy78a"
   }
 ]
