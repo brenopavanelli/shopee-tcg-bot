@@ -1043,5 +1043,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/1gL1by0eUW"
+  },
+  {
+    "item_id": 22899555527,
+    "shop_id": 1784511219,
+    "title": "Kit Yugioh 50 Cartas Deck Sem Repetir Originais Konami",
+    "normalized_title": "kit yugioh 50 cartas deck sem repetir originais konami",
+    "published_at": "2026-12-19T13:01:52.911307+00:00",
+    "price": 25.9,
+    "discount_rate": 30,
+    "keyword": "YuGiOh Deck",
+    "offer_link": "https://s.shopee.com.br/40ivk2Qjqx"
   }
 ]
