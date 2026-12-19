@@ -1,38 +1,5 @@
 [
   {
-    "item_id": 23994951354,
-    "shop_id": 1802289630,
-    "title": "Deck Commander Precon Proxy Senhor Dos Aneis LOTR 100 Cards MTG Mordor Rohan Fellowship Council",
-    "normalized_title": "deck commander precon proxy senhor dos aneis lotr 100 cards mtg mordor rohan fellowship council",
-    "published_at": "2026-12-16T11:46:04.918616+00:00",
-    "price": 68.4,
-    "discount_rate": 28,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/9fNGLcN96Z"
-  },
-  {
-    "item_id": 58215471358,
-    "shop_id": 1802289630,
-    "title": "Deck Commander Precon Proxy Commander Masters Eldrazi Sliver MTG 100 Cartas",
-    "normalized_title": "deck commander precon proxy commander masters eldrazi sliver mtg 100 cartas",
-    "published_at": "2026-12-16T12:01:36.696732+00:00",
-    "price": 68.4,
-    "discount_rate": 28,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/A006kELsQf"
-  },
-  {
-    "item_id": 58270728497,
-    "shop_id": 1802289630,
-    "title": "Deck Commander Proxy Bloomburrow Squirreled Family MTG Precon 100 Cards",
-    "normalized_title": "deck commander proxy bloomburrow squirreled family mtg precon 100 cards",
-    "published_at": "2026-12-16T12:16:02.536161+00:00",
-    "price": 68.4,
-    "discount_rate": 28,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/AUwNL9JyPm"
-  },
-  {
     "item_id": 58267542317,
     "shop_id": 1927383025,
     "title": "Sleeve Transparente Shield Básico 63x88mm – 100 Unidades | Central Acessórios | Pokemon Magic Yu-Gi-Ho! One Piece TCG",
@@ -1065,5 +1032,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/BWDHBZSlY"
+  },
+  {
+    "item_id": 23394922085,
+    "shop_id": 432783486,
+    "title": "Lote 100 cartas Magic The Gathering Universe Beyond",
+    "normalized_title": "lote 100 cartas magic the gathering universe beyond",
+    "published_at": "2026-12-19T12:16:08.358672+00:00",
+    "price": 35.25,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/1gL1by0eUW"
   }
 ]
