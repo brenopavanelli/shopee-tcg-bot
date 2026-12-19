@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58215339816,
-    "shop_id": 404716638,
-    "title": "Playmat Yugioh TCG Neoprene | Compatível | Mousepad Grande",
-    "normalized_title": "playmat yugioh tcg neoprene compativel mousepad grande",
-    "published_at": "2026-12-16T04:31:26.529967+00:00",
-    "price": 34.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/50bRCjmvPy"
-  },
-  {
-    "item_id": 23498156545,
-    "shop_id": 1384135510,
-    "title": "Deck Box Magnética Porta Cartas TCG 100+ MTG Pokémon YuGiOh Premium Showcase Case",
-    "normalized_title": "deck box magnetica porta cartas tcg 100 mtg pokemon yugioh premium showcase case",
-    "published_at": "2026-12-16T04:45:55.770597+00:00",
-    "price": 62.91,
-    "discount_rate": 23,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/5AurP2mI51"
-  },
-  {
     "item_id": 22199455206,
     "shop_id": 908420120,
     "title": "Display Expositor de 9 Cartas TCG | Organize e Destaque Sua Coleção | Pokemon Magic Yugioh",
@@ -1054,5 +1032,16 @@
     "discount_rate": 5,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/5fr9pIEWZ3"
+  },
+  {
+    "item_id": 58206195414,
+    "shop_id": 982624884,
+    "title": "8 Cartas Proxy Avulsas Magic The Gathering MTG - Escolha Suas Cartas e Artes",
+    "normalized_title": "8 cartas proxy avulsas magic the gathering mtg escolha suas cartas e artes",
+    "published_at": "2026-12-19T04:46:00.852087+00:00",
+    "price": 19.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/8AYVLubuIh"
   }
 ]
