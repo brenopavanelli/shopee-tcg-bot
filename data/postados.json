@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 6481830115,
-    "shop_id": 328330653,
-    "title": "Deck Inicial Magic the Gathering (MTG)",
-    "normalized_title": "deck inicial magic the gathering mtg",
-    "published_at": "2026-12-16T00:15:52.526365+00:00",
-    "price": 27.0,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/3g63CaXCUk"
-  },
-  {
     "item_id": 27144664025,
     "shop_id": 1633742554,
     "title": "Contador de Vida para Magic | Life Counter MTG | Commander e Casual",
@@ -1109,5 +1098,16 @@
     "discount_rate": 0,
     "keyword": "One Piece TCG",
     "offer_link": "https://s.shopee.com.br/7VInsOdC8R"
+  },
+  {
+    "item_id": 46905717479,
+    "shop_id": 322865003,
+    "title": "One Piece TCG Original – Lote com 100 Cartas Diferentes (Sem Repetição) + 5 brilhantes",
+    "normalized_title": "one piece tcg original lote com 100 cartas diferentes sem repeticao 5 brilhantes",
+    "published_at": "2026-12-19T00:16:12.227722+00:00",
+    "price": 79.9,
+    "discount_rate": 0,
+    "keyword": "One Piece TCG",
+    "offer_link": "https://s.shopee.com.br/6q375AfjUN"
   }
 ]
