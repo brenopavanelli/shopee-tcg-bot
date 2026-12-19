@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 23091587990,
-    "shop_id": 445721324,
-    "title": "Yugioh Lote 50 Cartas Foil Brilhantes Clássicas Originais TCG cards",
-    "normalized_title": "yugioh lote 50 cartas foil brilhantes classicas originais tcg cards",
-    "published_at": "2026-12-16T05:31:16.016630+00:00",
-    "price": 49.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/6AnOasiU3I"
-  },
-  {
     "item_id": 22399052843,
     "shop_id": 1606839165,
     "title": "Repack Booster Magic The Gathering (MTG) – Escolha o Seu – Mítico, Colecionador, Aprendiz",
@@ -1054,5 +1043,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/20xs0ZzNoY"
+  },
+  {
+    "item_id": 27144664025,
+    "shop_id": 1633742554,
+    "title": "Contador de Vida para Magic | Life Counter MTG | Commander e Casual",
+    "normalized_title": "contador de vida para magic life counter mtg commander e casual",
+    "published_at": "2026-12-19T05:45:59.347962+00:00",
+    "price": 12.59,
+    "discount_rate": 45,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/9AR1rT1eDC"
   }
 ]
