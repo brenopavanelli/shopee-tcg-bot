@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 22399052843,
-    "shop_id": 1606839165,
-    "title": "Repack Booster Magic The Gathering (MTG) – Escolha o Seu – Mítico, Colecionador, Aprendiz",
-    "normalized_title": "repack booster magic the gathering mtg escolha o seu mitico colecionador aprendiz",
-    "published_at": "2026-12-16T05:46:00.763280+00:00",
-    "price": 18.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/5qAYQgjOtl"
-  },
-  {
-    "item_id": 23394922085,
-    "shop_id": 432783486,
-    "title": "Lote 100 cartas Magic The Gathering Universe Beyond",
-    "normalized_title": "lote 100 cartas magic the gathering universe beyond",
-    "published_at": "2026-12-16T06:01:30.255613+00:00",
-    "price": 35.25,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/5LEHpllIug"
-  },
-  {
     "item_id": 22298099588,
     "shop_id": 263468055,
     "title": "Cartas Pokemon TCG Originais - Lotes com até 100 cartas sem repetidas - Cartas Brilhantes Garantidas",
@@ -1054,5 +1032,16 @@
     "discount_rate": 45,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/9AR1rT1eDC"
+  },
+  {
+    "item_id": 23494445613,
+    "shop_id": 224326425,
+    "title": "Deck Commander PRECON a sua escolha - 100 Cartas Proxy MTG - Magic the gathering",
+    "normalized_title": "deck commander precon a sua escolha 100 cartas proxy mtg magic the gathering",
+    "published_at": "2026-12-19T06:01:31.372570+00:00",
+    "price": 59.9,
+    "discount_rate": 40,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/907bfA2HYB"
   }
 ]
