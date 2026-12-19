@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58272062897,
-    "shop_id": 454657733,
-    "title": "Booster Box Reinado Delta ME06 - Pokémon TCG",
-    "normalized_title": "booster box reinado delta me06 pokemon tcg",
-    "published_at": "2026-12-16T21:46:13.287063+00:00",
-    "price": 419.9,
-    "discount_rate": 0,
-    "keyword": "Pokemon Booster Box",
-    "offer_link": "https://s.shopee.com.br/70MWsm8Nn6"
-  },
-  {
     "item_id": 58219270926,
     "shop_id": 436286277,
     "title": "Sleeves Dual Matte Standard Nacional Cards 66mm x 91mm Card Game Pokémon Lorcana One Piece MTG Flesh and Blood",
@@ -1175,5 +1164,16 @@
     "discount_rate": 65,
     "keyword": "One Piece Card Game",
     "offer_link": "https://s.shopee.com.br/1Cmzjg6nw"
+  },
+  {
+    "item_id": 58267499835,
+    "shop_id": 1902505521,
+    "title": "Cartas One Piece Lote 100 / 50 / 30 Cartas + 5 Brilhantes Sem Repetição Variadas",
+    "normalized_title": "cartas one piece lote 100 50 30 cartas 5 brilhantes sem repeticao variadas",
+    "published_at": "2026-12-19T22:01:24.054917+00:00",
+    "price": 23.9,
+    "discount_rate": 32,
+    "keyword": "One Piece Card Game",
+    "offer_link": "https://s.shopee.com.br/BWDC2fTSz"
   }
 ]
