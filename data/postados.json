@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 9126705937,
-    "shop_id": 340250818,
-    "title": "Yu-gi-oh Tcg Originais Lote Sem Repetição C/50 + Lata Metalizada Yugioh - Yugi e Kaiba",
-    "normalized_title": "yu gi oh tcg originais lote sem repeticao c 50 lata metalizada yugioh yugi e kaiba",
-    "published_at": "2026-12-16T05:15:57.141384+00:00",
-    "price": 59.89,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/5qAYCGjkjC"
-  },
-  {
     "item_id": 23091587990,
     "shop_id": 445721324,
     "title": "Yugioh Lote 50 Cartas Foil Brilhantes Clássicas Originais TCG cards",
@@ -1054,5 +1043,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/2Vu8bUxTnd"
+  },
+  {
+    "item_id": 6481830115,
+    "shop_id": 328330653,
+    "title": "Deck Inicial Magic the Gathering (MTG)",
+    "normalized_title": "deck inicial magic the gathering mtg",
+    "published_at": "2026-12-19T05:31:13.674437+00:00",
+    "price": 27.0,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/20xs0ZzNoY"
   }
 ]
