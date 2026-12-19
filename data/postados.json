@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 22593933901,
-    "shop_id": 342398636,
-    "title": "Deck Seto Kaiba, Dragão Branco / Blue Eyes - Cartas Avulsas Yugioh / Yu-Gi-Oh",
-    "normalized_title": "deck seto kaiba dragao branco blue eyes cartas avulsas yugioh yu gi oh",
-    "published_at": "2026-12-16T10:01:34.564531+00:00",
-    "price": 10.0,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/20xpxpjo2a"
-  },
-  {
     "item_id": 9478051056,
     "shop_id": 329965944,
     "title": "Deck Box Holder 100 + Gamegenic Magic Pokemon Yugioh",
@@ -1054,5 +1043,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/2Vu83TQa1q"
+  },
+  {
+    "item_id": 58221517238,
+    "shop_id": 1653118640,
+    "title": "Álbum de Armazenamento de Cartas, 240 Cartas, Para Pokémon, TCG, Magic e YuGiOh!",
+    "normalized_title": "album de armazenamento de cartas 240 cartas para pokemon tcg magic e yugioh",
+    "published_at": "2026-12-19T10:15:58.110804+00:00",
+    "price": 35.89,
+    "discount_rate": 28,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/2LahrARDMp"
   }
 ]
