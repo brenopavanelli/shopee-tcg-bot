@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58267499835,
-    "shop_id": 1902505521,
-    "title": "Cartas One Piece Lote 100 / 50 / 30 Cartas + 5 Brilhantes Sem Repetição Variadas",
-    "normalized_title": "cartas one piece lote 100 50 30 cartas 5 brilhantes sem repeticao variadas",
-    "published_at": "2026-12-16T16:31:14.142343+00:00",
-    "price": 23.9,
-    "discount_rate": 32,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/60TzD5u0gq"
-  },
-  {
     "item_id": 58265542834,
     "shop_id": 1902505521,
     "title": "Cartas One Piece Lote de 20 a 100 Cartas Originais Sem Repetição Bandai",
@@ -1120,5 +1109,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh Deck",
     "offer_link": "https://s.shopee.com.br/6VQGidHDmi"
+  },
+  {
+    "item_id": 58270100939,
+    "shop_id": 291579752,
+    "title": "Deck Yugioh Joey Wheeler Proxy 44 Cartas Dragão Negro de Olhos Vermelhos Português ou Inglês Deck Pronto Anime",
+    "normalized_title": "deck yugioh joey wheeler proxy 44 cartas dragao negro de olhos vermelhos portugues ou ingles deck pronto anime",
+    "published_at": "2026-12-19T16:31:16.327507+00:00",
+    "price": 49.9,
+    "discount_rate": 0,
+    "keyword": "YuGiOh Deck",
+    "offer_link": "https://s.shopee.com.br/6L6qWKHr7h"
   }
 ]
