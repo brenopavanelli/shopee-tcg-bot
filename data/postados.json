@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58208330160,
-    "shop_id": 1787227042,
-    "title": "Yugioh Lote de 200 Cartas YU-GI-OH TCG Originais 14 Raras + 186  Comuns Poucas Repetições  Yu Gi Oh",
-    "normalized_title": "yugioh lote de 200 cartas yu gi oh tcg originais 14 raras 186 comuns poucas repeticoes yu gi oh",
-    "published_at": "2026-12-16T03:31:19.568048+00:00",
-    "price": 99.99,
-    "discount_rate": 17,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/4B2KDCq66j"
-  },
-  {
-    "item_id": 15463335232,
-    "shop_id": 445721324,
-    "title": "Yugioh Lote de Cartas Originais TCG 50 Cartas Jogo Mago Negro Dragão Branco Deuses Egípicios",
-    "normalized_title": "yugioh lote de cartas originais tcg 50 cartas jogo mago negro dragao branco deuses egipicios",
-    "published_at": "2026-12-16T03:45:56.831058+00:00",
-    "price": 69.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/4LLkPVpSlm"
-  },
-  {
     "item_id": 58221517238,
     "shop_id": 1653118640,
     "title": "Álbum de Armazenamento de Cartas, 240 Cartas, Para Pokémon, TCG, Magic e YuGiOh!",
@@ -1054,5 +1032,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/6VQGopBLs8"
+  },
+  {
+    "item_id": 58202589146,
+    "shop_id": 1708303830,
+    "title": "9-36 Cartas Foil Proxy Magic: The Gathering a sua escolha.",
+    "normalized_title": "9 36 cartas foil proxy magic the gathering a sua escolha",
+    "published_at": "2026-12-19T03:46:09.673338+00:00",
+    "price": 24.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/6L6qcWBzD7"
   }
 ]
