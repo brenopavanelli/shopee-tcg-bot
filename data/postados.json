@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58221517238,
-    "shop_id": 1653118640,
-    "title": "Álbum de Armazenamento de Cartas, 240 Cartas, Para Pokémon, TCG, Magic e YuGiOh!",
-    "normalized_title": "album de armazenamento de cartas 240 cartas para pokemon tcg magic e yugioh",
-    "published_at": "2026-12-16T04:01:44.811428+00:00",
-    "price": 35.89,
-    "discount_rate": 28,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/4VfAboopQp"
-  },
-  {
     "item_id": 58266497092,
     "shop_id": 404716638,
     "title": "Playmat para YuGiOh Português 49x57cm  | TCG Duplo Compatível | Banner Lona",
@@ -1054,5 +1043,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/60U0DuDFt5"
+  },
+  {
+    "item_id": 23695909667,
+    "shop_id": 696312438,
+    "title": "Deck Intermediário Magic the Gathering, MTG, completo 60 cartas. Pronto Para Jogar Escolha a Cor",
+    "normalized_title": "deck intermediario magic the gathering mtg completo 60 cartas pronto para jogar escolha a cor",
+    "published_at": "2026-12-19T04:15:55.377255+00:00",
+    "price": 34.99,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/5qAa1bDtE4"
   }
 ]
