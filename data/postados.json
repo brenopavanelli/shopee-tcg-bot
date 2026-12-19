@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58265387442,
-    "shop_id": 1902505521,
-    "title": "One Piece Lote de Cartas Aleatórias Originais Bandai Luffy",
-    "normalized_title": "one piece lote de cartas aleatorias originais bandai luffy",
-    "published_at": "2026-12-16T15:31:29.450648+00:00",
-    "price": 18.9,
-    "discount_rate": 43,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/9KkRBDhJvQ"
-  },
-  {
-    "item_id": 58260718392,
-    "shop_id": 1446668224,
-    "title": "Sleeve Central Shield Básico - Pokémon, Magic, Photocard, One Piece, Exploding Kittens",
-    "normalized_title": "sleeve central shield basico pokemon magic photocard one piece exploding kittens",
-    "published_at": "2026-12-16T15:46:01.463226+00:00",
-    "price": 55.99,
-    "discount_rate": 35,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/9fNHZpg3FW"
-  },
-  {
     "item_id": 23899188765,
     "shop_id": 499558188,
     "title": "Sleeve holográfico 5,10,20 protetor de cartas Card Copa Pokemon Magic Kpop yugioh vanguard digimon one piece",
@@ -1120,5 +1098,16 @@
     "discount_rate": 0,
     "keyword": "YuGiOh Deck",
     "offer_link": "https://s.shopee.com.br/70MXJYFJll"
+  },
+  {
+    "item_id": 22593933901,
+    "shop_id": 342398636,
+    "title": "Deck Seto Kaiba, Dragão Branco / Blue Eyes - Cartas Avulsas Yugioh / Yu-Gi-Oh",
+    "normalized_title": "deck seto kaiba dragao branco blue eyes cartas avulsas yugioh yu gi oh",
+    "published_at": "2026-12-19T15:46:02.200548+00:00",
+    "price": 10.0,
+    "discount_rate": 0,
+    "keyword": "YuGiOh Deck",
+    "offer_link": "https://s.shopee.com.br/6q377FFx6k"
   }
 ]
