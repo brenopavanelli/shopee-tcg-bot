@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58202611240,
-    "shop_id": 1708303830,
-    "title": "Deck Commander 100 cartas Proxy Magic: The Gathering a sua escolha, Comandante Foil.",
-    "normalized_title": "deck commander 100 cartas proxy magic the gathering a sua escolha comandante foil",
-    "published_at": "2026-12-16T00:01:36.286863+00:00",
-    "price": 199.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/3Vmd0HXpph"
-  },
-  {
     "item_id": 6481830115,
     "shop_id": 328330653,
     "title": "Deck Inicial Magic the Gathering (MTG)",
@@ -1109,5 +1098,16 @@
     "discount_rate": 40,
     "keyword": "One Piece TCG",
     "offer_link": "https://s.shopee.com.br/30qOW7uKGR"
+  },
+  {
+    "item_id": 58251611420,
+    "shop_id": 1674359150,
+    "title": "Sleeve Pokémon Magic Premium Matte GEM 100 un Shield TCG Protetor de Carta 63x88 One Piece",
+    "normalized_title": "sleeve pokemon magic premium matte gem 100 un shield tcg protetor de carta 63x88 one piece",
+    "published_at": "2026-12-19T00:01:37.007793+00:00",
+    "price": 69.95,
+    "discount_rate": 0,
+    "keyword": "One Piece TCG",
+    "offer_link": "https://s.shopee.com.br/7VInsOdC8R"
   }
 ]
