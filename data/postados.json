@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 20299649908,
-    "shop_id": 443174001,
-    "title": "CARTAS - PROXY DECK YUGIOH! PT/BR - Deck de Personagem - Escolha o Seu!",
-    "normalized_title": "cartas proxy deck yugioh pt br deck de personagem escolha o seu",
-    "published_at": "2026-12-16T07:31:16.332915+00:00",
-    "price": 53.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/50bRXLYNww"
-  },
-  {
     "item_id": 58217699989,
     "shop_id": 291579752,
     "title": "🔥 Cartas Yu-Gi-Oh Proxy Personalizadas Monte Seu Deck Yugioh em Português ou Inglês 9 a 45 Cartas Premium",
@@ -1065,5 +1054,16 @@
     "discount_rate": 0,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/2LahiuRf50"
+  },
+  {
+    "item_id": 22298099588,
+    "shop_id": 263468055,
+    "title": "Cartas Pokemon TCG Originais - Lotes com até 100 cartas sem repetidas - Cartas Brilhantes Garantidas",
+    "normalized_title": "cartas pokemon tcg originais lotes com ate 100 cartas sem repetidas cartas brilhantes garantidas",
+    "published_at": "2026-12-19T07:31:32.197179+00:00",
+    "price": 12.0,
+    "discount_rate": 40,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/4qI2lcgjFk"
   }
 ]
