@@ -1,93 +1,5 @@
 [
   {
-    "item_id": 27144664025,
-    "shop_id": 1633742554,
-    "title": "Contador de Vida para Magic | Life Counter MTG | Commander e Casual",
-    "normalized_title": "contador de vida para magic life counter mtg commander e casual",
-    "published_at": "2026-12-16T00:31:17.994350+00:00",
-    "price": 12.59,
-    "discount_rate": 45,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/1CkpqxwiW"
-  },
-  {
-    "item_id": 23494445613,
-    "shop_id": 224326425,
-    "title": "Deck Commander PRECON a sua escolha - 100 Cartas Proxy MTG - Magic the gathering",
-    "normalized_title": "deck commander precon a sua escolha 100 cartas proxy mtg magic the gathering",
-    "published_at": "2026-12-16T00:46:02.996403+00:00",
-    "price": 59.9,
-    "discount_rate": 40,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/BWB29xJNZ"
-  },
-  {
-    "item_id": 58269704433,
-    "shop_id": 291579752,
-    "title": "MONTE SEU Deck Commander Proxy 100 Cartas Lista 100% Sua MTG Magic Personalizado EDH PT-BR ou Inglês + Tokens",
-    "normalized_title": "monte seu deck commander proxy 100 cartas lista 100 sua mtg magic personalizado edh pt br ou ingles tokens",
-    "published_at": "2026-12-16T01:01:28.991036+00:00",
-    "price": 79.9,
-    "discount_rate": 0,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/W91Qlw2hf"
-  },
-  {
-    "item_id": 22898548836,
-    "shop_id": 326033363,
-    "title": "Contador de vida magic the gathering mtg jogo de RPG comander",
-    "normalized_title": "contador de vida magic the gathering mtg jogo de rpg comander",
-    "published_at": "2026-12-16T01:16:01.529794+00:00",
-    "price": 15.93,
-    "discount_rate": 20,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/gSRd4vPMi"
-  },
-  {
-    "item_id": 58213386187,
-    "shop_id": 1802289630,
-    "title": "Deck Commander Precon Proxy Traduzido PT-BR Senhor dos Anéis LOTR MTG 100 Cartas Rohan Mordor Sociedade Conselho",
-    "normalized_title": "deck commander precon proxy traduzido pt br senhor dos aneis lotr mtg 100 cartas rohan mordor sociedade conselho",
-    "published_at": "2026-12-16T01:31:14.565992+00:00",
-    "price": 71.28,
-    "discount_rate": 28,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/qlrpNum1l"
-  },
-  {
-    "item_id": 58202527968,
-    "shop_id": 1621932046,
-    "title": "Deck Commander Proxy 100 Cartas Personalizadas MTG - Monte sua Lista Magic The Gathering",
-    "normalized_title": "deck commander proxy 100 cartas personalizadas mtg monte sua lista magic the gathering",
-    "published_at": "2026-12-16T01:45:57.851132+00:00",
-    "price": 172.47,
-    "discount_rate": 1,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/115I1gu8go"
-  },
-  {
-    "item_id": 58213408095,
-    "shop_id": 982624884,
-    "title": "Deck Commander Proxy Goblin Storm Secret Lair 100 Cartas 6 Tintas - MTG Magic The Gathering + Tokens",
-    "normalized_title": "deck commander proxy goblin storm secret lair 100 cartas 6 tintas mtg magic the gathering tokens",
-    "published_at": "2026-12-16T02:01:28.040495+00:00",
-    "price": 159.9,
-    "discount_rate": 0,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/9V3q9JNmRU"
-  },
-  {
-    "item_id": 58271153937,
-    "shop_id": 1593084782,
-    "title": "Kit Expositor de Carta TCG Pokémon Magic Yugioh Acrílico Suporte Top Loader Cavalete Card",
-    "normalized_title": "kit expositor de carta tcg pokemon magic yugioh acrilico suporte top loader cavalete card",
-    "published_at": "2026-12-16T02:16:01.410357+00:00",
-    "price": 24.9,
-    "discount_rate": 29,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/3B9n1Mtu8R"
-  },
-  {
     "item_id": 54359930220,
     "shop_id": 1651121464,
     "title": "Álbum para Cartas – 240 Cartas para Pokémon, TCG, Magic e YuGiOh! Ideal para Colecionadores!",
@@ -1120,5 +1032,16 @@
     "discount_rate": 24,
     "keyword": "One Piece TCG",
     "offer_link": "https://s.shopee.com.br/6VQGgYh0AL"
+  },
+  {
+    "item_id": 58207828724,
+    "shop_id": 1690282321,
+    "title": "DECK BOX PREMIUM PARA TCG – MAGIC THE GATHERING – SUPORTA MAIS DE 170 CARTAS SEM SLEEVES",
+    "normalized_title": "deck box premium para tcg magic the gathering suporta mais de 170 cartas sem sleeves",
+    "published_at": "2026-12-19T02:16:29.759346+00:00",
+    "price": 19.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/7pvePH6HAG"
   }
 ]
