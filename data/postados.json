@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 22394149743,
-    "shop_id": 698608602,
-    "title": "Deck Box para 60 TCGS Pokémon YuGiOh Magic OnePiece VÁRIAS CORES versão REFORÇADA Protege e Organiza",
-    "normalized_title": "deck box para 60 tcgs pokemon yugioh magic onepiece varias cores versao reforcada protege e organiza",
-    "published_at": "2026-12-16T02:45:54.366220+00:00",
-    "price": 24.9,
-    "discount_rate": 11,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/3VmdPysdSX"
-  },
-  {
     "item_id": 20999848284,
     "shop_id": 404716638,
     "title": "Playmat YuGiOh TCG Compatível Português Duplo | 49x57 cm  | Banner Lona Vinil",
@@ -1043,5 +1032,16 @@
     "discount_rate": 15,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/7fcECy6uVF"
+  },
+  {
+    "item_id": 22898954168,
+    "shop_id": 406861258,
+    "title": "Booster ORIGINAL Magic: The Gathering (varias edições)",
+    "normalized_title": "booster original magic the gathering varias edicoes",
+    "published_at": "2026-12-19T02:46:02.975631+00:00",
+    "price": 40.9,
+    "discount_rate": 1,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/7Afxc38oWC"
   }
 ]
