@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 22493951780,
-    "shop_id": 287286955,
-    "title": "Deck Box Para 400 Cards Pokémon, Magic, Yugioh, Photocards - Estojo, Case",
-    "normalized_title": "deck box para 400 cards pokemon magic yugioh photocards estojo case",
-    "published_at": "2026-12-16T09:01:35.425911+00:00",
-    "price": 57.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/3Vmdkae5zl"
-  },
-  {
     "item_id": 18999716923,
     "shop_id": 443174001,
     "title": "JOGO YUGIOH - DECK PERSONALIZADO - 55 CARTAS! - CARTAS PROXY YUGIOH",
@@ -1054,5 +1043,16 @@
     "discount_rate": 11,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/80F4ba5drp"
+  },
+  {
+    "item_id": 20999848284,
+    "shop_id": 404716638,
+    "title": "Playmat YuGiOh TCG Compatível Português Duplo | 49x57 cm  | Banner Lona Vinil",
+    "normalized_title": "playmat yugioh tcg compativel portugues duplo 49x57 cm banner lona vinil",
+    "published_at": "2026-12-19T09:15:58.721310+00:00",
+    "price": 42.9,
+    "discount_rate": 0,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/8VBLCV3jqw"
   }
 ]
