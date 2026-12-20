@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58267843336,
-    "shop_id": 217963078,
-    "title": "Arte Expandida Para Binder 3x3 Extended Art Decoração para Fichário Pokémon TCG",
-    "normalized_title": "arte expandida para binder 3x3 extended art decoracao para fichario pokemon tcg",
-    "published_at": "2026-12-17T05:31:15.344932+00:00",
-    "price": 17.99,
-    "discount_rate": 0,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/3LTEyrmRIb"
-  },
-  {
     "item_id": 47321208377,
     "shop_id": 464326997,
     "title": "BOOSTER BOX PORTUGUÊS REINADO DELTA MEGA EVOLUÇÃO ME06 COPAG POKÉMON TCG CARTA DISPLAY MEGA RAYQUAZA",
@@ -1197,5 +1186,16 @@
     "discount_rate": 36,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/8poGLiyIuQ"
+  },
+  {
+    "item_id": 45055621702,
+    "shop_id": 223145265,
+    "title": "Kit de Cartas Pokémon TCG Originais com BRILHANTES COPAG Foil, Reverse Foil, Holografica, Brilhante",
+    "normalized_title": "kit de cartas pokemon tcg originais com brilhantes copag foil reverse foil holografica brilhante",
+    "published_at": "2026-12-20T05:46:07.999184+00:00",
+    "price": 17.9,
+    "discount_rate": 50,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/8VBPx6zZaO"
   }
 ]
