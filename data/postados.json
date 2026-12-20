@@ -1219,5 +1219,16 @@
     "discount_rate": 0,
     "keyword": "One Piece Card Game",
     "offer_link": "https://s.shopee.com.br/1W1amUaOlN"
+  },
+  {
+    "item_id": 20497410266,
+    "shop_id": 371742515,
+    "title": "Digimon Lote de Cartas Originais TCG 100 cards",
+    "normalized_title": "digimon lote de cartas originais tcg 100 cards",
+    "published_at": "2026-12-20T00:01:42.929849+00:00",
+    "price": 59.99,
+    "discount_rate": 0,
+    "keyword": "Digimon Card Game",
+    "offer_link": "https://s.shopee.com.br/3g65LQAXzm"
   }
 ]
