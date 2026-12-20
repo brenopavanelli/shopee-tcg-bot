@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58267082891,
-    "shop_id": 1209756667,
-    "title": "Porta Cartas Pokemon Magic TCG Caixa Organizadora MDF 8 Divisórias para Cards e Colecionáveis",
-    "normalized_title": "porta cartas pokemon magic tcg caixa organizadora mdf 8 divisorias para cards e colecionaveis",
-    "published_at": "2026-12-17T19:01:33.000940+00:00",
-    "price": 28.9,
-    "discount_rate": 28,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/2gDYBdoyeP"
-  },
-  {
-    "item_id": 58205056904,
-    "shop_id": 1679540190,
-    "title": "Álbum Pokémon TCG 240/400/540 Cartas Pikachu Eevee Charizard Pasta Premium Pronta Entrega Brasil",
-    "normalized_title": "album pokemon tcg 240 400 540 cartas pikachu eevee charizard pasta premium pronta entrega brasil",
-    "published_at": "2026-12-17T19:16:00.340895+00:00",
-    "price": 39.99,
-    "discount_rate": 50,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/3qPVZmkXHi"
-  },
-  {
     "item_id": 58207683636,
     "shop_id": 1781192712,
     "title": "Deck Box MTG Caixa Magic com Toploader Commander 100 cards c/ shield  Pokemon Yu-Gi-Oh! TCG Showcase",
@@ -1219,5 +1197,16 @@
     "discount_rate": 54,
     "keyword": "Pokemon Booster Box",
     "offer_link": "https://s.shopee.com.br/9KkWwdwOtj"
+  },
+  {
+    "item_id": 23099033025,
+    "shop_id": 379184848,
+    "title": "Protetor Magnético para cartas Pokémon, Magic, ONE PIECE",
+    "normalized_title": "protetor magnetico para cartas pokemon magic one piece",
+    "published_at": "2026-12-20T21:46:03.718264+00:00",
+    "price": 19.0,
+    "discount_rate": 5,
+    "keyword": "One Piece Card Game",
+    "offer_link": "https://s.shopee.com.br/20xwB5RxfX"
   }
 ]
