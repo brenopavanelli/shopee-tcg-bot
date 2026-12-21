@@ -1,60 +1,5 @@
 [
   {
-    "item_id": 58263475049,
-    "shop_id": 296397701,
-    "title": "Prensa de Cards TCG Premium - Pokémon / One Piece / Yu-Gi-Oh / Lorcana / Magic The Gathering",
-    "normalized_title": "prensa de cards tcg premium pokemon one piece yu gi oh lorcana magic the gathering",
-    "published_at": "2026-12-18T17:01:57.309509+00:00",
-    "price": 49.99,
-    "discount_rate": 0,
-    "keyword": "One Piece TCG",
-    "offer_link": "https://s.shopee.com.br/1W1ajNCp6x"
-  },
-  {
-    "item_id": 58209247471,
-    "shop_id": 422763992,
-    "title": "Shield Matte Viper  para TCGs - Pokémon, MTG, One Piece, Lorcana, Magic - 100 unidades",
-    "normalized_title": "shield matte viper para tcgs pokemon mtg one piece lorcana magic 100 unidades",
-    "published_at": "2026-12-18T17:16:09.545128+00:00",
-    "price": 69.9,
-    "discount_rate": 0,
-    "keyword": "One Piece TCG",
-    "offer_link": "https://s.shopee.com.br/2BHHWbAHl9"
-  },
-  {
-    "item_id": 23595170723,
-    "shop_id": 1927383025,
-    "title": "Toploader Rígido Cristal para TCG Pokemon Magic Yu-Gi-Ho! One Piece – 5/10/15/25 Unidades | 63mmx88mm | BRA | Top Loader",
-    "normalized_title": "toploader rigido cristal para tcg pokemon magic yu gi ho one piece 5 10 15 25 unidades 63mmx88mm bra top loader",
-    "published_at": "2026-12-18T18:46:12.835527+00:00",
-    "price": 14.75,
-    "discount_rate": 29,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/4VfCM0Oyfj"
-  },
-  {
-    "item_id": 23194309162,
-    "shop_id": 342781586,
-    "title": "Lote 100 / 50 / 20 Cartas de One Piece Card Game TCG Original Bandai - Luffy - Zoro -  Sanji",
-    "normalized_title": "lote 100 50 20 cartas de one piece card game tcg original bandai luffy zoro sanji",
-    "published_at": "2026-12-18T19:01:33.973260+00:00",
-    "price": 7.9,
-    "discount_rate": 74,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/50bSwvN4es"
-  },
-  {
-    "item_id": 58261163799,
-    "shop_id": 346314669,
-    "title": "Toploader Case Magnético Bra Para Cards Tcg Pokemon, Magic, One Piece e outros 4mm",
-    "normalized_title": "toploader case magnetico bra para cards tcg pokemon magic one piece e outros 4mm",
-    "published_at": "2026-12-18T19:16:03.864641+00:00",
-    "price": 18.99,
-    "discount_rate": 16,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/gSTmxdZS8"
-  },
-  {
     "item_id": 58262936496,
     "shop_id": 346314669,
     "title": "Sleeve Transparante Bra Para Cards Tcg Pokemon, Magic, One Piece e outros",
@@ -1230,5 +1175,16 @@
     "discount_rate": 0,
     "keyword": "Lorcana TCG",
     "offer_link": "https://s.shopee.com.br/1LiFOvdAt5"
+  },
+  {
+    "item_id": 23595170723,
+    "shop_id": 1927383025,
+    "title": "Toploader Rígido Cristal para TCG Pokemon Magic Yu-Gi-Ho! One Piece – 5/10/15/25 Unidades | 63mmx88mm | BRA | Top Loader",
+    "normalized_title": "toploader rigido cristal para tcg pokemon magic yu gi ho one piece 5 10 15 25 unidades 63mmx88mm bra top loader",
+    "published_at": "2026-12-21T19:16:08.052179+00:00",
+    "price": 14.75,
+    "discount_rate": 29,
+    "keyword": "One Piece TCG",
+    "offer_link": "https://s.shopee.com.br/2qX3BgXSqE"
   }
 ]
