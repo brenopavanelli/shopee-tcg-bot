@@ -1,49 +1,5 @@
 [
   {
-    "item_id": 58254431532,
-    "shop_id": 1549181086,
-    "title": "Sleeve Central Shields Básico 63mm x 88mm 100 Protetor de Carta Transparente Tamanho Padrão Pokemon Magic TCG",
-    "normalized_title": "sleeve central shields basico 63mm x 88mm 100 protetor de carta transparente tamanho padrao pokemon magic tcg",
-    "published_at": "2026-12-18T12:46:06.418972+00:00",
-    "price": 16.99,
-    "discount_rate": 15,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/40ivm5jtwX"
-  },
-  {
-    "item_id": 58209998778,
-    "shop_id": 1815599524,
-    "title": "SHIELD VIPER MATTE 100 UN. / PROTETOR DE CARTAS - POKEMON, MAGIC, TCG, MTG, ONE PIECE, Yu-Gi-Oh, LORCANA",
-    "normalized_title": "shield viper matte 100 un protetor de cartas pokemon magic tcg mtg one piece yu gi oh lorcana",
-    "published_at": "2026-12-18T13:46:12.063549+00:00",
-    "price": 69.8,
-    "discount_rate": 0,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/4fycYJOLKm"
-  },
-  {
-    "item_id": 46214645126,
-    "shop_id": 332601056,
-    "title": "Deck Box Pokémon One Piece Lorcana TCG Estilo Game Boy para até 100 Cartas",
-    "normalized_title": "deck box pokemon one piece lorcana tcg estilo game boy para ate 100 cartas",
-    "published_at": "2026-12-18T16:16:08.805660+00:00",
-    "price": 24.73,
-    "discount_rate": 38,
-    "keyword": "One Piece TCG",
-    "offer_link": "https://s.shopee.com.br/qltzGcw7B"
-  },
-  {
-    "item_id": 58202624866,
-    "shop_id": 323746643,
-    "title": "PROXY TCG AVULSO - CARDS POKÉMON LORCANA YU GI OH DIGIMON FLESH AND BLOOD MAGIC DECK COMPLETO DECK PERSONALIZADO",
-    "normalized_title": "proxy tcg avulso cards pokemon lorcana yu gi oh digimon flesh and blood magic deck completo deck personalizado",
-    "published_at": "2026-12-18T16:31:20.925801+00:00",
-    "price": 24.9,
-    "discount_rate": 0,
-    "keyword": "One Piece TCG",
-    "offer_link": "https://s.shopee.com.br/3LTEwoBofg"
-  },
-  {
     "item_id": 23899029971,
     "shop_id": 698608602,
     "title": "Deck Box TCG para até 150 Cartas Pokémon Magic Yu-Gi-Oh! One Piece Lorcana com Trava FIRME",
@@ -1252,5 +1208,16 @@
     "discount_rate": 38,
     "keyword": "Pokemon TCG",
     "offer_link": "https://s.shopee.com.br/qlyp1Sl99"
+  },
+  {
+    "item_id": 58209998778,
+    "shop_id": 1815599524,
+    "title": "SHIELD VIPER MATTE 100 UN. / PROTETOR DE CARTAS - POKEMON, MAGIC, TCG, MTG, ONE PIECE, Yu-Gi-Oh, LORCANA",
+    "normalized_title": "shield viper matte 100 un protetor de cartas pokemon magic tcg mtg one piece yu gi oh lorcana",
+    "published_at": "2026-12-21T16:31:28.395416+00:00",
+    "price": 69.8,
+    "discount_rate": 0,
+    "keyword": "Lorcana TCG",
+    "offer_link": "https://s.shopee.com.br/2gDczNY6BD"
   }
 ]
