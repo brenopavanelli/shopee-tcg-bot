@@ -1197,5 +1197,16 @@
     "discount_rate": 4,
     "keyword": "One Piece TCG",
     "offer_link": "https://s.shopee.com.br/1BOpCcdoE4"
+  },
+  {
+    "item_id": 58263475049,
+    "shop_id": 296397701,
+    "title": "Prensa de Cards TCG Premium - Pokémon / One Piece / Yu-Gi-Oh / Lorcana / Magic The Gathering",
+    "normalized_title": "prensa de cards tcg premium pokemon one piece yu gi oh lorcana magic the gathering",
+    "published_at": "2026-12-21T20:01:35.858681+00:00",
+    "price": 49.99,
+    "discount_rate": 0,
+    "keyword": "One Piece TCG",
+    "offer_link": "https://s.shopee.com.br/W98POgLa0"
   }
 ]
