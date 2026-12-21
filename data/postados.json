@@ -1,60 +1,5 @@
 [
   {
-    "item_id": 58270522030,
-    "shop_id": 1625435036,
-    "title": "TAKARA TOMY Disney Lorcana TCG Japanese Edition Booster Pack “Hyperia City” Box",
-    "normalized_title": "takara tomy disney lorcana tcg japanese edition booster pack hyperia city box",
-    "published_at": "2026-12-18T21:16:23.129471+00:00",
-    "price": 206.0,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/LpdLEHGTY"
-  },
-  {
-    "item_id": 58271026291,
-    "shop_id": 1815599524,
-    "title": "Shield Matte Pro Player Protetor de Cartas TCG, MAGIC, POKÉMON, LORCANA.",
-    "normalized_title": "shield matte pro player protetor de cartas tcg magic pokemon lorcana",
-    "published_at": "2026-12-18T21:31:24.911681+00:00",
-    "price": 29.9,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/1CmwcIX9W"
-  },
-  {
-    "item_id": 58216739870,
-    "shop_id": 1039837243,
-    "title": "Deckbox Para Cartas TCG Capacidade 60 Cartas (Pokémon, Magic, Yu-Gi-Oh!, Lorcana, e outros TCG'S)",
-    "normalized_title": "deckbox para cartas tcg capacidade 60 cartas pokemon magic yu gi oh lorcana e outros tcg s",
-    "published_at": "2026-12-18T21:46:17.950053+00:00",
-    "price": 21.99,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/BWD8vHtoZ"
-  },
-  {
-    "item_id": 58220406547,
-    "shop_id": 1560754320,
-    "title": "TAKARA TOMY Disney Lorcana TCG Japanese Version Booster Pack Hyperia City Box",
-    "normalized_title": "takara tomy disney lorcana tcg japanese version booster pack hyperia city box",
-    "published_at": "2026-12-18T22:01:39.409751+00:00",
-    "price": 243.0,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/115K8SEj7k"
-  },
-  {
-    "item_id": 58272071189,
-    "shop_id": 1616629147,
-    "title": "Kit 30, 40 ou 50 Cartas Disney Lorcana TCG 100% Originais Lote em Inglês + 3 Foil + Rara + Super Rara",
-    "normalized_title": "kit 30 40 ou 50 cartas disney lorcana tcg 100 originais lote em ingles 3 foil rara super rara",
-    "published_at": "2026-12-18T22:16:01.776101+00:00",
-    "price": 29.9,
-    "discount_rate": 0,
-    "keyword": "Lorcana TCG",
-    "offer_link": "https://s.shopee.com.br/2gDY7W8NkI"
-  },
-  {
     "item_id": 58211176553,
     "shop_id": 982624884,
     "title": "Deck Commander Proxy 100 Cartas 6 Tintas - Lista 100% MTG Sua Magic The Gathering  + Tokens",
@@ -1219,5 +1164,16 @@
     "discount_rate": 0,
     "keyword": "One Piece TCG",
     "offer_link": "https://s.shopee.com.br/1CroTiFax"
+  },
+  {
+    "item_id": 58270522030,
+    "shop_id": 1625435036,
+    "title": "TAKARA TOMY Disney Lorcana TCG Japanese Edition Booster Pack “Hyperia City” Box",
+    "normalized_title": "takara tomy disney lorcana tcg japanese edition booster pack hyperia city box",
+    "published_at": "2026-12-21T22:16:05.270316+00:00",
+    "price": 212.0,
+    "discount_rate": 0,
+    "keyword": "Lorcana TCG",
+    "offer_link": "https://s.shopee.com.br/6VQLTFd2ds"
   }
 ]
