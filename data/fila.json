@@ -1,1 +1,89 @@
-[]
+[
+  {
+    "offer": {
+      "item_id": 58254862841,
+      "shop_id": 1720086046,
+      "title": "Álbum para Cards Pokémon TCG 240 Cartas Coleção Segura com Capas Sortidas",
+      "price": 39.9,
+      "rating": 4.9,
+      "sales": 268,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkhx5mnj9f5u15",
+      "product_link": "https://shopee.com.br/product/1720086046/58254862841",
+      "offer_link": "https://s.shopee.com.br/A00DjrtrXn",
+      "discount_rate": 54
+    },
+    "keyword": "Pokemon TCG",
+    "queued_at": "2026-12-21T00:31:16.951013+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58267082891,
+      "shop_id": 1209756667,
+      "title": "Porta Cartas Pokemon Magic TCG Caixa Organizadora MDF 8 Divisórias para Cards e Colecionáveis",
+      "price": 28.9,
+      "rating": 4.9,
+      "sales": 276,
+      "shop_type": [
+        2
+      ],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lx-mseiulvofsw7d5",
+      "product_link": "https://shopee.com.br/product/1209756667/58267082891",
+      "offer_link": "https://s.shopee.com.br/9fNNLFv8Dl",
+      "discount_rate": 28
+    },
+    "keyword": "Pokemon TCG",
+    "queued_at": "2026-12-21T00:31:16.951100+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58267843336,
+      "shop_id": 217963078,
+      "title": "Arte Expandida Para Binder 3x3 Extended Art Decoração para Fichário Pokémon TCG",
+      "price": 17.99,
+      "rating": 5.0,
+      "sales": 142,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lp-mt2rgdn12l1hf2",
+      "product_link": "https://shopee.com.br/product/217963078/58267843336",
+      "offer_link": "https://s.shopee.com.br/1BOpDdRUTB",
+      "discount_rate": 0
+    },
+    "keyword": "Pokemon TCG",
+    "queued_at": "2026-12-21T00:31:16.951225+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58205056904,
+      "shop_id": 1679540190,
+      "title": "Álbum Pokémon TCG 240/400/540 Cartas Pikachu Eevee Charizard Pasta Premium Pronta Entrega Brasil",
+      "price": 39.99,
+      "rating": 4.8,
+      "sales": 192,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-8261h-mkl5bmt1ge13dc",
+      "product_link": "https://shopee.com.br/product/1679540190/58205056904",
+      "offer_link": "https://s.shopee.com.br/gSYciTOU6",
+      "discount_rate": 50
+    },
+    "keyword": "Pokemon TCG",
+    "queued_at": "2026-12-21T00:31:16.951270+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58256232047,
+      "shop_id": 1679540190,
+      "title": "Álbum Fichário Pokémon Capa Dura Zíper 400 Cartas + 50 Folhas Porta Cards TCG Pronta Entrega",
+      "price": 35.99,
+      "rating": 4.8,
+      "sales": 111,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134201-820l9-mma5v4178e12f0",
+      "product_link": "https://shopee.com.br/product/1679540190/58256232047",
+      "offer_link": "https://s.shopee.com.br/qlyp1Sl99",
+      "discount_rate": 38
+    },
+    "keyword": "Pokemon TCG",
+    "queued_at": "2026-12-21T00:31:16.951311+00:00"
+  }
+]
