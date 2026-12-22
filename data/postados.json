@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 22199455206,
-    "shop_id": 908420120,
-    "title": "Display Expositor de 9 Cartas TCG | Organize e Destaque Sua Coleção | Pokemon Magic Yugioh",
-    "normalized_title": "display expositor de 9 cartas tcg organize e destaque sua colecao pokemon magic yugioh",
-    "published_at": "2026-12-19T11:16:05.233127+00:00",
-    "price": 30.99,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/qlu4PWvPc"
-  },
-  {
-    "item_id": 9126705937,
-    "shop_id": 340250818,
-    "title": "Yu-gi-oh Tcg Originais Lote Sem Repetição C/50 + Lata Metalizada Yugioh - Yugi e Kaiba",
-    "normalized_title": "yu gi oh tcg originais lote sem repeticao c 50 lata metalizada yugioh yugi e kaiba",
-    "published_at": "2026-12-19T11:31:10.609665+00:00",
-    "price": 59.89,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/1BOkT1Veji"
-  },
-  {
     "item_id": 23091587990,
     "shop_id": 445721324,
     "title": "Yugioh Lote 50 Cartas Foil Brilhantes Clássicas Originais TCG cards",
@@ -1120,5 +1098,16 @@
     "discount_rate": 15,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/907gjO3GA2"
+  },
+  {
+    "item_id": 58208330160,
+    "shop_id": 1787227042,
+    "title": "Yugioh Lote de 200 Cartas YU-GI-OH TCG Originais 14 Raras + 186  Comuns Poucas Repetições  Yu Gi Oh",
+    "normalized_title": "yugioh lote de 200 cartas yu gi oh tcg originais 14 raras 186 comuns poucas repeticoes yu gi oh",
+    "published_at": "2026-12-22T11:31:17.707127+00:00",
+    "price": 99.99,
+    "discount_rate": 17,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/9KkX801zU8"
   }
 ]
