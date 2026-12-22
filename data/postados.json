@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 23091587990,
-    "shop_id": 445721324,
-    "title": "Yugioh Lote 50 Cartas Foil Brilhantes Clássicas Originais TCG cards",
-    "normalized_title": "yugioh lote 50 cartas foil brilhantes classicas originais tcg cards",
-    "published_at": "2026-12-19T11:46:00.573612+00:00",
-    "price": 49.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/BWDHBZSlY"
-  },
-  {
     "item_id": 23394922085,
     "shop_id": 432783486,
     "title": "Lote 100 cartas Magic The Gathering Universe Beyond",
@@ -1120,5 +1109,16 @@
     "discount_rate": 50,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/9V3xKJ1M9B"
+  },
+  {
+    "item_id": 58221517238,
+    "shop_id": 1653118640,
+    "title": "Álbum de Armazenamento de Cartas, 240 Cartas, Para Pokémon, TCG, Magic e YuGiOh!",
+    "normalized_title": "album de armazenamento de cartas 240 cartas para pokemon tcg magic e yugioh",
+    "published_at": "2026-12-22T12:01:39.321693+00:00",
+    "price": 35.89,
+    "discount_rate": 28,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/9fNNWc0ioE"
   }
 ]
