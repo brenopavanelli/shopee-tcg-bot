@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 23994951354,
-    "shop_id": 1802289630,
-    "title": "Deck Commander Precon Proxy Senhor Dos Aneis LOTR 100 Cards MTG Mordor Rohan Fellowship Council",
-    "normalized_title": "deck commander precon proxy senhor dos aneis lotr 100 cards mtg mordor rohan fellowship council",
-    "published_at": "2026-12-19T18:16:00.724389+00:00",
-    "price": 68.4,
-    "discount_rate": 28,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/1W1ajNUplt"
-  },
-  {
     "item_id": 58215471358,
     "shop_id": 1802289630,
     "title": "Deck Commander Precon Proxy Commander Masters Eldrazi Sliver MTG 100 Cartas",
@@ -1120,5 +1109,16 @@
     "discount_rate": 54,
     "keyword": "Pokemon TCG booster",
     "offer_link": "https://s.shopee.com.br/9ARAmh0tJp"
+  },
+  {
+    "item_id": 22995390183,
+    "shop_id": 454657733,
+    "title": "Combo de Booster Reinado Delta ME06 - Pokémon TCG",
+    "normalized_title": "combo de booster reinado delta me06 pokemon tcg",
+    "published_at": "2026-12-22T18:31:17.398069+00:00",
+    "price": 239.88,
+    "discount_rate": 1,
+    "keyword": "Pokemon TCG booster",
+    "offer_link": "https://s.shopee.com.br/8fUuBm2nKk"
   }
 ]
