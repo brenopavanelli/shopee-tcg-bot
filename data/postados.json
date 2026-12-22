@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58204615166,
-    "shop_id": 996725741,
-    "title": "One Piece Lote de 15 a 100 cartas , Originais Bandai !",
-    "normalized_title": "one piece lote de 15 a 100 cartas originais bandai",
-    "published_at": "2026-12-19T22:45:53.873323+00:00",
-    "price": 17.9,
-    "discount_rate": 0,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/1BOkNsbfRH"
-  },
-  {
     "item_id": 58256767394,
     "shop_id": 900571061,
     "title": "Dragon Shield Perfect Fit - 100 Sleeves Internos Standard (Transparente) - Pokémon/Magic/One Piece",
@@ -1120,5 +1109,16 @@
     "discount_rate": 30,
     "keyword": "Pokemon TCG blister",
     "offer_link": "https://s.shopee.com.br/2LaqvayflD"
+  },
+  {
+    "item_id": 58216519545,
+    "shop_id": 1876492717,
+    "title": "Blister Triplo e Quádruplo Pokémon TCG Copag Megaevolução – Caos Ascendente, Escuridão Absoluta, Reinado Delta",
+    "normalized_title": "blister triplo e quadruplo pokemon tcg copag megaevolucao caos ascendente escuridao absoluta reinado delta",
+    "published_at": "2026-12-22T22:46:20.737549+00:00",
+    "price": 40.5,
+    "discount_rate": 0,
+    "keyword": "Pokemon TCG blister",
+    "offer_link": "https://s.shopee.com.br/1W1jw41qS4"
   }
 ]
