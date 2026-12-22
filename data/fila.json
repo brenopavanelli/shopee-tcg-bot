@@ -1,1 +1,125 @@
-[]
+[
+  {
+    "offer": {
+      "item_id": 21641963359,
+      "shop_id": 406861258,
+      "title": "Deck Magic The Gathering - pronto pra jogar",
+      "price": 19.9,
+      "rating": 4.9,
+      "sales": 40,
+      "shop_type": [
+        2
+      ],
+      "image_url": "https://cf.shopee.com.br/file/sg-11134201-22110-2deznchbidkv20",
+      "product_link": "https://shopee.com.br/product/406861258/21641963359",
+      "offer_link": "https://s.shopee.com.br/gSYn1Ldwp",
+      "discount_rate": 0
+    },
+    "keyword": "Magic The Gathering",
+    "queued_at": "2026-12-22T04:31:20.727511+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58266776166,
+      "shop_id": 754924235,
+      "title": "Lote de 100 Cartas Comuns e Incomuns Magic The Gathering",
+      "price": 25.9,
+      "rating": 5.0,
+      "sales": 40,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lm-mr811gtts0051a",
+      "product_link": "https://shopee.com.br/product/754924235/58266776166",
+      "offer_link": "https://s.shopee.com.br/LpiOPMucn",
+      "discount_rate": 0
+    },
+    "keyword": "Magic The Gathering",
+    "queued_at": "2026-12-22T04:31:20.727582+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58261717779,
+      "shop_id": 638564072,
+      "title": "PROXY PREMIUM PERSONALIZADO A SUA ESCOLHA! (MAGIC THE GATHERING)",
+      "price": 28.99,
+      "rating": 5.0,
+      "sales": 41,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820lk-mox22woy9hqb59",
+      "product_link": "https://shopee.com.br/product/638564072/58261717779",
+      "offer_link": "https://s.shopee.com.br/BWIC6NXxm",
+      "discount_rate": 0
+    },
+    "keyword": "Magic The Gathering",
+    "queued_at": "2026-12-22T04:31:20.727619+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58202589146,
+      "shop_id": 1708303830,
+      "title": "9-36 Cartas Foil Proxy Magic: The Gathering a sua escolha.",
+      "price": 24.9,
+      "rating": 5.0,
+      "sales": 45,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-81ztc-miy8lkn40dfm53",
+      "product_link": "https://shopee.com.br/product/1708303830/58202589146",
+      "offer_link": "https://s.shopee.com.br/1CrznOBIl",
+      "discount_rate": 0
+    },
+    "keyword": "Magic The Gathering",
+    "queued_at": "2026-12-22T04:31:20.727653+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 58202589108,
+      "shop_id": 1708303830,
+      "title": "9-36 Cartas Proxy Magic: The Gathering (sem Foil) a sua escolha.",
+      "price": 19.9,
+      "rating": 5.0,
+      "sales": 46,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-81ztc-miy8lkna23ghf6",
+      "product_link": "https://shopee.com.br/product/1708303830/58202589108",
+      "offer_link": "https://s.shopee.com.br/2Lamm5FIZF",
+      "discount_rate": 0
+    },
+    "keyword": "Magic The Gathering",
+    "queued_at": "2026-12-22T04:31:20.727710+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 23695909667,
+      "shop_id": 696312438,
+      "title": "Deck Intermediário Magic the Gathering, MTG, completo 60 cartas. Pronto Para Jogar Escolha a Cor",
+      "price": 34.99,
+      "rating": 4.7,
+      "sales": 30,
+      "shop_type": [],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-820l4-mujqiyqkqvwj5e",
+      "product_link": "https://shopee.com.br/product/696312438/23695909667",
+      "offer_link": "https://s.shopee.com.br/2BHMZmFvuE",
+      "discount_rate": 0
+    },
+    "keyword": "Magic The Gathering",
+    "queued_at": "2026-12-22T04:31:20.727748+00:00"
+  },
+  {
+    "offer": {
+      "item_id": 23994382496,
+      "shop_id": 337375054,
+      "title": "Deck Pauper - Magic The Gathering - Completo pronto para jogar (Inglês)",
+      "price": 28.49,
+      "rating": 4.7,
+      "sales": 22,
+      "shop_type": [
+        2
+      ],
+      "image_url": "https://cf.shopee.com.br/file/br-11134207-81z1k-melktzlbfqpv33",
+      "product_link": "https://shopee.com.br/product/337375054/23994382496",
+      "offer_link": "https://s.shopee.com.br/20xwNTGZFD",
+      "discount_rate": 5
+    },
+    "keyword": "Magic The Gathering",
+    "queued_at": "2026-12-22T04:31:20.727780+00:00"
+  }
+]
