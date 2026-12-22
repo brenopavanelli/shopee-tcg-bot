@@ -1,60 +1,5 @@
 [
   {
-    "item_id": 58265387442,
-    "shop_id": 1902505521,
-    "title": "One Piece Lote de Cartas Aleatórias Originais Bandai Luffy",
-    "normalized_title": "one piece lote de cartas aleatorias originais bandai luffy",
-    "published_at": "2026-12-19T21:16:08.885610+00:00",
-    "price": 18.9,
-    "discount_rate": 37,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/4qI2kcNhzp"
-  },
-  {
-    "item_id": 58260718392,
-    "shop_id": 1446668224,
-    "title": "Sleeve Central Shield Básico - Pokémon, Magic, Photocard, One Piece, Exploding Kittens",
-    "normalized_title": "sleeve central shield basico pokemon magic photocard one piece exploding kittens",
-    "published_at": "2026-12-19T21:31:18.816049+00:00",
-    "price": 55.99,
-    "discount_rate": 35,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/5Aut9EMRJv"
-  },
-  {
-    "item_id": 23899188765,
-    "shop_id": 499558188,
-    "title": "Sleeve holográfico 5,10,20 protetor de cartas Card Copa Pokemon Magic Kpop yugioh vanguard digimon one piece",
-    "normalized_title": "sleeve holografico 5 10 20 protetor de cartas card copa pokemon magic kpop yugioh vanguard digimon one piece",
-    "published_at": "2026-12-19T21:45:53.486332+00:00",
-    "price": 17.59,
-    "discount_rate": 65,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/1Cmzjg6nw"
-  },
-  {
-    "item_id": 58267499835,
-    "shop_id": 1902505521,
-    "title": "Cartas One Piece Lote 100 / 50 / 30 Cartas + 5 Brilhantes Sem Repetição Variadas",
-    "normalized_title": "cartas one piece lote 100 50 30 cartas 5 brilhantes sem repeticao variadas",
-    "published_at": "2026-12-19T22:01:24.054917+00:00",
-    "price": 23.9,
-    "discount_rate": 32,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/BWDC2fTSz"
-  },
-  {
-    "item_id": 58265542834,
-    "shop_id": 1902505521,
-    "title": "Cartas One Piece Lote de 20 a 100 Cartas Originais Sem Repetição Bandai",
-    "normalized_title": "cartas one piece lote de 20 a 100 cartas originais sem repeticao bandai",
-    "published_at": "2026-12-19T22:15:55.609876+00:00",
-    "price": 15.9,
-    "discount_rate": 50,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/LpdOLeq82"
-  },
-  {
     "item_id": 18098755465,
     "shop_id": 479251059,
     "title": "Kit com 10 à 50 Folhas para Cards e Cartas para fichário pasta Álbum argola 11 Furos 9 Bolsos Pokémon Magic Yugioh RPG Cardgame Figurinhas Coleção Colecionável Kpop Futebol copa do mundo bts black pink dragon ball naruto DIGIMON ONE PIECE",
@@ -1164,5 +1109,16 @@
     "discount_rate": 0,
     "keyword": "Pokemon deck box",
     "offer_link": "https://s.shopee.com.br/1CvaHvMzQ"
+  },
+  {
+    "item_id": 23199430845,
+    "shop_id": 1732438108,
+    "title": "Blister Pokémon TCG Coleções Original Copag",
+    "normalized_title": "blister pokemon tcg colecoes original copag",
+    "published_at": "2026-12-22T22:16:07.565142+00:00",
+    "price": 24.99,
+    "discount_rate": 41,
+    "keyword": "Pokemon TCG blister",
+    "offer_link": "https://s.shopee.com.br/20y0WyzwR7"
   }
 ]
