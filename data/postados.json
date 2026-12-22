@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 6481830115,
-    "shop_id": 328330653,
-    "title": "Deck Inicial Magic the Gathering (MTG)",
-    "normalized_title": "deck inicial magic the gathering mtg",
-    "published_at": "2026-12-19T05:31:13.674437+00:00",
-    "price": 27.0,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/20xs0ZzNoY"
-  },
-  {
     "item_id": 27144664025,
     "shop_id": 1633742554,
     "title": "Contador de Vida para Magic | Life Counter MTG | Commander e Casual",
@@ -1153,5 +1142,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/BWIC6NXxm"
+  },
+  {
+    "item_id": 58202589146,
+    "shop_id": 1708303830,
+    "title": "9-36 Cartas Foil Proxy Magic: The Gathering a sua escolha.",
+    "normalized_title": "9 36 cartas foil proxy magic the gathering a sua escolha",
+    "published_at": "2026-12-22T05:31:16.928624+00:00",
+    "price": 24.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/1CrznOBIl"
   }
 ]
