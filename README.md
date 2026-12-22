@@ -1,4 +1,4 @@
-# shopee-tcg-bot
+# Shopee TCG Bot 🤖
 
 Bot que monitora ofertas de **TCG** (trading card games) na Shopee e publica as
 melhores oportunidades no Telegram. Focado em Pokémon TCG por padrão, mas com
