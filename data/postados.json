@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 18999716923,
-    "shop_id": 443174001,
-    "title": "JOGO YUGIOH - DECK PERSONALIZADO - 55 CARTAS! - CARTAS PROXY YUGIOH",
-    "normalized_title": "jogo yugioh deck personalizado 55 cartas cartas proxy yugioh",
-    "published_at": "2026-12-19T15:01:34.813879+00:00",
-    "price": 24.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/7pveJ5C94q"
-  },
-  {
-    "item_id": 21299494382,
-    "shop_id": 342398636,
-    "title": "Deck Yami Yugi, Mago Negro - Cartas Avulsas Originais - YuGiOh / Yu-Gi-Oh #Lote1",
-    "normalized_title": "deck yami yugi mago negro cartas avulsas originais yugioh yu gi oh lote1",
-    "published_at": "2026-12-19T15:15:58.907030+00:00",
-    "price": 12.5,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/7fcE6mCmPp"
-  },
-  {
     "item_id": 58270100723,
     "shop_id": 291579752,
     "title": "Deck Yugioh Seto Kaiba Proxy 42 Cartas Dragão Branco de Olhos Azuis Português ou Inglês Deck Pronto Clássico Anime",
@@ -1087,5 +1065,16 @@
     "discount_rate": 23,
     "keyword": "Pokemon deck box",
     "offer_link": "https://s.shopee.com.br/9V40tkLCi8"
+  },
+  {
+    "item_id": 58269738092,
+    "shop_id": 1734340719,
+    "title": "Caixa Pokémon TCG Deck Box | Porta Cartas | Organizador para Cartas Pokémon | Case para Deck e Coleção",
+    "normalized_title": "caixa pokemon tcg deck box porta cartas organizador para cartas pokemon case para deck e colecao",
+    "published_at": "2026-12-22T15:16:02.804070+00:00",
+    "price": 28.41,
+    "discount_rate": 5,
+    "keyword": "Pokemon deck box",
+    "offer_link": "https://s.shopee.com.br/9pgrIMJw2E"
   }
 ]
