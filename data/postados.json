@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58254087534,
-    "shop_id": 1633742554,
-    "title": "ORIGINAL - Lote de 50 cartas ALEATÓRIAS Magic the Gathering",
-    "normalized_title": "original lote de 50 cartas aleatorias magic the gathering",
-    "published_at": "2026-12-19T02:31:21.075271+00:00",
-    "price": 16.91,
-    "discount_rate": 15,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/7fcECy6uVF"
-  },
-  {
     "item_id": 22898954168,
     "shop_id": 406861258,
     "title": "Booster ORIGINAL Magic: The Gathering (varias edições)",
@@ -1197,5 +1186,16 @@
     "discount_rate": 24,
     "keyword": "One Piece TCG",
     "offer_link": "https://s.shopee.com.br/gSYbhfiF1"
+  },
+  {
+    "item_id": 58207828724,
+    "shop_id": 1690282321,
+    "title": "DECK BOX PREMIUM PARA TCG – MAGIC THE GATHERING – SUPORTA MAIS DE 170 CARTAS SEM SLEEVES",
+    "normalized_title": "deck box premium para tcg magic the gathering suporta mais de 170 cartas sem sleeves",
+    "published_at": "2026-12-22T02:46:01.363230+00:00",
+    "price": 19.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/9V3xJFo11S"
   }
 ]
