@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58271153937,
-    "shop_id": 1593084782,
-    "title": "Kit Expositor de Carta TCG Pokémon Magic Yugioh Acrílico Suporte Top Loader Cavalete Card",
-    "normalized_title": "kit expositor de carta tcg pokemon magic yugioh acrilico suporte top loader cavalete card",
-    "published_at": "2026-12-19T08:31:26.106490+00:00",
-    "price": 24.9,
-    "discount_rate": 29,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/907bnQ1ppz"
-  },
-  {
     "item_id": 54359930220,
     "shop_id": 1651121464,
     "title": "Álbum para Cartas – 240 Cartas para Pokémon, TCG, Magic e YuGiOh! Ideal para Colecionadores!",
@@ -1164,5 +1153,16 @@
     "discount_rate": 28,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/20xw6z7Vk2"
+  },
+  {
+    "item_id": 58202527968,
+    "shop_id": 1621932046,
+    "title": "Deck Commander Proxy 100 Cartas Personalizadas MTG - Monte sua Lista Magic The Gathering",
+    "normalized_title": "deck commander proxy 100 cartas personalizadas mtg monte sua lista magic the gathering",
+    "published_at": "2026-12-22T08:45:58.318177+00:00",
+    "price": 172.47,
+    "discount_rate": 1,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/2BHMJI6sP5"
   }
 ]
