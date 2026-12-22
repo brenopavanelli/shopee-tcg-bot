@@ -1153,5 +1153,16 @@
     "discount_rate": 1,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/qlyzKL0bq"
+  },
+  {
+    "item_id": 21641963359,
+    "shop_id": 406861258,
+    "title": "Deck Magic The Gathering - pronto pra jogar",
+    "normalized_title": "deck magic the gathering pronto pra jogar",
+    "published_at": "2026-12-22T04:45:54.273731+00:00",
+    "price": 19.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/gSYn1Ldwp"
   }
 ]
