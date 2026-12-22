@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 23299115766,
-    "shop_id": 319904766,
-    "title": "Lote de 30 a 100 Cartas Originais de One Piece TCG em Inglês + Brinde",
-    "normalized_title": "lote de 30 a 100 cartas originais de one piece tcg em ingles brinde",
-    "published_at": "2026-12-19T00:31:15.501433+00:00",
-    "price": 15.9,
-    "discount_rate": 24,
-    "keyword": "One Piece TCG",
-    "offer_link": "https://s.shopee.com.br/6VQGgYh0AL"
-  },
-  {
     "item_id": 58207828724,
     "shop_id": 1690282321,
     "title": "DECK BOX PREMIUM PARA TCG – MAGIC THE GATHERING – SUPORTA MAIS DE 170 CARTAS SEM SLEEVES",
@@ -1186,5 +1175,16 @@
     "discount_rate": 24,
     "keyword": "One Piece TCG",
     "offer_link": "https://s.shopee.com.br/20xwC9adX9"
+  },
+  {
+    "item_id": 58251611420,
+    "shop_id": 1674359150,
+    "title": "Sleeve Pokémon Magic Premium Matte GEM 100 un Shield TCG Protetor de Carta 63x88 One Piece",
+    "normalized_title": "sleeve pokemon magic premium matte gem 100 un shield tcg protetor de carta 63x88 one piece",
+    "published_at": "2026-12-22T00:45:55.927605+00:00",
+    "price": 69.95,
+    "discount_rate": 0,
+    "keyword": "One Piece TCG",
+    "offer_link": "https://s.shopee.com.br/1gL5nXbuD7"
   }
 ]
