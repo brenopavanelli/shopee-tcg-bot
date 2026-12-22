@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58202527192,
-    "shop_id": 1621932046,
-    "title": "Cartas Proxy Premium MTG - Monte sua Lista - Magic The Gathering",
-    "normalized_title": "cartas proxy premium mtg monte sua lista magic the gathering",
-    "published_at": "2026-12-19T05:01:50.908545+00:00",
-    "price": 24.95,
-    "discount_rate": 10,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/2LaiPBy78a"
-  },
-  {
-    "item_id": 58202611240,
-    "shop_id": 1708303830,
-    "title": "Deck Commander 100 cartas Proxy Magic: The Gathering a sua escolha, Comandante Foil.",
-    "normalized_title": "deck commander 100 cartas proxy magic the gathering a sua escolha comandante foil",
-    "published_at": "2026-12-19T05:15:56.405777+00:00",
-    "price": 199.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/2Vu8bUxTnd"
-  },
-  {
     "item_id": 6481830115,
     "shop_id": 328330653,
     "title": "Deck Inicial Magic the Gathering (MTG)",
@@ -1164,5 +1142,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/LpiOPMucn"
+  },
+  {
+    "item_id": 58261717779,
+    "shop_id": 638564072,
+    "title": "PROXY PREMIUM PERSONALIZADO A SUA ESCOLHA! (MAGIC THE GATHERING)",
+    "normalized_title": "proxy premium personalizado a sua escolha magic the gathering",
+    "published_at": "2026-12-22T05:16:00.329576+00:00",
+    "price": 28.99,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/BWIC6NXxm"
   }
 ]
