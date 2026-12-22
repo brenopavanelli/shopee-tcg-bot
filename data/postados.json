@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58256767394,
-    "shop_id": 900571061,
-    "title": "Dragon Shield Perfect Fit - 100 Sleeves Internos Standard (Transparente) - Pokémon/Magic/One Piece",
-    "normalized_title": "dragon shield perfect fit 100 sleeves internos standard transparente pokemon magic one piece",
-    "published_at": "2026-12-19T23:01:32.309660+00:00",
-    "price": 44.99,
-    "discount_rate": 0,
-    "keyword": "One Piece Card Game",
-    "offer_link": "https://s.shopee.com.br/1W1amUaOlN"
-  },
-  {
     "item_id": 20497410266,
     "shop_id": 371742515,
     "title": "Digimon Lote de Cartas Originais TCG 100 cards",
@@ -1131,5 +1120,16 @@
     "discount_rate": 57,
     "keyword": "Pokemon TCG blister",
     "offer_link": "https://s.shopee.com.br/1LiJjl2Tn3"
+  },
+  {
+    "item_id": 23499393058,
+    "shop_id": 464326997,
+    "title": " BLISTER QUÁDRUPLO CHIKORITA MEGAEVOLUÇÃO EQUILÍBRIO PERFEITO ME3 COPAG POKÉMON TCG BOOSTERS CARTAS",
+    "normalized_title": "blister quadruplo chikorita megaevolucao equilibrio perfeito me3 copag pokemon tcg boosters cartas",
+    "published_at": "2026-12-22T23:15:55.975856+00:00",
+    "price": 57.99,
+    "discount_rate": 54,
+    "keyword": "Pokemon TCG blister",
+    "offer_link": "https://s.shopee.com.br/qm38q4No0"
   }
 ]
