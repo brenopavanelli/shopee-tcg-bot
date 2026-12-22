@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 21641963359,
-    "shop_id": 406861258,
-    "title": "Deck Magic The Gathering - pronto pra jogar",
-    "normalized_title": "deck magic the gathering pronto pra jogar",
-    "published_at": "2026-12-19T03:01:39.483132+00:00",
-    "price": 19.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/70MXPk9RrB"
-  },
-  {
-    "item_id": 58266776166,
-    "shop_id": 754924235,
-    "title": "Lote de 100 Cartas Comuns e Incomuns Magic The Gathering",
-    "normalized_title": "lote de 100 cartas comuns e incomuns magic the gathering",
-    "published_at": "2026-12-19T03:15:52.536726+00:00",
-    "price": 25.9,
-    "discount_rate": 0,
-    "keyword": "Magic The Gathering",
-    "offer_link": "https://s.shopee.com.br/6fjh18AiX9"
-  },
-  {
     "item_id": 58261717779,
     "shop_id": 638564072,
     "title": "PROXY PREMIUM PERSONALIZADO A SUA ESCOLHA! (MAGIC THE GATHERING)",
@@ -1197,5 +1175,16 @@
     "discount_rate": 0,
     "keyword": "Magic The Gathering",
     "offer_link": "https://s.shopee.com.br/1BOpNwJjvs"
+  },
+  {
+    "item_id": 58211176553,
+    "shop_id": 982624884,
+    "title": "Deck Commander Proxy 100 Cartas 6 Tintas - Lista 100% MTG Sua Magic The Gathering  + Tokens",
+    "normalized_title": "deck commander proxy 100 cartas 6 tintas lista 100 mtg sua magic the gathering tokens",
+    "published_at": "2026-12-22T03:15:56.560482+00:00",
+    "price": 159.9,
+    "discount_rate": 0,
+    "keyword": "Magic The Gathering",
+    "offer_link": "https://s.shopee.com.br/115PBdKNGr"
   }
 ]
