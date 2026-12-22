@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 22593933901,
-    "shop_id": 342398636,
-    "title": "Deck Seto Kaiba, Dragão Branco / Blue Eyes - Cartas Avulsas Yugioh / Yu-Gi-Oh",
-    "normalized_title": "deck seto kaiba dragao branco blue eyes cartas avulsas yugioh yu gi oh",
-    "published_at": "2026-12-19T15:46:02.200548+00:00",
-    "price": 10.0,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/6q377FFx6k"
-  },
-  {
-    "item_id": 9478051056,
-    "shop_id": 329965944,
-    "title": "Deck Box Holder 100 + Gamegenic Magic Pokemon Yugioh",
-    "normalized_title": "deck box holder 100 gamegenic magic pokemon yugioh",
-    "published_at": "2026-12-19T16:01:27.762415+00:00",
-    "price": 39.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/6fjguwGaRj"
-  },
-  {
     "item_id": 58218048623,
     "shop_id": 260417391,
     "title": "Proxys/replicas overframes yugioh - Extra Deck EN",
@@ -1087,5 +1065,16 @@
     "discount_rate": 33,
     "keyword": "Pokemon deck box",
     "offer_link": "https://s.shopee.com.br/AAJhgyIfMK"
+  },
+  {
+    "item_id": 58265718185,
+    "shop_id": 479251059,
+    "title": "Kit Fichário Álbum para Cartas Pokémon TCG com Deck Box e Folhas – Edição Treinador",
+    "normalized_title": "kit fichario album para cartas pokemon tcg com deck box e folhas edicao treinador",
+    "published_at": "2026-12-22T16:01:59.588749+00:00",
+    "price": 67.95,
+    "discount_rate": 50,
+    "keyword": "Pokemon deck box",
+    "offer_link": "https://s.shopee.com.br/A00HUfJIhJ"
   }
 ]
