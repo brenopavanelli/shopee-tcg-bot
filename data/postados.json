@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 54359930220,
-    "shop_id": 1651121464,
-    "title": "Álbum para Cartas – 240 Cartas para Pokémon, TCG, Magic e YuGiOh! Ideal para Colecionadores!",
-    "normalized_title": "album para cartas 240 cartas para pokemon tcg magic e yugioh ideal para colecionadores",
-    "published_at": "2026-12-19T08:45:59.252798+00:00",
-    "price": 35.9,
-    "discount_rate": 28,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/8AYUnt50Wq"
-  },
-  {
-    "item_id": 22394149743,
-    "shop_id": 698608602,
-    "title": "Deck Box para 60 TCGS Pokémon YuGiOh Magic OnePiece VÁRIAS CORES versão REFORÇADA Protege e Organiza",
-    "normalized_title": "deck box para 60 tcgs pokemon yugioh magic onepiece varias cores versao reforcada protege e organiza",
-    "published_at": "2026-12-19T09:01:26.060198+00:00",
-    "price": 24.9,
-    "discount_rate": 11,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/80F4ba5drp"
-  },
-  {
     "item_id": 20999848284,
     "shop_id": 404716638,
     "title": "Playmat YuGiOh TCG Compatível Português Duplo | 49x57 cm  | Banner Lona Vinil",
@@ -1164,5 +1142,16 @@
     "discount_rate": 1,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/2BHMJI6sP5"
+  },
+  {
+    "item_id": 58213408095,
+    "shop_id": 982624884,
+    "title": "Deck Commander Proxy Goblin Storm Secret Lair 100 Cartas 6 Tintas - MTG Magic The Gathering + Tokens",
+    "normalized_title": "deck commander proxy goblin storm secret lair 100 cartas 6 tintas mtg magic the gathering tokens",
+    "published_at": "2026-12-22T09:01:31.285328+00:00",
+    "price": 159.9,
+    "discount_rate": 0,
+    "keyword": "MTG Commander",
+    "offer_link": "https://s.shopee.com.br/1qeVug8953"
   }
 ]
