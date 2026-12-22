@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 23498156545,
-    "shop_id": 1384135510,
-    "title": "Deck Box Magnética Porta Cartas TCG 100+ MTG Pokémon YuGiOh Premium Showcase Case",
-    "normalized_title": "deck box magnetica porta cartas tcg 100 mtg pokemon yugioh premium showcase case",
-    "published_at": "2026-12-19T11:01:29.358920+00:00",
-    "price": 62.91,
-    "discount_rate": 23,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/1gL13wTkil"
-  },
-  {
     "item_id": 22199455206,
     "shop_id": 908420120,
     "title": "Display Expositor de 9 Cartas TCG | Organize e Destaque Sua Coleção | Pokemon Magic Yugioh",
@@ -1109,5 +1098,16 @@
     "discount_rate": 28,
     "keyword": "YuGiOh TCG",
     "offer_link": "https://s.shopee.com.br/8VBQ8T5AAt"
+  },
+  {
+    "item_id": 20999848284,
+    "shop_id": 404716638,
+    "title": "Playmat YuGiOh TCG Compatível Português Duplo | 49x57 cm  | Banner Lona Vinil",
+    "normalized_title": "playmat yugioh tcg compativel portugues duplo 49x57 cm banner lona vinil",
+    "published_at": "2026-12-22T11:01:32.134129+00:00",
+    "price": 42.9,
+    "discount_rate": 0,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/8poGX53tUz"
   }
 ]
