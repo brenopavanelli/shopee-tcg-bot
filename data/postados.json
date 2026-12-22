@@ -1,60 +1,5 @@
 [
   {
-    "item_id": 23798002813,
-    "shop_id": 493169478,
-    "title": "Lote de 100, 50 ou 25 cartas de Yu-Gi-Oh! Originais Yugioh Konami  Yu Gi Oh",
-    "normalized_title": "lote de 100 50 ou 25 cartas de yu gi oh originais yugioh konami yu gi oh",
-    "published_at": "2026-12-19T09:31:28.545484+00:00",
-    "price": 25.49,
-    "discount_rate": 15,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/8Krv0C4NBv"
-  },
-  {
-    "item_id": 58208330160,
-    "shop_id": 1787227042,
-    "title": "Yugioh Lote de 200 Cartas YU-GI-OH TCG Originais 14 Raras + 186  Comuns Poucas Repetições  Yu Gi Oh",
-    "normalized_title": "yugioh lote de 200 cartas yu gi oh tcg originais 14 raras 186 comuns poucas repeticoes yu gi oh",
-    "published_at": "2026-12-19T09:45:53.227100+00:00",
-    "price": 99.99,
-    "discount_rate": 17,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/20xrSYSU2j"
-  },
-  {
-    "item_id": 15463335232,
-    "shop_id": 445721324,
-    "title": "Yugioh Lote de Cartas Originais TCG 50 Cartas Jogo Mago Negro Dragão Branco Deuses Egípicios",
-    "normalized_title": "yugioh lote de cartas originais tcg 50 cartas jogo mago negro dragao branco deuses egipicios",
-    "published_at": "2026-12-19T10:01:30.820383+00:00",
-    "price": 69.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/2Vu83TQa1q"
-  },
-  {
-    "item_id": 58221517238,
-    "shop_id": 1653118640,
-    "title": "Álbum de Armazenamento de Cartas, 240 Cartas, Para Pokémon, TCG, Magic e YuGiOh!",
-    "normalized_title": "album de armazenamento de cartas 240 cartas para pokemon tcg magic e yugioh",
-    "published_at": "2026-12-19T10:15:58.110804+00:00",
-    "price": 35.89,
-    "discount_rate": 28,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/2LahrARDMp"
-  },
-  {
-    "item_id": 58266497092,
-    "shop_id": 404716638,
-    "title": "Playmat para YuGiOh Português 49x57cm  | TCG Duplo Compatível | Banner Lona",
-    "normalized_title": "playmat para yugioh portugues 49x57cm tcg duplo compativel banner lona",
-    "published_at": "2026-12-19T10:31:20.475025+00:00",
-    "price": 42.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/1W1ardUO3g"
-  },
-  {
     "item_id": 58215339816,
     "shop_id": 404716638,
     "title": "Playmat Yugioh TCG Neoprene | Compatível | Mousepad Grande",
@@ -1153,5 +1098,16 @@
     "discount_rate": 11,
     "keyword": "YuGiOh Deck",
     "offer_link": "https://s.shopee.com.br/8fUqKm4Wpw"
+  },
+  {
+    "item_id": 58271153937,
+    "shop_id": 1593084782,
+    "title": "Kit Expositor de Carta TCG Pokémon Magic Yugioh Acrílico Suporte Top Loader Cavalete Card",
+    "normalized_title": "kit expositor de carta tcg pokemon magic yugioh acrilico suporte top loader cavalete card",
+    "published_at": "2026-12-22T10:31:40.368310+00:00",
+    "price": 24.9,
+    "discount_rate": 29,
+    "keyword": "YuGiOh TCG",
+    "offer_link": "https://s.shopee.com.br/8KrzwA5nVq"
   }
 ]
