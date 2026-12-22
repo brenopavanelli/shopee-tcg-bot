@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58218048623,
-    "shop_id": 260417391,
-    "title": "Proxys/replicas overframes yugioh - Extra Deck EN",
-    "normalized_title": "proxys replicas overframes yugioh extra deck en",
-    "published_at": "2026-12-19T16:16:17.921539+00:00",
-    "price": 12.99,
-    "discount_rate": 0,
-    "keyword": "YuGiOh Deck",
-    "offer_link": "https://s.shopee.com.br/6VQGidHDmi"
-  },
-  {
     "item_id": 58270100939,
     "shop_id": 291579752,
     "title": "Deck Yugioh Joey Wheeler Proxy 44 Cartas Dragão Negro de Olhos Vermelhos Português ou Inglês Deck Pronto Anime",
@@ -1087,5 +1076,16 @@
     "discount_rate": 52,
     "keyword": "Pokemon deck box",
     "offer_link": "https://s.shopee.com.br/AUwY5aHOgQ"
+  },
+  {
+    "item_id": 22698573404,
+    "shop_id": 493157013,
+    "title": "Caixa Organizadora Deck Box Porta Cartas Pokemon Cards TCG | 220 CARTAS | CONTADORES | MARCADORES",
+    "normalized_title": "caixa organizadora deck box porta cartas pokemon cards tcg 220 cartas contadores marcadores",
+    "published_at": "2026-12-22T16:31:12.895749+00:00",
+    "price": 31.12,
+    "discount_rate": 20,
+    "keyword": "Pokemon deck box",
+    "offer_link": "https://s.shopee.com.br/Lplytu6JW"
   }
 ]
