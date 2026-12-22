@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58215471358,
-    "shop_id": 1802289630,
-    "title": "Deck Commander Precon Proxy Commander Masters Eldrazi Sliver MTG 100 Cartas",
-    "normalized_title": "deck commander precon proxy commander masters eldrazi sliver mtg 100 cartas",
-    "published_at": "2026-12-19T18:31:24.855348+00:00",
-    "price": 68.4,
-    "discount_rate": 28,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/1qeR7zTZ5z"
-  },
-  {
-    "item_id": 58270728497,
-    "shop_id": 1802289630,
-    "title": "Deck Commander Proxy Bloomburrow Squirreled Family MTG Precon 100 Cards",
-    "normalized_title": "deck commander proxy bloomburrow squirreled family mtg precon 100 cards",
-    "published_at": "2026-12-19T18:45:57.331839+00:00",
-    "price": 68.4,
-    "discount_rate": 28,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/gSTjqY0Sm"
-  },
-  {
     "item_id": 58267542317,
     "shop_id": 1927383025,
     "title": "Sleeve Transparente Shield Básico 63x88mm – 100 Unidades | Central Acessórios | Pokemon Magic Yu-Gi-Ho! One Piece TCG",
@@ -1120,5 +1098,16 @@
     "discount_rate": 1,
     "keyword": "Pokemon TCG booster",
     "offer_link": "https://s.shopee.com.br/8fUuBm2nKk"
+  },
+  {
+    "item_id": 58266751470,
+    "shop_id": 1764302341,
+    "title": "Booster Avulso (un) Pokémon TCG Chinês Gem pack vol 2, 3, 4, 5, 6, 7/ 151C Surprise, Gathering, Hope, Journey. Original!",
+    "normalized_title": "booster avulso un pokemon tcg chines gem pack vol 2 3 4 5 6 7 151c surprise gathering hope journey original",
+    "published_at": "2026-12-22T18:45:58.033576+00:00",
+    "price": 42.9,
+    "discount_rate": 0,
+    "keyword": "Pokemon TCG booster",
+    "offer_link": "https://s.shopee.com.br/8poKO529zn"
   }
 ]
