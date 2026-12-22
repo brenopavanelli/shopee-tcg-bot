@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 20999848284,
-    "shop_id": 404716638,
-    "title": "Playmat YuGiOh TCG Compatível Português Duplo | 49x57 cm  | Banner Lona Vinil",
-    "normalized_title": "playmat yugioh tcg compativel portugues duplo 49x57 cm banner lona vinil",
-    "published_at": "2026-12-19T09:15:58.721310+00:00",
-    "price": 42.9,
-    "discount_rate": 0,
-    "keyword": "YuGiOh TCG",
-    "offer_link": "https://s.shopee.com.br/8VBLCV3jqw"
-  },
-  {
     "item_id": 23798002813,
     "shop_id": 493169478,
     "title": "Lote de 100, 50 ou 25 cartas de Yu-Gi-Oh! Originais Yugioh Konami  Yu Gi Oh",
@@ -1153,5 +1142,16 @@
     "discount_rate": 0,
     "keyword": "MTG Commander",
     "offer_link": "https://s.shopee.com.br/1qeVug8953"
+  },
+  {
+    "item_id": 22394149743,
+    "shop_id": 698608602,
+    "title": "Deck Box para 60 TCGS Pokémon YuGiOh Magic OnePiece VÁRIAS CORES versão REFORÇADA Protege e Organiza",
+    "normalized_title": "deck box para 60 tcgs pokemon yugioh magic onepiece varias cores versao reforcada protege e organiza",
+    "published_at": "2026-12-22T09:16:10.930160+00:00",
+    "price": 24.9,
+    "discount_rate": 11,
+    "keyword": "YuGiOh Deck",
+    "offer_link": "https://s.shopee.com.br/8fUqKm4Wpw"
   }
 ]
