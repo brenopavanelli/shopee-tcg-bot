@@ -1,49 +1,5 @@
 [
   {
-    "item_id": 18599919143,
-    "shop_id": 224326425,
-    "title": "Deck Commander Proxy 100 Cartas - Lista 100% Sua Magic The Gathering + Tokens",
-    "normalized_title": "deck commander proxy 100 cartas lista 100 sua magic the gathering tokens",
-    "published_at": "2026-12-18T23:16:00.257589+00:00",
-    "price": 69.9,
-    "discount_rate": 46,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/6q37DRA5CA"
-  },
-  {
-    "item_id": 58209302988,
-    "shop_id": 1802289630,
-    "title": "100 Cartas Commander Magic The Gathering Proxys Custom Personalizada - Sua Lista Mtg",
-    "normalized_title": "100 cartas commander magic the gathering proxys custom personalizada sua lista mtg",
-    "published_at": "2026-12-18T23:31:31.824807+00:00",
-    "price": 73.29,
-    "discount_rate": 28,
-    "keyword": "MTG Commander",
-    "offer_link": "https://s.shopee.com.br/6AnQQDCcY6"
-  },
-  {
-    "item_id": 44034252263,
-    "shop_id": 1651121464,
-    "title": "Álbum Porta Cards TCG 240 Cartas Pasta Porta Cartas Pokémon Magic Yu-Gi-Oh One Piece com Elástico",
-    "normalized_title": "album porta cards tcg 240 cartas pasta porta cartas pokemon magic yu gi oh one piece com elastico",
-    "published_at": "2026-12-18T23:45:58.022804+00:00",
-    "price": 35.89,
-    "discount_rate": 40,
-    "keyword": "One Piece TCG",
-    "offer_link": "https://s.shopee.com.br/30qOW7uKGR"
-  },
-  {
-    "item_id": 58251611420,
-    "shop_id": 1674359150,
-    "title": "Sleeve Pokémon Magic Premium Matte GEM 100 un Shield TCG Protetor de Carta 63x88 One Piece",
-    "normalized_title": "sleeve pokemon magic premium matte gem 100 un shield tcg protetor de carta 63x88 one piece",
-    "published_at": "2026-12-19T00:01:37.007793+00:00",
-    "price": 69.95,
-    "discount_rate": 0,
-    "keyword": "One Piece TCG",
-    "offer_link": "https://s.shopee.com.br/7VInsOdC8R"
-  },
-  {
     "item_id": 46905717479,
     "shop_id": 322865003,
     "title": "One Piece TCG Original – Lote com 100 Cartas Diferentes (Sem Repetição) + 5 brilhantes",
@@ -1208,5 +1164,16 @@
     "discount_rate": 0,
     "keyword": "Lorcana TCG",
     "offer_link": "https://s.shopee.com.br/8fUq3EUnFb"
+  },
+  {
+    "item_id": 44034252263,
+    "shop_id": 1651121464,
+    "title": "Álbum Porta Cards TCG 240 Cartas Pasta Porta Cartas Pokémon Magic Yu-Gi-Oh One Piece com Elástico",
+    "normalized_title": "album porta cards tcg 240 cartas pasta porta cartas pokemon magic yu gi oh one piece com elastico",
+    "published_at": "2026-12-22T00:01:47.002937+00:00",
+    "price": 35.89,
+    "discount_rate": 40,
+    "keyword": "One Piece TCG",
+    "offer_link": "https://s.shopee.com.br/30qTNzWpVF"
   }
 ]
