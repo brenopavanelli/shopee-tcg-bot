@@ -1,8 +1,7 @@
 import logging
 import os
-from pathlib import Path
 
-from tcgbot.config import config
+from tcgbot.config import config, get_data_dir
 from tcgbot.dedup import is_duplicate, normalize_title
 from tcgbot.filters import evaluate_offer
 from tcgbot.keywords import next_keyword
@@ -14,7 +13,7 @@ from tcgbot.storage import load_history, prune_old
 
 logger = logging.getLogger(__name__)
 
-DATA_DIR = Path(__file__).resolve().parents[2] / "data"
+DATA_DIR = get_data_dir()
 HISTORY_PATH = DATA_DIR / "postados.json"
 QUEUE_PATH = DATA_DIR / "fila.json"
 KEYWORDS_STATE_PATH = DATA_DIR / "keywords_state.json"

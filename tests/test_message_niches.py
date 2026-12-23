@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 from tcgbot import niches
-from tcgbot.message import _CAPTION_LIMIT, _price_block, build_message
+from tcgbot.message import HOOKS, _CAPTION_LIMIT, _price_block, build_message
 from tcgbot.models import Offer
 
 FIXTURE = Path(__file__).parent / "fixtures" / "product_offer_sample.json"
@@ -108,5 +108,5 @@ def test_message_keeps_hook_and_title_prefix():
     offer = offer.__class__(**{**offer.__dict__, "title": "P" * 5000})
     msg = build_message(offer)
     # head truncated but a recognizable prefix + ellipsis remain
-    assert msg.startswith("🔥") or msg.startswith("🚨") or msg.startswith("👀") or msg.startswith("💰")
+    assert any(msg.startswith(hook) for hook in HOOKS)
     assert "..." in msg

@@ -37,3 +37,13 @@ def test_config_case_insensitive_niche(monkeypatch):
     monkeypatch.setenv("SHOPEE_NICHE", "YU-GI-OH")
     cfg = config_mod.Config()
     assert cfg.keywords == list(niches.YUGIOH.keywords)
+
+
+def test_get_data_dir_defaults_to_repo_data(monkeypatch):
+    monkeypatch.delenv("DATA_DIR", raising=False)
+    assert config_mod.get_data_dir() == config_mod.DEFAULT_DATA_DIR
+
+
+def test_get_data_dir_respects_env(monkeypatch, tmp_path):
+    monkeypatch.setenv("DATA_DIR", str(tmp_path))
+    assert config_mod.get_data_dir() == tmp_path
