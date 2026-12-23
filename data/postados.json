@@ -1153,5 +1153,16 @@
     "discount_rate": 29,
     "keyword": "Pokemon TCG blister",
     "offer_link": "https://s.shopee.com.br/A00I3gVUCv"
+  },
+  {
+    "item_id": 58271741535,
+    "shop_id": 1437331160,
+    "title": "Blister Triplo Pokémon TCG Coleções COPAG",
+    "normalized_title": "blister triplo pokemon tcg colecoes copag",
+    "published_at": "2026-12-23T00:31:15.535940+00:00",
+    "price": 42.99,
+    "discount_rate": 0,
+    "keyword": "Pokemon TCG blister",
+    "offer_link": "https://s.shopee.com.br/AUwYebTaC2"
   }
 ]
