@@ -1,13 +1,13 @@
 {
   "order": [
-    "Pokemon booster box",
-    "Pokemon deck box",
-    "Pokemon TCG booster",
-    "Pokemon TCG Tin",
-    "Pokemon TCG",
     "Pokemon Elite Trainer Box",
+    "Pokemon TCG",
+    "Pokemon TCG blister",
     "Pokemon sleeve",
-    "Pokemon TCG blister"
+    "Pokemon booster box",
+    "Pokemon TCG booster",
+    "Pokemon deck box",
+    "Pokemon TCG Tin"
   ],
-  "index": 8
+  "index": 3
 }
