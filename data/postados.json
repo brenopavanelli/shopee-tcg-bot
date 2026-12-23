@@ -1,71 +1,5 @@
 [
   {
-    "item_id": 45055621702,
-    "shop_id": 223145265,
-    "title": "Kit de Cartas Pokémon TCG Originais com BRILHANTES COPAG Foil, Reverse Foil, Holografica, Brilhante",
-    "normalized_title": "kit de cartas pokemon tcg originais com brilhantes copag foil reverse foil holografica brilhante",
-    "published_at": "2026-12-20T05:46:07.999184+00:00",
-    "price": 17.9,
-    "discount_rate": 50,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/8VBPx6zZaO"
-  },
-  {
-    "item_id": 45719187196,
-    "shop_id": 1856293711,
-    "title": "Álbum Fichário Para Cartas Pokémon Com Zíper, Capacidade Para 400 Cartas, Porta Cartas TCG Com Alça",
-    "normalized_title": "album fichario para cartas pokemon com ziper capacidade para 400 cartas porta cartas tcg com alca",
-    "published_at": "2026-12-20T06:01:26.249018+00:00",
-    "price": 79.98,
-    "discount_rate": 42,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/8AYZYV0qGM"
-  },
-  {
-    "item_id": 22299486739,
-    "shop_id": 332601056,
-    "title": "Sleeve Central Shield Matte Standard 100 un - Magic Pokémon Photocard Kpop TCG - Protetor de Cartas",
-    "normalized_title": "sleeve central shield matte standard 100 un magic pokemon photocard kpop tcg protetor de cartas",
-    "published_at": "2026-12-20T06:15:55.607482+00:00",
-    "price": 16.77,
-    "discount_rate": 49,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/AKd48Tsarp"
-  },
-  {
-    "item_id": 21999649494,
-    "shop_id": 1209802845,
-    "title": "Fichário Álbum Pokémon Para Cartas TCG 400 Cartas 50 Folhas Com Zíper",
-    "normalized_title": "fichario album pokemon para cartas tcg 400 cartas 50 folhas com ziper",
-    "published_at": "2026-12-20T06:31:11.442847+00:00",
-    "price": 78.99,
-    "discount_rate": 42,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/AAJdwAtECo"
-  },
-  {
-    "item_id": 58205276525,
-    "shop_id": 1720086046,
-    "title": "Álbum Porta Cartas TCG 240 ou 400 Cartas para Cartas Pokémon Yu-Gi-Oh MTG Não Inclui Cartas",
-    "normalized_title": "album porta cartas tcg 240 ou 400 cartas para cartas pokemon yu gi oh mtg nao inclui cartas",
-    "published_at": "2026-12-20T06:45:54.424914+00:00",
-    "price": 39.9,
-    "discount_rate": 54,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/9pgnXYuUsm"
-  },
-  {
-    "item_id": 47321208377,
-    "shop_id": 464326997,
-    "title": "BOOSTER BOX PORTUGUÊS REINADO DELTA MEGA EVOLUÇÃO ME06 COPAG POKÉMON TCG CARTA DISPLAY MEGA RAYQUAZA",
-    "normalized_title": "booster box portugues reinado delta mega evolucao me06 copag pokemon tcg carta display mega rayquaza",
-    "published_at": "2026-12-20T07:01:29.890821+00:00",
-    "price": 448.99,
-    "discount_rate": 56,
-    "keyword": "Pokemon Booster Box",
-    "offer_link": "https://s.shopee.com.br/AUwUS14AKJ"
-  },
-  {
     "item_id": 45563969587,
     "shop_id": 464326997,
     "title": "BOOSTER BOX MEGAEVOLUÇÃO ESCURIDÃO ABSOLUTA ME05 COPAG POKÉMON TCG CARTAS DISPLAY MEGA DARKRAI EX",
@@ -1263,5 +1197,16 @@
     "discount_rate": 52,
     "keyword": "Pokemon sleeve",
     "offer_link": "https://s.shopee.com.br/1BOu1LFL1T"
+  },
+  {
+    "item_id": 45055621702,
+    "shop_id": 223145265,
+    "title": "Kit de Cartas Pokémon TCG Originais com BRILHANTES COPAG Foil, Reverse Foil, Holografica, Brilhante",
+    "normalized_title": "kit de cartas pokemon tcg originais com brilhantes copag foil reverse foil holografica brilhante",
+    "published_at": "2026-12-23T07:01:35.883192+00:00",
+    "price": 17.9,
+    "discount_rate": 50,
+    "keyword": "Pokemon TCG",
+    "offer_link": "https://s.shopee.com.br/8fUv3K3bS4"
   }
 ]
