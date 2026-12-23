@@ -7,9 +7,13 @@ from pathlib import Path
 
 import requests
 
+from tcgbot.config import DEFAULT_DATA_DIR
+
 logger = logging.getLogger(__name__)
 
-DRY_RUN_FILE = Path(__file__).resolve().parents[2] / "data" / "dry_run_offers.json"
+DRY_RUN_FILE = Path(
+    os.getenv("DRY_RUN_FILE", str(DEFAULT_DATA_DIR / "dry_run_offers.json"))
+)
 GRAPHQL_ENDPOINT = "https://open-api.affiliate.shopee.com.br/graphql"
 
 QUERY = """

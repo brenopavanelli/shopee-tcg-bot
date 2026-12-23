@@ -59,6 +59,7 @@ cp .env.example .env
 | `QUEUE_MAX_AGE_HOURS` | `6` | Validade dos itens na fila |
 | `TITLE_DEDUP_DAYS` | `3` | Janela de dedup por título |
 | `MAX_SEARCH_ATTEMPTS` | `3` | Keywords coletadas por rodada |
+| `DATA_DIR` | `data/` | Diretório de persistência (`fila.json`, `postados.json`, `keywords_state.json`) |
 
 ## Uso
 
@@ -77,6 +78,35 @@ python scripts/validate_shopee.py "Pokemon TCG"
 
 Por padrão tudo roda em **dry-run** — seta `SHOPEE_DRY_RUN=false` e
 `TELEGRAM_DRY_RUN=false` no `.env` para operar de verdade.
+
+## Docker e VPS Linux (cron)
+
+Build da imagem (funciona em AMD64 e ARM64, como Oracle Cloud Ampere):
+
+```bash
+docker build -t shopee-tcg-bot:latest .
+```
+
+Execução manual (montando a pasta local `data/` para persistir o estado fora do container):
+
+```bash
+docker run --rm --env-file /opt/shopee-tcg-bot/.env \
+  -v /opt/shopee-tcg-bot/data:/app/data \
+  -e TZ=America/Sao_Paulo \
+  shopee-tcg-bot:latest tcgbot-collect
+
+docker run --rm --env-file /opt/shopee-tcg-bot/.env \
+  -v /opt/shopee-tcg-bot/data:/app/data \
+  -e TZ=America/Sao_Paulo \
+  shopee-tcg-bot:latest tcgbot-publish
+```
+
+Agendamento no `crontab -e` da VPS usando `flock` para evitar execuções simultâneas:
+
+```cron
+0 */2 * * * /usr/bin/flock /tmp/tcgbot.lock docker run --rm --env-file /opt/shopee-tcg-bot/.env -v /opt/shopee-tcg-bot/data:/app/data -e TZ=America/Sao_Paulo shopee-tcg-bot:latest tcgbot-collect >> /opt/shopee-tcg-bot/logs/tcgbot.log 2>&1
+*/30 * * * * /usr/bin/flock /tmp/tcgbot.lock docker run --rm --env-file /opt/shopee-tcg-bot/.env -v /opt/shopee-tcg-bot/data:/app/data -e TZ=America/Sao_Paulo shopee-tcg-bot:latest tcgbot-publish >> /opt/shopee-tcg-bot/logs/tcgbot.log 2>&1
+```
 
 ## Niches
 

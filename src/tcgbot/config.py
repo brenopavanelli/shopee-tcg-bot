@@ -4,8 +4,17 @@ load_dotenv()
 
 import os
 from dataclasses import dataclass, field
+from pathlib import Path
 
 from tcgbot.niches import resolve_keywords
+
+DEFAULT_DATA_DIR = Path(__file__).resolve().parents[2] / "data"
+
+
+def get_data_dir() -> Path:
+    """Diretório onde o estado em runtime (fila, histórico, keywords) é salvo."""
+    raw = os.getenv("DATA_DIR")
+    return Path(raw) if raw else DEFAULT_DATA_DIR
 
 
 def _get_float(name: str, default: float) -> float:
