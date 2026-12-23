@@ -1,16 +1,5 @@
 [
   {
-    "item_id": 58272062897,
-    "shop_id": 454657733,
-    "title": "Booster Box Reinado Delta ME06 - Pokémon TCG",
-    "normalized_title": "booster box reinado delta me06 pokemon tcg",
-    "published_at": "2026-12-20T00:46:04.902312+00:00",
-    "price": 419.9,
-    "discount_rate": 0,
-    "keyword": "Pokemon Booster Box",
-    "offer_link": "https://s.shopee.com.br/AUwPbERPNV"
-  },
-  {
     "item_id": 58219270926,
     "shop_id": 436286277,
     "title": "Sleeves Dual Matte Standard Nacional Cards 66mm x 91mm Card Game Pokémon Lorcana One Piece MTG Flesh and Blood",
@@ -1164,5 +1153,16 @@
     "discount_rate": 0,
     "keyword": "Pokemon TCG blister",
     "offer_link": "https://s.shopee.com.br/AUwYebTaC2"
+  },
+  {
+    "item_id": 51668347032,
+    "shop_id": 332601056,
+    "title": "Protetor de Cartas Sleeve Shield Central - Pokémon Magic Photocard One Piece - 63mm x 88mm",
+    "normalized_title": "protetor de cartas sleeve shield central pokemon magic photocard one piece 63mm x 88mm",
+    "published_at": "2026-12-23T01:01:31.288999+00:00",
+    "price": 13.45,
+    "discount_rate": 50,
+    "keyword": "Pokemon sleeve",
+    "offer_link": "https://s.shopee.com.br/4fyhLzHoFn"
   }
 ]
