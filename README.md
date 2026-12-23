@@ -1,22 +1,26 @@
 # Shopee TCG Bot 🤖
 
-Bot que monitora ofertas de **TCG** (trading card games) na Shopee e publica as
+Bot que monitora ofertas de **TCG** (*trading card games*) na Shopee e publica as
 melhores oportunidades no Telegram. Focado em Pokémon TCG por padrão, mas com
-catalogos de keywords curados para outros jogos (ver [Niches](#niches)).
+catálogos de keywords curados para outros jogos (ver [Niches](#niches)).
 
-O bot roda em duas etapas:
+O bot roda em containers **Docker** efêmeros (`--rm`) em duas etapas:
 
-1. **Coletor** — busca ofertas na Shopee por keyword, filtra pelas notas/vendas
-   mínimas configuradas, remove duplicatas e enfileira as que passaram.
-2. **Publicador** — tira o item mais antigo da fila e o envia ao Telegram (com
-   foto + caption). Se a fila estiver vazia, coleta na hora.
+1. **Coletor (`tcgbot-collect`)** — busca ofertas na Shopee por keyword, filtra
+   pelas notas/vendas mínimas configuradas, remove duplicatas e enfileira as que
+   passaram.
+2. **Publicador (`tcgbot-publish`)** — tira o item mais antigo da fila e o envia
+   ao Telegram (com foto + legenda). Se a fila estiver vazia, coleta na hora.
 
 ## Como funciona
 
-```
-Shopee GraphQL → coletor → fila.json → publicador → Telegram
+```text
+Shopee GraphQL → coletor → /app/data/fila.json → publicador → Telegram
 ```
 
+- **Persistência fora do container e do Git**: `fila.json`, `postados.json` e
+  `keywords_state.json` ficam em um volume montado no host (`/app/data`), sem
+  versionar dados em runtime no repositório.
 - **Dedup por título**: títulos são normalizados (minúsculo, sem acento/emoji),
   e ofertas duplicadas já publicadas nos últimos `TITLE_DEDUP_DAYS` dias são
   ignoradas.
@@ -24,89 +28,112 @@ Shopee GraphQL → coletor → fila.json → publicador → Telegram
   uma oferta velha nunca é publicada como se fosse nova.
 - **Rotação de keywords**: as keywords são embaralhadas e percorridas de forma
   que todas aparecem antes de qualquer uma repetir (`next_keyword`).
-- **Dry-run**: tanto a Shopee quanto o Telegram têm modo simulado, ideal para
-  testes e integração contínua.
+- **Dry-run**: tanto a Shopee quanto o Telegram têm modo simulado por padrão,
+  ideal para testes locais e validação antes de ativar em produção.
 
-## Instalação
+## Execução com Docker (VPS Linux)
 
-Requer **Python 3.10+**.
+A imagem usa `python:3.12-slim` (multi-arch: funciona em **AMD64** e **ARM64**,
+como instâncias Oracle Cloud Ampere) e executa como usuário não-root (`tcgbot`,
+UID `1000`).
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -e .          # runtime
-pip install -e ".[dev]"   # + pytest/ruff (desenvolvimento)
+### 1. Estrutura recomendada no servidor
+
+```text
+/opt/shopee-tcg-bot/
+├── .env              # credenciais e configurações (chmod 600)
+├── data/             # volume persistente (fila.json, postados.json, keywords_state.json)
+├── logs/             # saída do cron (tcgbot.log)
+└── repo/             # clone deste repositório
 ```
 
-Copie `.env.example` para `.env` e preencha as credenciais:
-
 ```bash
-cp .env.example .env
+sudo mkdir -p /opt/shopee-tcg-bot/{data,logs}
+sudo chown -R $USER:$USER /opt/shopee-tcg-bot
+git clone https://github.com/brenopavanelli/shopee-tcg-bot.git /opt/shopee-tcg-bot/repo
+
+cp /opt/shopee-tcg-bot/repo/.env.example /opt/shopee-tcg-bot/.env
+chmod 600 /opt/shopee-tcg-bot/.env
 ```
 
-## Configuração
+Preencha `/opt/shopee-tcg-bot/.env` com as credenciais da Shopee e do Telegram.
+Para operar em produção, defina `SHOPEE_DRY_RUN=false` e
+`TELEGRAM_DRY_RUN=false`.
 
-| Variável | Padrão | Descrição |
-|---|---|---|
-| `SHOPEE_APP_ID` / `SHOPEE_APP_SECRET` | — | Credenciais da Open API da Shopee |
-| `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` | — | Bot e chat do Telegram |
-| `SHOPEE_DRY_RUN` | `true` | `false` consulta a Shopee de verdade |
-| `TELEGRAM_DRY_RUN` | `true` | `false` envia ao Telegram de verdade |
-| `SHOPEE_NICHE` | `pokemon` | Nome do nicho (ver [Niches](#niches)) |
-| `KEYWORDS` | — | Lista de keywords (vence `SHOPEE_NICHE`) |
-| `MIN_RATING_IDEAL` / `MIN_RATING_FALLBACK` | `4.8` / `4.7` | Nota mínima para os tiers |
-| `MIN_SALES_IDEAL` / `MIN_SALES_FALLBACK` | `20` / `10` | Vendas mínimas para os tiers |
-| `QUEUE_MAX_AGE_HOURS` | `6` | Validade dos itens na fila |
-| `TITLE_DEDUP_DAYS` | `3` | Janela de dedup por título |
-| `MAX_SEARCH_ATTEMPTS` | `3` | Keywords coletadas por rodada |
-| `DATA_DIR` | `data/` | Diretório de persistência (`fila.json`, `postados.json`, `keywords_state.json`) |
-
-## Uso
+### 2. Build da imagem
 
 ```bash
-# Coletar ofertas e encher a fila
-tcgbot-collect          # ou: python -m tcgbot.collector
-python -m tcgbot.collector   # equivalente
-
-# Publicar a próxima oferta da fila no Telegram
-tcgbot-publish
-python -m tcgbot.publisher
-
-# Verificação manual da Shopee com uma keyword arbitrária
-python scripts/validate_shopee.py "Pokemon TCG"
-```
-
-Por padrão tudo roda em **dry-run** — seta `SHOPEE_DRY_RUN=false` e
-`TELEGRAM_DRY_RUN=false` no `.env` para operar de verdade.
-
-## Docker e VPS Linux (cron)
-
-Build da imagem (funciona em AMD64 e ARM64, como Oracle Cloud Ampere):
-
-```bash
+cd /opt/shopee-tcg-bot/repo
 docker build -t shopee-tcg-bot:latest .
 ```
 
-Execução manual (montando a pasta local `data/` para persistir o estado fora do container):
+### 3. Execução manual
 
 ```bash
+# Coletar ofertas e preencher a fila
 docker run --rm --env-file /opt/shopee-tcg-bot/.env \
   -v /opt/shopee-tcg-bot/data:/app/data \
   -e TZ=America/Sao_Paulo \
   shopee-tcg-bot:latest tcgbot-collect
 
+# Publicar a próxima oferta da fila no Telegram
 docker run --rm --env-file /opt/shopee-tcg-bot/.env \
   -v /opt/shopee-tcg-bot/data:/app/data \
   -e TZ=America/Sao_Paulo \
   shopee-tcg-bot:latest tcgbot-publish
 ```
 
-Agendamento no `crontab -e` da VPS usando `flock` para evitar execuções simultâneas:
+### 4. Agendamento com `cron` nativo + `flock`
+
+No `crontab -e` da VPS, use `flock` para garantir que o coletor e o publicador
+nunca leiam/escrevam `data/` ao mesmo tempo:
 
 ```cron
+SHELL=/bin/bash
+PATH=/usr/local/bin:/usr/bin:/bin
+
+# Coletor a cada 2 horas
 0 */2 * * * /usr/bin/flock /tmp/tcgbot.lock docker run --rm --env-file /opt/shopee-tcg-bot/.env -v /opt/shopee-tcg-bot/data:/app/data -e TZ=America/Sao_Paulo shopee-tcg-bot:latest tcgbot-collect >> /opt/shopee-tcg-bot/logs/tcgbot.log 2>&1
+
+# Publicador a cada 30 minutos
 */30 * * * * /usr/bin/flock /tmp/tcgbot.lock docker run --rm --env-file /opt/shopee-tcg-bot/.env -v /opt/shopee-tcg-bot/data:/app/data -e TZ=America/Sao_Paulo shopee-tcg-bot:latest tcgbot-publish >> /opt/shopee-tcg-bot/logs/tcgbot.log 2>&1
 ```
+
+Acompanhe a execução pelos logs:
+
+```bash
+tail -f /opt/shopee-tcg-bot/logs/tcgbot.log
+```
+
+### 5. Atualização (Deploy)
+
+Após atualizar a branch `main` no GitHub, atualize a imagem na VPS sem perder
+os dados em `data/` nem mexer no `cron`:
+
+```bash
+cd /opt/shopee-tcg-bot/repo
+git pull
+docker build -t shopee-tcg-bot:latest .
+docker image prune -f
+```
+
+## Configuração
+
+| Variável | Padrão | Descrição |
+|---|---|---|
+| `SHOPEE_APP_ID` / `SHOPEE_APP_SECRET` | — | Credenciais da Open API de Afiliados da Shopee |
+| `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` | — | Bot e chat/canal do Telegram |
+| `SHOPEE_DRY_RUN` | `true` | `false` consulta a Shopee de verdade |
+| `TELEGRAM_DRY_RUN` | `true` | `false` envia ao Telegram de verdade |
+| `SHOPEE_NICHE` | `pokemon` | Nome do nicho (ver [Niches](#niches)) |
+| `KEYWORDS` | — | Lista de keywords separadas por vírgula (sobrescreve `SHOPEE_NICHE`) |
+| `MIN_RATING_IDEAL` / `MIN_RATING_FALLBACK` | `4.8` / `4.7` | Nota mínima para os tiers |
+| `MIN_SALES_IDEAL` / `MIN_SALES_FALLBACK` | `20` / `10` | Vendas mínimas para os tiers |
+| `QUEUE_MAX_AGE_HOURS` | `6` | Validade dos itens na fila |
+| `TITLE_DEDUP_DAYS` | `3` | Janela de dedup por título |
+| `MAX_SEARCH_ATTEMPTS` | `3` | Keywords coletadas por rodada |
+| `DATA_DIR` | `data/` (`/app/data` no Docker) | Diretório de persistência do estado em runtime |
+| `DRY_RUN_FILE` | `data/dry_run_offers.json` (`/app/dry_run_offers.json` no Docker) | Fixture usada quando `SHOPEE_DRY_RUN=true` |
 
 ## Niches
 
@@ -120,7 +147,7 @@ nicho com `SHOPEE_NICHE`:
 | One Piece TCG | `one-piece` |
 
 Uma variável `KEYWORDS` explícita sempre sobrescreve o nicho. Para adicionar um
-novo jogo, basta registrar um `Niche` novo em `niches/__init__.py`.
+novo jogo, basta registrar um `Niche` novo em `src/tcgbot/niches/__init__.py`.
 
 ## Filtros
 
@@ -134,34 +161,58 @@ Ou ao **tier fallback** (sem exigência de loja oficial):
 
 - `ratingStar >= MIN_RATING_FALLBACK` e `sales >= MIN_SALES_FALLBACK`
 
-Ofertas sem avaliação são sempre rejeitadas. A razão da rejeição fica no
+Ofertas sem avaliação são sempre rejeitadas. A razão da rejeição fica em
 `FilterResult.reason`.
 
-## Testes
+## Desenvolvimento local e Testes
+
+Para desenvolver e rodar testes fora do Docker (requer **Python 3.10+**):
 
 ```bash
+python -m venv .venv
+source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
-pytest -v
+cp .env.example .env
 ```
 
-Os testes são **offline** (dry-run contra fixtures locais), sem chamar a Shopee
-nem o Telegram.
+Comandos úteis no ambiente local:
+
+```bash
+# Testes offline (sem chamar Shopee nem Telegram) e lint
+pytest -v
+ruff check .
+
+# Execução local (em dry-run por padrão)
+tcgbot-collect              # ou: python -m tcgbot.collector
+tcgbot-publish              # ou: python -m tcgbot.publisher
+
+# Verificação manual da API real da Shopee com uma keyword arbitrária
+python scripts/validate_shopee.py "Pokemon TCG"
+```
 
 ## Estrutura
 
-```
-src/tcgbot/
-├── collector.py       # busca, filtra e enfileira ofertas
-├── publisher.py       # publica a próxima oferta da fila no Telegram
-├── config.py          # configuração via variáveis de ambiente
-├── models.py          # dataclass Offer
-├── filters.py         # tiers ideal/fallback
-├── dedup.py           # normalização de título + checagem de duplicata
-├── keywords.py        # rotação de keywords com estado persistido
-├── queue_store.py     # fila de ofertas com validade
-├── storage.py         # histórico de publicações com janela de dias
-├── message.py         # montagem da mensagem do Telegram
-├── telegram_client.py # envio ao Telegram
-├── shopee_client.py   # consulta à Shopee (GraphQL) + assinatura
-└── niches/            # catálogo de keywords por jogo
+```text
+.
+├── Dockerfile                   # imagem Python 3.12-slim (AMD64/ARM64, non-root)
+├── .dockerignore                # exclui .env, testes e estado em runtime da imagem
+├── data/
+│   └── dry_run_offers.json      # fixture usada no modo dry-run
+├── scripts/
+│   └── validate_shopee.py       # consulta manual à API da Shopee
+├── tests/                       # suíte de testes offline (pytest)
+└── src/tcgbot/
+    ├── collector.py             # busca, filtra e enfileira ofertas
+    ├── publisher.py             # publica a próxima oferta da fila no Telegram
+    ├── config.py                # configuração e resolução de DATA_DIR via env
+    ├── models.py                # dataclass Offer
+    ├── filters.py               # tiers ideal/fallback
+    ├── dedup.py                 # normalização de título + checagem de duplicata
+    ├── keywords.py              # rotação de keywords com estado persistido
+    ├── queue_store.py           # fila de ofertas com validade
+    ├── storage.py               # histórico de publicações com janela de dias
+    ├── message.py               # montagem da mensagem do Telegram
+    ├── telegram_client.py       # envio ao Telegram
+    ├── shopee_client.py         # consulta à Shopee (GraphQL) + assinatura
+    └── niches/                  # catálogo de keywords por jogo
 ```
