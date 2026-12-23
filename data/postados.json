@@ -1,27 +1,5 @@
 [
   {
-    "item_id": 58267314384,
-    "shop_id": 1643050727,
-    "title": "Protetor de Cartas Sleeve Shield Central - Pokémon Magic Photocard TCG - Transparente 63mm x 88mm",
-    "normalized_title": "protetor de cartas sleeve shield central pokemon magic photocard tcg transparente 63mm x 88mm",
-    "published_at": "2026-12-20T05:16:15.502449+00:00",
-    "price": 14.99,
-    "discount_rate": 64,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/907gY1xfZR"
-  },
-  {
-    "item_id": 58258990463,
-    "shop_id": 479251059,
-    "title": "Protetor de Cartas Sleeve Central Shield 63 x 88mm Padrão Básico Transparente Pokémon Magic TCG",
-    "normalized_title": "protetor de cartas sleeve central shield 63 x 88mm padrao basico transparente pokemon magic tcg",
-    "published_at": "2026-12-20T05:31:08.470997+00:00",
-    "price": 15.93,
-    "discount_rate": 36,
-    "keyword": "Pokemon TCG",
-    "offer_link": "https://s.shopee.com.br/8poGLiyIuQ"
-  },
-  {
     "item_id": 45055621702,
     "shop_id": 223145265,
     "title": "Kit de Cartas Pokémon TCG Originais com BRILHANTES COPAG Foil, Reverse Foil, Holografica, Brilhante",
@@ -1263,5 +1241,16 @@
     "discount_rate": 0,
     "keyword": "Pokemon TCG booster",
     "offer_link": "https://s.shopee.com.br/8AYdar4hLj"
+  },
+  {
+    "item_id": 58267314384,
+    "shop_id": 1643050727,
+    "title": "Protetor de Cartas Sleeve Shield Central - Pokémon Magic Photocard TCG - Transparente 63mm x 88mm",
+    "normalized_title": "protetor de cartas sleeve shield central pokemon magic photocard tcg transparente 63mm x 88mm",
+    "published_at": "2026-12-23T05:31:23.609553+00:00",
+    "price": 14.99,
+    "discount_rate": 64,
+    "keyword": "Pokemon sleeve",
+    "offer_link": "https://s.shopee.com.br/115Tp2FyMQ"
   }
 ]
