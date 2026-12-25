@@ -105,14 +105,36 @@ Acompanhe a execução pelos logs:
 tail -f /opt/shopee-tcg-bot/logs/tcgbot.log
 ```
 
-### 5. Atualização (Deploy)
+### 5. CI/CD (GitHub Actions) e Deploy
 
-Após atualizar a branch `main` no GitHub, atualize a imagem na VPS sem perder
-os dados em `data/` nem mexer no `cron`:
+O workflow [`.github/workflows/ci-cd.yml`](.github/workflows/ci-cd.yml) automatiza
+validação e deploy em duas etapas:
+
+1. **CI (`Lint e Testes`)** — roda em todo `pull_request` e `push` para `main`,
+   executando `ruff check src tests` e `pytest -v`.
+2. **CD (`Deploy na VPS Oracle`)** — roda somente quando o CI passa em `push` na
+   `main` (ou disparo manual via `workflow_dispatch`), conectando na VPS via SSH
+   para executar `git pull --ff-only`, `docker build` e `docker image prune -f`
+   (com `concurrency` para evitar deploys simultâneos).
+
+#### Secrets necessários no GitHub
+
+Configure em **Settings → Secrets and variables → Actions** (*Repository secrets*):
+
+| Secret | Descrição |
+|---|---|
+| `VPS_HOST` | IP público (ou domínio) da VPS |
+| `VPS_USER` | Usuário SSH com permissão no grupo `docker` (ex.: `ubuntu` ou `opc`) |
+| `VPS_SSH_KEY` | Chave privada SSH dedicada ao deploy (cuja `.pub` está em `~/.ssh/authorized_keys` na VPS) |
+
+#### Deploy manual (alternativa)
+
+Caso precise atualizar a imagem manualmente na VPS (sem perder `data/` nem mexer
+no `cron`):
 
 ```bash
 cd /opt/shopee-tcg-bot/repo
-git pull
+git pull --ff-only origin main
 docker build -t shopee-tcg-bot:latest .
 docker image prune -f
 ```
@@ -194,6 +216,8 @@ python scripts/validate_shopee.py "Pokemon TCG"
 
 ```text
 .
+├── .github/workflows/
+│   └── ci-cd.yml                # CI (ruff + pytest) e CD (deploy SSH na VPS)
 ├── Dockerfile                   # imagem Python 3.12-slim (AMD64/ARM64, non-root)
 ├── .dockerignore                # exclui .env, testes e estado em runtime da imagem
 ├── data/
