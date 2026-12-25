@@ -4,7 +4,7 @@ from pathlib import Path
 import pytest
 
 from tcgbot import niches
-from tcgbot.message import HOOKS, _CAPTION_LIMIT, _price_block, build_message
+from tcgbot.message import _CAPTION_LIMIT, HOOKS, _price_block, build_message
 from tcgbot.models import Offer
 
 FIXTURE = Path(__file__).parent / "fixtures" / "product_offer_sample.json"
